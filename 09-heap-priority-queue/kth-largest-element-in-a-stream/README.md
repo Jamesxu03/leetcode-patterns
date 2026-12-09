@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Heap / Priority Queue · Easy · LeetCode #703
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Numbers arrive one at a time. Build a `KthLargest` class that is created with `k` and some starting
 numbers, and whose `add(val)` stores one more number and returns the k-th largest of everything seen

@@ -1,6 +1,6 @@
 """
 Kth Largest Element In An Array | NeetCode 150 | Heap / Priority Queue | Medium | LeetCode #215
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: scan the numbers while keeping the k largest seen so far in a MIN-heap of size k.
 Whenever it grows to k + 1, pop the smallest. At the end the heap's top (the smallest

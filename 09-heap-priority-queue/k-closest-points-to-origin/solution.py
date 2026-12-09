@@ -1,6 +1,6 @@
 """
 K Closest Points to Origin | NeetCode 150 | Heap / Priority Queue | Medium | LeetCode #973
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: keep the k closest points seen so far in a MAX-heap keyed by distance, so the
 farthest of them sits on top and can be thrown out when a closer point arrives.

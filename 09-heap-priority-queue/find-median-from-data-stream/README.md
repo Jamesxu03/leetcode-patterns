@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Heap / Priority Queue · Hard · LeetCode #295
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Numbers arrive one by one. Build a `MedianFinder` class: `addNum` stores a number and `findMedian`
 returns the median of everything stored so far. With an odd count the median is the middle value

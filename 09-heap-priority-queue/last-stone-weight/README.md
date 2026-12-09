@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Heap / Priority Queue · Easy · LeetCode #1046
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You have a pile of stones with positive integer weights. Each round, pick the two heaviest and
 smash them together: if they weigh the same both disappear, otherwise only a stone with the

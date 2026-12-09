@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Heap / Priority Queue · Medium · LeetCode #215
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Given an unsorted list of integers and a number `k`, return the value that would be in position `k`
 if the list were sorted from largest to smallest (position 1 is the maximum). Duplicates count as

@@ -1,6 +1,6 @@
 """
 Last Stone Weight | NeetCode 150 | Heap / Priority Queue | Easy | LeetCode #1046
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: every round needs the two heaviest stones, which is exactly what a max-heap
 gives in O(log n). Python's heapq is a min-heap, so store negated weights.

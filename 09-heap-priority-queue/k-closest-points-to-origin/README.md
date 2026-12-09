@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Heap / Priority Queue · Medium · LeetCode #973
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get a list of points `[x, y]` on a plane and a number `k`. Return the `k` points that are
 nearest to `(0, 0)` by straight-line distance, in any order. The answer is guaranteed to be unique.

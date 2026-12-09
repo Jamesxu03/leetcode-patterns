@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Heap / Priority Queue · Medium · LeetCode #355
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Build a tiny social network class. Users can post tweets (each with a unique id), follow and
 unfollow other users, and ask for their news feed: the ids of the **10 most recent** tweets written

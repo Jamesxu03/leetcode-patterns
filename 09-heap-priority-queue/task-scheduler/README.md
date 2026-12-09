@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Heap / Priority Queue · Medium · LeetCode #621
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 A CPU has a list of tasks, each labelled with a capital letter. Every time unit it either runs one
 task or sits idle. After running a task with some label, it must wait at least `n` time units before
