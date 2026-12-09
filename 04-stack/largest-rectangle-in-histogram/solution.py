@@ -1,6 +1,6 @@
 """
 Largest Rectangle In Histogram | NeetCode 150 | Stack | Hard | LeetCode #84
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: keep a stack of (start index, height) with heights increasing. When a shorter
 bar arrives, every taller bar on top can't extend further right, so pop it and

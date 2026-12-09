@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Stack · Medium · LeetCode #155
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Build a stack class that, besides the usual push, pop and peek-at-top, can also tell you the
 smallest value currently inside it. Every one of these operations has to run in constant time.

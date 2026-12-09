@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Stack · Medium · LeetCode #739
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You have one temperature reading per day. For each day, report how many days you'd have to wait
 until a strictly warmer day comes along. If no warmer day ever comes, report 0 for that day.

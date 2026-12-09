@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Stack · Medium · LeetCode #853
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Several cars drive along a single-lane road toward the same destination at mile `target`. Car `i`
 starts at `position[i]` (all different) and drives at `speed[i]`. A car can never pass the car in

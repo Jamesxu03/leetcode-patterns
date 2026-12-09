@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Stack · Medium · LeetCode #150
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 An arithmetic expression is written in postfix form: each operator comes *after* its two
 operands, so no parentheses are needed. The tokens are integers (possibly negative) and the four

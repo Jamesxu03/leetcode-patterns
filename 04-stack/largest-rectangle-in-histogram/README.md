@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Stack · Hard · LeetCode #84
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 A bar chart has bars of width 1 standing side by side, with heights given by `heights`. Find the
 area of the biggest axis-aligned rectangle that fits entirely inside the bars. The rectangle can

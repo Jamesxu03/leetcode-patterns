@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Stack · Easy · LeetCode #20
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get a string made only of the six bracket characters `( ) [ ] { }`. Decide whether it is
 "balanced": every opening bracket is closed by the same kind of bracket, and brackets close in
