@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Advanced Graphs · Hard · LeetCode #778
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 An `n x n` grid holds ground heights (all different, from `0` to `n² - 1`). Water starts at
 level 0 and rises by 1 each second. At time `t` you can stand on any cell whose height is at most

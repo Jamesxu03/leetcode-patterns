@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Advanced Graphs · Medium · LeetCode #743
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 There are `n` machines labelled `1..n` and a list of one-way links `[u, v, w]`: a message sent
 from `u` reaches `v` after `w` time units. Machine `k` broadcasts a message at time 0 and every

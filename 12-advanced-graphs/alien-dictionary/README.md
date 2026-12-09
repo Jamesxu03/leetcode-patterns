@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Advanced Graphs · Hard · LeetCode #269
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 An alien language uses lowercase English letters, but in an unknown alphabetical order. You get
 a list of words that is already sorted in that alien order. Work out an ordering of all the letters

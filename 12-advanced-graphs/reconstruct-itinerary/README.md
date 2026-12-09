@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Advanced Graphs · Hard · LeetCode #332
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You have a pile of plane tickets, each `[from, to]`. A traveller starts at `"JFK"` and must use
 **every ticket exactly once**, one after another. Rebuild the trip as a list of airports. If more

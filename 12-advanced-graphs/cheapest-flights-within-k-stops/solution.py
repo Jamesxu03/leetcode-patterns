@@ -1,6 +1,6 @@
 """
 Cheapest Flights Within K Stops | NeetCode 150 | Advanced Graphs | Medium | LeetCode #787
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: k stops means at most k + 1 flights. Bellman-Ford limited to k + 1 rounds: each
 round relaxes every flight once, reading from a COPY of last round's prices so a single

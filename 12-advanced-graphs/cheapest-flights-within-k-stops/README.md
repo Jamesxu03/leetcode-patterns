@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Advanced Graphs · Medium · LeetCode #787
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 There are `n` cities and one-way flights `[from, to, price]`. Find the cheapest way to get from
 `src` to `dst` if you may change planes at most `k` times (at most `k` cities in between).

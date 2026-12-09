@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Advanced Graphs · Medium · LeetCode #1584
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get some points on a grid. Connecting two points costs their **Manhattan distance**
 `|x1 - x2| + |y1 - y2|`. Pick connections so every point can reach every other point (directly
