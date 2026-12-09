@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Intervals · Hard · LeetCode #1851
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get closed intervals `[left, right]` (the size of one is `right - left + 1`) and a list of query
 numbers. For each query, find the **smallest** interval that contains it and report that size, or

@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Intervals · Medium · LeetCode #253
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get meetings as `[start, end]` times. Each meeting needs a room for its whole duration, and a
 room can be reused as soon as the previous meeting in it ends (a meeting ending at 4 frees the room

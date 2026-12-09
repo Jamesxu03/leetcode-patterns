@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Intervals · Medium · LeetCode #435
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Given a list of `[start, end]` intervals, remove as **few** as possible so that the ones left don't
 overlap. Here, intervals that only touch (`[1,2]` and `[2,3]`) are fine together. Return how many

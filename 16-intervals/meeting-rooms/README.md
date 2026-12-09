@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Intervals · Easy · LeetCode #252
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get a list of meetings as `[start, end]` times. Could one person attend every single meeting?
 That is only possible if no two meetings overlap. A meeting ending at 3 and another starting at 3

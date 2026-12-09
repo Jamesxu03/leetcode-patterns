@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Intervals · Medium · LeetCode #56
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get a list of `[start, end]` intervals in any order. Combine every group of overlapping
 intervals (touching at an end point counts) into a single interval, and return the resulting
