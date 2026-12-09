@@ -1,0 +1,34 @@
+name: Update tracker
+
+on:
+  push:
+    branches: [main]
+    paths: ["tracker/log.csv", "tracker/*.py", "*/README.md"]
+  schedule:
+    - cron: "0 23 * * *"   # every night, 23:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Import LeetCode activity
+        if: vars.LEETCODE_USERNAME != ''
+        run: python3 tracker/fetch_leetcode.py "${{ vars.LEETCODE_USERNAME }}"
+        continue-on-error: true   # LeetCode sometimes blocks automated requests; keep the old data
+      - name: Rebuild charts, progress and review queue
+        run: python3 tracker/update.py
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A tracker README.md review.md
+          git diff --cached --quiet || git commit -m "Update tracker"
+          git push
