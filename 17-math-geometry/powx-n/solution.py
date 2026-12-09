@@ -1,6 +1,6 @@
 """
 Pow(x, n) | NeetCode 150 | Math & Geometry | Medium | LeetCode #50
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: fast exponentiation by squaring. Read n in binary: each step squares the base,
 and whenever the lowest bit of n is 1 we multiply that base into the answer. A

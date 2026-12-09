@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Math & Geometry · Easy · LeetCode #202
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Take a positive integer, split it into digits, square each digit and add the squares up. That sum
 is the next number; repeat. If this chain ever hits 1 the starting number is "happy" (return

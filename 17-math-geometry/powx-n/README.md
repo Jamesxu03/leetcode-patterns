@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Math & Geometry · Medium · LeetCode #50
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Write your own power function: given a decimal number `x` and a whole number `n` (which can be
 negative, zero or positive, anywhere in the 32-bit range), return `x` raised to the `n`. You are not

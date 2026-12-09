@@ -1,6 +1,6 @@
 """
 Plus One | NeetCode 150 | Math & Geometry | Easy | LeetCode #66
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: add 1 from the last digit like on paper. A 9 becomes 0 and carries left; any
 other digit just goes up by one and we stop. If every digit was 9, put a 1 in front.

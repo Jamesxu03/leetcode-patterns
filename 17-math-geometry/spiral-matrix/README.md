@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Math & Geometry · Medium · LeetCode #54
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get a rectangular grid (m rows, n columns, not necessarily square). Read its values the way a
 snail would crawl inward: along the top edge to the right, down the right edge, back along the

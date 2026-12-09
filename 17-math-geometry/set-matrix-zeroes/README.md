@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Math & Geometry · Medium · LeetCode #73
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get a grid of integers. Wherever the grid **originally** holds a 0, that cell's whole row and
 whole column must become 0. Change the grid in place. The catch: zeros you write must not spread

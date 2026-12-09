@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Math & Geometry · Medium · LeetCode #2013
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Build a class that collects points on a grid. `add(point)` stores a point; the same point may be
 added more than once, and every copy counts separately. `count(point)` takes a query point and

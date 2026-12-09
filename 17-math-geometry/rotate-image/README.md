@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Math & Geometry · Medium · LeetCode #48
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get a square grid of numbers (n rows, n columns). Turn the whole picture a quarter turn
 clockwise, the way you'd rotate a photo. You must change the grid you were given: no building a

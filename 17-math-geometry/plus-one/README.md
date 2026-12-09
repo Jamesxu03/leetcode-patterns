@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Math & Geometry · Easy · LeetCode #66
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 A non-negative whole number is stored as a list of its digits, most significant digit first, with
 no leading zeros (except the number 0 itself). Add 1 to the number and return the new digit list.
