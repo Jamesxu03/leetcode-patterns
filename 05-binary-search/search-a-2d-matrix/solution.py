@@ -1,6 +1,6 @@
 """
 Search a 2D Matrix | NeetCode 150 | Binary Search | Medium | LeetCode #74
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: rows are sorted and each row starts after the previous one ends, so reading
 the matrix row by row gives one long sorted list of m * n numbers. Binary search

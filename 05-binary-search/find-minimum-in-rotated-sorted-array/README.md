@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Binary Search · Medium · LeetCode #153
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Take a sorted list of distinct numbers and "rotate" it: cut it somewhere and move the front piece
 to the back (possibly cutting nowhere, so it stays sorted). Given the rotated list, return its

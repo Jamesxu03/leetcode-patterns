@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Binary Search · Hard · LeetCode #4
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get two lists, each sorted ascending (one of them may be empty, but not both). Imagine merging
 them into one sorted list and return its median: the middle value, or the average of the two middle

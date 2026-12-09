@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Binary Search · Medium · LeetCode #74
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You have a grid of integers where each row is sorted left to right, and the first number of every
 row is bigger than the last number of the row above it. Say whether `target` appears anywhere in

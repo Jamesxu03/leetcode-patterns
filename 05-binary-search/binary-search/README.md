@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Binary Search · Easy · LeetCode #704
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get a list of distinct integers sorted from smallest to largest, and a value `target`. Return
 the position of `target` in the list, or `-1` if it isn't there. The search must take O(log n) time.

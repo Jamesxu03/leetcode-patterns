@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Binary Search · Medium · LeetCode #981
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Design a key-value store that remembers history. `set(key, value, timestamp)` records that `key`
 had `value` at that moment. `get(key, timestamp)` returns the value the key had at that moment:

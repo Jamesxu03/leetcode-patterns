@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Binary Search · Medium · LeetCode #875
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 There are several piles of bananas, `piles[i]` in pile `i`, and `h` hours available (at least one
 hour per pile). Koko picks an eating speed `k` bananas per hour. Each hour she eats from one pile

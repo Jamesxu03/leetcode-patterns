@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Binary Search · Medium · LeetCode #33
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 A sorted list of distinct numbers has been rotated (a front piece moved to the back, possibly an
 empty piece). Find the index of `target` in it, or return `-1` if it isn't there, in O(log n) time.
