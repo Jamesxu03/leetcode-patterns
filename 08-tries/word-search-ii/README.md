@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Tries · Hard · LeetCode #212
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get a grid of letters and a list of words. A word can be "drawn" on the grid by starting on
 any cell and stepping up, down, left or right to spell it, never using the same cell twice in one

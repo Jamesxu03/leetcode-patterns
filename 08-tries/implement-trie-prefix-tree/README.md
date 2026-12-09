@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Tries · Medium · LeetCode #208
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Build a `Trie` class (a prefix tree) for lowercase words with three operations: add a word, check
 whether an exact word was added, and check whether any added word begins with a given prefix.

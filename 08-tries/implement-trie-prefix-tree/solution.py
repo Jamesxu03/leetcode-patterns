@@ -1,6 +1,6 @@
 """
 Implement Trie Prefix Tree | NeetCode 150 | Tries | Medium | LeetCode #208
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: a trie stores words letter by letter along paths from a shared root. Each node
 maps a character to a child node and has a flag saying "a word ends here". Words with

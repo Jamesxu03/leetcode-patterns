@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Tries · Medium · LeetCode #211
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Build a `WordDictionary` that stores lowercase words and answers pattern queries. A pattern is a
 word where some letters may be replaced by `.`, and a `.` matches any single letter. `search`
