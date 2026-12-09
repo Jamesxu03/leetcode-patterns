@@ -1,6 +1,6 @@
 """
 Single Number | NeetCode 150 | Bit Manipulation | Easy | LeetCode #136
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: XOR all the numbers together. x ^ x = 0 and x ^ 0 = x, and XOR does not care
 about order, so every pair cancels out and only the lonely number is left.

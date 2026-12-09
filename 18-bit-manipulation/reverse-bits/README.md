@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Bit Manipulation · Easy · LeetCode #190
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Treat the input as an unsigned number written with exactly 32 binary digits (leading zeros
 included). Reverse the order of those 32 digits, so the last bit becomes the first, and return the

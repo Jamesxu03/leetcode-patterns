@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Bit Manipulation · Medium · LeetCode #7
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Take a 32-bit signed integer and write its decimal digits in the opposite order, keeping the sign.
 If the reversed number doesn't fit in a 32-bit signed integer (−2³¹ to 2³¹ − 1), return 0. Pretend

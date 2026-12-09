@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Bit Manipulation · Medium · LeetCode #371
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Add two 32-bit signed integers `a` and `b` (they can be negative) and return the sum, **without
 using `+` or `-`**. You have to build addition out of bit operations.

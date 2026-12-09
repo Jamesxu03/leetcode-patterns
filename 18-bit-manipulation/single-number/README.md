@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Bit Manipulation · Easy · LeetCode #136
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get a non-empty list of integers. Every value shows up exactly twice, except one value that
 shows up only once. Find that lonely value, using linear time and only a constant amount of extra

@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Bit Manipulation · Easy · LeetCode #268
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 A list of length `n` holds distinct numbers taken from `0, 1, 2, …, n`. That range has `n + 1`
 numbers, so exactly one is absent. Return the absent one, ideally in one pass with O(1) extra

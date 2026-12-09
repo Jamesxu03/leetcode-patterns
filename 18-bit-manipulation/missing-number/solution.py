@@ -1,6 +1,6 @@
 """
 Missing Number | NeetCode 150 | Bit Manipulation | Easy | LeetCode #268
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: XOR together every index 0..n and every value in the list. Each number that is
 present appears twice (once as an index, once as a value) and cancels; the missing

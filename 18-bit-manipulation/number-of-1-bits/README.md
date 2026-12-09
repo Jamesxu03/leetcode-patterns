@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Bit Manipulation · Easy · LeetCode #191
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Given a non-negative integer that fits in 32 bits, return how many of its binary digits are 1
 (this count is also called the Hamming weight or popcount).

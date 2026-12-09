@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Bit Manipulation · Easy · LeetCode #338
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Given a non-negative integer `n`, build a list of length `n + 1` where position `i` holds how many
 1s are in the binary form of `i`, for every `i` from 0 to `n`. Aim for one pass, without counting
