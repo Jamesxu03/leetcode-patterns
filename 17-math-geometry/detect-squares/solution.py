@@ -1,6 +1,6 @@
 """
 Detect Squares | NeetCode 150 | Math & Geometry | Medium | LeetCode #2013
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: count how many times each point was added. For a query point, try every stored
 point as the opposite (diagonal) corner: it must differ in x and y by the same

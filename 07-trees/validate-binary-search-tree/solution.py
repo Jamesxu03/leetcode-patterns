@@ -1,6 +1,6 @@
 """
 Validate Binary Search Tree | NeetCode 150 | Trees | Medium | LeetCode #98
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: every node must fit inside an open interval (low, high) set by its ancestors.
 Going left tightens the upper bound to the parent's value; going right tightens the

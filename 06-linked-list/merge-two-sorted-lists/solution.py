@@ -1,6 +1,6 @@
 """
 Merge Two Sorted Lists | NeetCode 150 | Linked List | Easy | LeetCode #21
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: build the result behind a dummy node. Repeatedly attach the smaller of the
 two current heads to the tail and advance in that list. When one list runs out,

@@ -1,6 +1,6 @@
 """
 Pacific Atlantic Water Flow | NeetCode 150 | Graphs | Medium | LeetCode #417
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: work backwards from the oceans. Start a search from every cell touching
 the Pacific and walk "uphill" (to neighbours at least as high); everything we

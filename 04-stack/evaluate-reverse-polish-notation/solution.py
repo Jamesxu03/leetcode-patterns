@@ -1,6 +1,6 @@
 """
 Evaluate Reverse Polish Notation | NeetCode 150 | Stack | Medium | LeetCode #150
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: in postfix order an operator always applies to the two most recent values,
 so keep values on a stack; on an operator pop two, combine them, push the result.

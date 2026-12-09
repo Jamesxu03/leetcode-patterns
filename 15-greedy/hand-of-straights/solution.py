@@ -1,6 +1,6 @@
 """
 Hand of Straights | NeetCode 150 | Greedy | Medium | LeetCode #846
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: the smallest card left must start a group, because nothing smaller exists to put
 it after. So repeatedly take the smallest remaining value (min-heap of distinct values)

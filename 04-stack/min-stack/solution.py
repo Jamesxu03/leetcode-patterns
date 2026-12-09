@@ -1,6 +1,6 @@
 """
 Min Stack | NeetCode 150 | Stack | Medium | LeetCode #155
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: keep a second stack in lockstep with the main one. Its top always holds the
 minimum of everything currently in the main stack, so push, pop, top and getMin

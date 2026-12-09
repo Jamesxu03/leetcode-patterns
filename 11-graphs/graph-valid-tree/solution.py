@@ -1,6 +1,6 @@
 """
 Graph Valid Tree | NeetCode 150 | Graphs | Medium | LeetCode #261
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: a tree on n nodes has exactly n - 1 edges AND is connected. With exactly
 n - 1 edges, "connected" also rules out cycles. So check the edge count, then

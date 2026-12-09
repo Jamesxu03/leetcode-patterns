@@ -1,6 +1,6 @@
 """
 Happy Number | NeetCode 150 | Math & Geometry | Easy | LeetCode #202
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: repeatedly replacing n by the sum of its squared digits either reaches 1 or
 falls into a loop. Detect the loop with slow and fast pointers (Floyd), so no set

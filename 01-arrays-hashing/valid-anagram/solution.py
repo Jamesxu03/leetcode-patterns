@@ -1,6 +1,6 @@
 """
 Valid Anagram | NeetCode 150 | Arrays & Hashing | Easy | LeetCode #242
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: two strings are anagrams exactly when every character appears the same number
 of times in both. Count characters of s up, count characters of t down, and check

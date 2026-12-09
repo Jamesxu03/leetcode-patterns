@@ -1,6 +1,6 @@
 """
 Jump Game | NeetCode 150 | Greedy | Medium | LeetCode #55
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: work backwards with a "goal" index that we know can reach the end. Start with the
 goal at the last index. Any earlier index i with i + nums[i] >= goal can reach the goal,

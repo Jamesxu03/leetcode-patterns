@@ -1,6 +1,6 @@
 """
 Copy List With Random Pointer | NeetCode 150 | Linked List | Medium | LeetCode #138
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: two passes with a map from each original node to its copy. Pass 1 creates
 every copy (values only). Pass 2 wires each copy's next and random by looking up

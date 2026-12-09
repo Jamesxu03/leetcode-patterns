@@ -1,6 +1,6 @@
 """
 Regular Expression Matching | NeetCode 150 | 2-D Dynamic Programming | Hard | LeetCode #10
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: dp[i][j] = does the suffix s[i:] match the pattern suffix p[j:]? Fill from the end.
 A plain char or '.' must match one char and move both pointers (diagonal). A 'x*' pair

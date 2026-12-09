@@ -1,6 +1,6 @@
 """
 Median of Two Sorted Arrays | NeetCode 150 | Binary Search | Hard | LeetCode #4
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: the median splits the merged list into a left half and a right half. Binary
 search how many of the left-half elements come from the shorter array A (the rest

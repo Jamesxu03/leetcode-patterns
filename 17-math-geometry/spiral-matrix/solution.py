@@ -1,6 +1,6 @@
 """
 Spiral Matrix | NeetCode 150 | Math & Geometry | Medium | LeetCode #54
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: keep four walls (top, bottom, left, right). Walk the top row, the right
 column, the bottom row and the left column, pulling the matching wall inward after

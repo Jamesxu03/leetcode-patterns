@@ -1,6 +1,6 @@
 """
 Word Break | NeetCode 150 | 1-D Dynamic Programming | Medium | LeetCode #139
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: dp[i] is True if the first i letters can be split into dictionary words. The
 prefix of length i works if some word w ends exactly at i and the part before it,

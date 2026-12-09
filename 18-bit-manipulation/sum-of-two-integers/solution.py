@@ -1,6 +1,6 @@
 """
 Sum of Two Integers | NeetCode 150 | Bit Manipulation | Medium | LeetCode #371
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: a ^ b adds the bits without carrying, and (a & b) << 1 is exactly the carry.
 Repeat with those two until the carry is 0. Python ints never overflow, so keep

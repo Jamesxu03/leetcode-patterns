@@ -1,6 +1,6 @@
 """
 LRU Cache | NeetCode 150 | Linked List | Medium | LeetCode #146
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: a hash map gives O(1) lookup of a key's node; a doubly linked list keeps
 nodes in usage order (least recent next to the left dummy, most recent next to

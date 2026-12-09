@@ -1,6 +1,6 @@
 """
 Distinct Subsequences | NeetCode 150 | 2-D Dynamic Programming | Hard | LeetCode #115
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: dp[i][j] = number of ways to pick the first j chars of t, in order, out of the first
 i chars of s. The i-th char of s is either skipped (dp[i-1][j]) or, if it equals the j-th

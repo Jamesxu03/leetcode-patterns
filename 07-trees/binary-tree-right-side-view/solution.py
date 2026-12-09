@@ -1,6 +1,6 @@
 """
 Binary Tree Right Side View | NeetCode 150 | Trees | Medium | LeetCode #199
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: standing to the right of the tree you see exactly one node per level: the
 rightmost one. Do a level-by-level BFS and keep the last node popped in each level.

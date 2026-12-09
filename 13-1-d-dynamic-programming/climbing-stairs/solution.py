@@ -1,6 +1,6 @@
 """
 Climbing Stairs | NeetCode 150 | 1-D Dynamic Programming | Easy | LeetCode #70
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: the last move onto step i is either a 1-step from i - 1 or a 2-step from i - 2,
 so ways(i) = ways(i - 1) + ways(i - 2), the Fibonacci recurrence. Only the last two

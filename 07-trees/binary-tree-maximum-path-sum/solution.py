@@ -1,6 +1,6 @@
 """
 Binary Tree Maximum Path Sum | NeetCode 150 | Trees | Hard | LeetCode #124
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: every path has a single top node where it bends. Post-order DFS returns the best
 sum of a path going straight DOWN from a node (one side only), and at each node also

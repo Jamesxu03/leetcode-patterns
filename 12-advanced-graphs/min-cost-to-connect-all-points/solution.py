@@ -1,6 +1,6 @@
 """
 Min Cost to Connect All Points | NeetCode 150 | Advanced Graphs | Medium | LeetCode #1584
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: this is a minimum spanning tree on a complete graph where the edge weight is the
 Manhattan distance. Prim's algorithm grows the tree from point 0, always attaching the

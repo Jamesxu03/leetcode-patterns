@@ -1,6 +1,6 @@
 """
 Find The Duplicate Number | NeetCode 150 | Linked List | Medium | LeetCode #287
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: read the array as a linked list where index i points to index nums[i].
 Two indices point to the duplicate value, so the walk from index 0 enters a cycle

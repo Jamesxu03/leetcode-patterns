@@ -1,6 +1,6 @@
 """
 Clone Graph | NeetCode 150 | Graphs | Medium | LeetCode #133
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: DFS over the original graph with a map old node -> its copy. The first
 time we reach a node we create its copy and store it BEFORE visiting the

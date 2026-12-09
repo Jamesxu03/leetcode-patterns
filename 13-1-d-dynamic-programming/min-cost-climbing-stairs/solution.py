@@ -1,6 +1,6 @@
 """
 Min Cost Climbing Stairs | NeetCode 150 | 1-D Dynamic Programming | Easy | LeetCode #746
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: let dp(i) be the cheapest way to stand on step i (the top is step n). You get to
 step i from i - 1 by paying cost[i - 1], or from i - 2 by paying cost[i - 2], so

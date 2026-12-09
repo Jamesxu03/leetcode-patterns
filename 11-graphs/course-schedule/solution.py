@@ -1,6 +1,6 @@
 """
 Course Schedule | NeetCode 150 | Graphs | Medium | LeetCode #207
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: courses are nodes, prerequisites are directed edges. You can finish
 everything exactly when the graph has no cycle. DFS with three states finds a

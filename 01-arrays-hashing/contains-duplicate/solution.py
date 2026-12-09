@@ -1,6 +1,6 @@
 """
 Contains Duplicate | NeetCode 150 | Arrays & Hashing | Easy | LeetCode #217
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: walk the list once and keep a set of the values already seen. The first value
 that is already in the set is a repeat, so we can stop early and return True.

@@ -1,6 +1,6 @@
 """
 Palindromic Substrings | NeetCode 150 | 1-D Dynamic Programming | Medium | LeetCode #647
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: same centre expansion as Longest Palindromic Substring, but count instead of
 keeping the longest. Every successful expansion step is one more palindrome.

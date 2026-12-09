@@ -1,6 +1,6 @@
 """
 Longest Increasing Path In a Matrix | NeetCode 150 | 2-D Dynamic Programming | Hard | LeetCode #329
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: best[r][c] = length of the longest strictly increasing path that starts at (r, c).
 It is 1 + the best of any larger neighbour. DFS from every cell and cache each answer,

@@ -1,6 +1,6 @@
 """
 Same Tree | NeetCode 150 | Trees | Easy | LeetCode #100
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: walk both trees in lockstep. Two positions match if both are empty, or both have
 a node with the same value and their left subtrees match and their right subtrees match.

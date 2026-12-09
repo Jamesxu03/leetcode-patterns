@@ -1,6 +1,6 @@
 """
 Design Add And Search Words Data Structure | NeetCode 150 | Tries | Medium | LeetCode #211
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: store words in a trie. Searching a pattern is a DFS down the trie: a normal
 letter follows its one child, while a '.' wildcard tries every child and succeeds if

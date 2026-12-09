@@ -1,6 +1,6 @@
 """
 Decode Ways | NeetCode 150 | 1-D Dynamic Programming | Medium | LeetCode #91
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: let dp(i) be the number of ways to decode the first i digits. The last piece is
 either one digit (valid if it is not 0) or two digits (valid if 10..26), so

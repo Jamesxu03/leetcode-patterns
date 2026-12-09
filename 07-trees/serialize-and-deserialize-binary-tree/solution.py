@@ -1,6 +1,6 @@
 """
 Serialize And Deserialize Binary Tree | NeetCode 150 | Trees | Hard | LeetCode #297
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: write the tree in preorder, putting an "N" marker for every missing child.
 With the markers, preorder alone is enough to rebuild the exact shape: read the

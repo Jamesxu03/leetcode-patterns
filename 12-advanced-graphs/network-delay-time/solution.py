@@ -1,6 +1,6 @@
 """
 Network Delay Time | NeetCode 150 | Advanced Graphs | Medium | LeetCode #743
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: Dijkstra from node k. A min-heap always hands us the closest node not yet
 settled, and once a node is popped its arrival time is final. The answer is the

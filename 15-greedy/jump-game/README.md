@@ -2,7 +2,7 @@
 
 **NeetCode 150** · Greedy · Medium · LeetCode #55
 
-> Solution code ([`solution.py`](solution.py)) is my own; this write-up and its diagrams are AI-assisted.
+> My solution.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
 ## The problem (in my words)

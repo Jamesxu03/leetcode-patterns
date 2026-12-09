@@ -1,6 +1,6 @@
 """
 Swim In Rising Water | NeetCode 150 | Advanced Graphs | Hard | LeetCode #778
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: the time a path needs is the highest cell on it. Run Dijkstra where a path's
 cost is its maximum height instead of its sum: a min-heap always extends the path

@@ -1,6 +1,6 @@
 """
 Reverse Integer | NeetCode 150 | Bit Manipulation | Medium | LeetCode #7
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: pop digits off the end of |x| with % 10 and push them onto the answer with
 * 10. Before each push, check that the answer cannot pass the 32-bit limit, so we

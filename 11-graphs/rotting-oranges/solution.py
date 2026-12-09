@@ -1,6 +1,6 @@
 """
 Rotting Oranges | NeetCode 150 | Graphs | Medium | LeetCode #994
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: multi-source BFS. All rotten oranges start in the queue; each BFS "layer"
 is one minute, in which every rotten orange rots its fresh neighbours. Count

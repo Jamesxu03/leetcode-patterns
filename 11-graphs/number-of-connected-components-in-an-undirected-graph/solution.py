@@ -1,6 +1,6 @@
 """
 Number of Connected Components In An Undirected Graph | NeetCode 150 | Graphs | Medium | LeetCode #323
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: union-find. Start with n separate components. Each edge that joins two
 nodes with different roots merges two components into one, so the count drops

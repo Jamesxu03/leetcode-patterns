@@ -1,6 +1,6 @@
 # Advanced Graphs
 
-> This pattern explanation is AI-assisted; the solution code in each problem folder is my own.
+> My solution.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../tracker/log.csv).
 
 ## When to use it

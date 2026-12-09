@@ -1,6 +1,6 @@
 """
 Valid Parentheses | NeetCode 150 | Stack | Easy | LeetCode #20
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: a closing bracket must match the most recent opening bracket that is still
 unmatched, and "most recent" is exactly the top of a stack. Push openers, pop on

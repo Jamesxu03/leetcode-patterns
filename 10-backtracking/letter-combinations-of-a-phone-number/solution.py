@@ -1,6 +1,6 @@
 """
 Letter Combinations of a Phone Number | NeetCode 150 | Backtracking | Medium | LeetCode #17
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: one recursion level per digit. At level i, try each letter that digit
 maps to, append it, and move to the next digit. When the string is as long as

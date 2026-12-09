@@ -1,6 +1,6 @@
 """
 Longest Repeating Character Replacement | NeetCode 150 | Sliding Window | Medium | LeetCode #424
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: a window can be turned into one repeated letter if
 (window length - count of its most common letter) <= k. Grow the window with r; when it

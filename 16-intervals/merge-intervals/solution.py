@@ -1,6 +1,6 @@
 """
 Merge Intervals | NeetCode 150 | Intervals | Medium | LeetCode #56
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: sort by start. Then an interval can only overlap the LAST merged interval, so walk
 once: if it starts before the last one ends, stretch the last one; otherwise start a new one.

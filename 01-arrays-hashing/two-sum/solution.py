@@ -1,6 +1,6 @@
 """
 Two Sum | NeetCode 150 | Arrays & Hashing | Easy | LeetCode #1
-My own solution. Rationale and diagrams: README.md in this folder.
+My solution. Rationale and diagrams: README.md in this folder.
 
 Idea: for each number x, the partner we need is target - x. Remember every number
 we've seen in a hash map (value -> index) so the partner check is O(1).

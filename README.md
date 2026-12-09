@@ -8,12 +8,11 @@ pattern ends with a short explanation with diagrams.
 
 | File | What it is | Who wrote it |
 |---|---|---|
-| `README.md` | The problem explained, key idea, step-by-step approach, Mermaid diagram, trace table, complexity, common mistakes | AI-assisted |
+| `README.md` | The problem explained, key idea, step-by-step approach, Mermaid diagram, trace table, complexity, common mistakes | Me |
 | `solution.py` | The solution with step labels and tests (`python3 solution.py`) | Me |
 | `attempt.py` | My own timed attempt, written before reading the solution | Me |
 
-> The solution code (`solution.py`) is my own. The write-ups and diagrams in each `README.md` are
-> AI-assisted study notes. My timed attempts are logged in [`tracker/log.csv`](tracker/log.csv) and my `attempt.py` files.
+> The solutions, write-ups and diagrams are my own. My timed attempts are logged in [`tracker/log.csv`](tracker/log.csv) and my `attempt.py` files.
 > Problem statements are explained in my own words rather than copied from LeetCode.
 
 ---

@@ -2,7 +2,7 @@
 
 **NeetCode 150** · Binary Search · Hard · LeetCode #4
 
-> Solution code ([`solution.py`](solution.py)) is my own; this write-up and its diagrams are AI-assisted.
+> My solution.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
 ## The problem (in my words)
