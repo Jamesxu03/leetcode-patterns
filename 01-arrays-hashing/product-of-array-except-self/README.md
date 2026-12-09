@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Arrays & Hashing · Medium · LeetCode #238
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Given a list of integers, build a new list of the same length where each position holds the
 product of **all the other** numbers (everything except the one at that position). You must do it

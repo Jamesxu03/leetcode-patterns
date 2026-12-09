@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Arrays & Hashing · Medium · LeetCode #271
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Write two methods. `encode` squashes a list of strings into one single string; `decode` takes
 that single string and rebuilds the exact original list. The strings can contain any characters

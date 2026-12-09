@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Arrays & Hashing · Easy · LeetCode #217
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You're given a list of integers. Answer one yes/no question: does any value show up more than
 once? Return `True` if some value repeats, `False` if every value is unique.

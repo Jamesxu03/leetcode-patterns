@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Arrays & Hashing · Easy · LeetCode #1
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get a list of integers `nums` and a number `target`. Exactly two different positions in the
 list hold numbers that add up to `target`. Return those two positions (indices). You can't use

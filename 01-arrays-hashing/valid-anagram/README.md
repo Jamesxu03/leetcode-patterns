@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Arrays & Hashing · Easy · LeetCode #242
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Two strings `s` and `t` are given. Decide whether `t` can be made by shuffling the letters of
 `s`, using every letter exactly as many times as it appears in `s`. Return `True` or `False`.

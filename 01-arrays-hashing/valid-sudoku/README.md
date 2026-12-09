@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Arrays & Hashing · Medium · LeetCode #36
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get a 9×9 grid of strings: a digit `"1"`–`"9"` or `"."` for an empty cell. Check only the
 cells that are filled: no digit may appear twice in the same row, the same column, or the same

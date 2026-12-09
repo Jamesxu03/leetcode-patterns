@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Arrays & Hashing · Medium · LeetCode #49
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get a list of lowercase words. Put the words into buckets so that two words share a bucket
 exactly when one is a rearrangement of the other's letters. Return the list of buckets; the order

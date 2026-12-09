@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Arrays & Hashing · Medium · LeetCode #347
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Given a list of integers and a number `k`, return the `k` values that occur most often. The
 answer is guaranteed to be unambiguous (no ties at the cut-off), and you may return the values

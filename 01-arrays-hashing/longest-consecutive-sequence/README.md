@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Arrays & Hashing · Medium · LeetCode #128
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get an unsorted list of integers. Find the length of the longest run of whole numbers that
 go up by exactly 1 each time (like 7, 8, 9, 10), where each number in the run appears somewhere in

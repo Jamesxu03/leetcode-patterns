@@ -1,6 +1,6 @@
 """
 Product of Array Except Self | NeetCode 150 | Arrays & Hashing | Medium | LeetCode #238
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: the answer at i is (product of everything left of i) * (product of everything
 right of i). A left-to-right pass writes the prefix products into the output, then a
