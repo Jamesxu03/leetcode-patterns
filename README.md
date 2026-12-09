@@ -4,8 +4,17 @@ I'm working through the **NeetCode 150** in **Python**, one pattern at a time. F
 problem I draw it, solve it, step through my code, and write it up in my own words. Each
 pattern ends with a short explanation with diagrams.
 
-> Problem statements are not copied here: each solution links to the problem on LeetCode.
-> Code, diagrams and explanations are my own.
+**What's in each problem folder** (e.g. [`01-arrays-hashing/two-sum/`](01-arrays-hashing/two-sum/)):
+
+| File | What it is | Who wrote it |
+|---|---|---|
+| `README.md` | The problem explained, key idea, step-by-step approach, Mermaid diagram, trace table, complexity, common mistakes | AI-assisted worked example |
+| `solution.py` | The reference solution with step labels and tests (`python3 solution.py`) | AI-assisted worked example |
+| `attempt.py` | My own timed attempt, written before reading the worked example | Me |
+
+> The worked examples are study references, kept separate from my own work. What I solved
+> myself is counted only from my log ([`tracker/log.csv`](tracker/log.csv)) and my `attempt.py` files.
+> Problem statements are explained in my own words rather than copied from LeetCode.
 
 ---
 
@@ -134,7 +143,7 @@ flowchart TD
 ```
 leetcode-patterns/
 ├── README.md                     ← this plan + progress
-├── neetcode150.md                ← all 150 problems, ticked automatically
+├── neetcode150.md                ← all 150 problems: worked example + my progress
 ├── review.md                     ← spaced-redo queue (generated)
 ├── tracker/                      ← log.csv, neetcode150.csv, scripts, charts
 ├── log/
@@ -144,9 +153,10 @@ leetcode-patterns/
 │   └── pattern-explanation.md
 └── 01-arrays-hashing/
     ├── README.md                 ← the pattern explanation, with diagrams
-    ├── diagrams/
-    │   └── 0001-two-sum.excalidraw.png
-    └── 0001_two_sum.py
+    └── two-sum/
+        ├── README.md             ← problem, rationale, diagrams (worked example)
+        ├── solution.py           ← reference solution + tests (worked example)
+        └── attempt.py            ← my own attempt
 ```
 
 One folder per category, numbered in roadmap order (`01-…` to `18-…`).
@@ -167,8 +177,8 @@ date,number,title,slug,difficulty,category,minutes,hint,redos,notes
 
 The `slug` is the last part of the LeetCode URL (`leetcode.com/problems/two-sum/` → `two-sum`).
 For NeetCode 150 problems the title, difficulty and category are filled in from
-[`tracker/neetcode150.csv`](tracker/neetcode150.csv), so they can stay empty. Name solution files
-`<number>_<slug_with_underscores>.py` (e.g. `0001_two_sum.py`) and the checklist links them. The daily activity before I started logging
+[`tracker/neetcode150.csv`](tracker/neetcode150.csv), so they can stay empty. Save my own code as
+`attempt.py` in the problem's folder (e.g. `01-arrays-hashing/two-sum/attempt.py`) and the checklist links it. The daily activity before I started logging
 (from 7 Oct 2026) is imported from my public LeetCode profile by
 [`tracker/fetch_leetcode.py`](tracker/fetch_leetcode.py): real submission counts per day, not estimates.
 
@@ -177,41 +187,42 @@ _Last updated 09 Dec 2026 by `tracker/update.py`._
 
 | Since 07 Oct 2026 | |
 |---|---|
+| Worked examples written (solution, rationale, diagram) | 150 / 150 |
+| NeetCode 150 solved by me (from my log) | 0 / 150 (Easy 0, Medium 0, Hard 0) |
+| Other problems logged | 0 |
 | Days active | 0 of 64 |
 | Current streak | 0 days |
 | Longest streak | 0 days |
-| NeetCode 150 solved | 0 / 150 (Easy 0, Medium 0, Hard 0) |
-| Other problems logged | 0 |
 
 ![NeetCode 150 roadmap with my progress](tracker/roadmap.svg)
 
-Every problem, ticked as I solve it: **[neetcode150.md](neetcode150.md)**
+Every problem, with its worked example and my progress: **[neetcode150.md](neetcode150.md)**
 
 ![Daily activity](tracker/heatmap.svg)
 
 ![Activity per week](tracker/weekly.svg)
 
-| # | Category | Solved | Explanation |
-|---|---|---|---|
-| 01 | Arrays & Hashing | 0 / 9 | — |
-| 02 | Two Pointers | 0 / 5 | — |
-| 03 | Sliding Window | 0 / 6 | — |
-| 04 | Stack | 0 / 6 | — |
-| 05 | Binary Search | 0 / 7 | — |
-| 06 | Linked List | 0 / 11 | — |
-| 07 | Trees | 0 / 15 | — |
-| 08 | Tries | 0 / 3 | — |
-| 09 | Heap / Priority Queue | 0 / 7 | — |
-| 10 | Backtracking | 0 / 10 | — |
-| 11 | Graphs | 0 / 13 | — |
-| 12 | Advanced Graphs | 0 / 6 | — |
-| 13 | 1-D Dynamic Programming | 0 / 12 | — |
-| 14 | 2-D Dynamic Programming | 0 / 11 | — |
-| 15 | Greedy | 0 / 8 | — |
-| 16 | Intervals | 0 / 6 | — |
-| 17 | Math & Geometry | 0 / 8 | — |
-| 18 | Bit Manipulation | 0 / 7 | — |
-| | **Total** | **0 / 150** | **0 / 18** |
+| # | Category | Worked examples | Solved by me | Explanation |
+|---|---|---|---|---|
+| 01 | Arrays & Hashing | 9 / 9 ✅ | 0 / 9 | [Arrays & Hashing pattern](01-arrays-hashing/README.md) |
+| 02 | Two Pointers | 5 / 5 ✅ | 0 / 5 | [Two Pointers pattern](02-two-pointers/README.md) |
+| 03 | Sliding Window | 6 / 6 ✅ | 0 / 6 | [Sliding Window pattern](03-sliding-window/README.md) |
+| 04 | Stack | 6 / 6 ✅ | 0 / 6 | [Stack pattern](04-stack/README.md) |
+| 05 | Binary Search | 7 / 7 ✅ | 0 / 7 | [Binary Search pattern](05-binary-search/README.md) |
+| 06 | Linked List | 11 / 11 ✅ | 0 / 11 | [Linked List pattern](06-linked-list/README.md) |
+| 07 | Trees | 15 / 15 ✅ | 0 / 15 | [Trees pattern](07-trees/README.md) |
+| 08 | Tries | 3 / 3 ✅ | 0 / 3 | [Tries pattern](08-tries/README.md) |
+| 09 | Heap / Priority Queue | 7 / 7 ✅ | 0 / 7 | [Heap / Priority Queue pattern](09-heap-priority-queue/README.md) |
+| 10 | Backtracking | 10 / 10 ✅ | 0 / 10 | [Backtracking pattern](10-backtracking/README.md) |
+| 11 | Graphs | 13 / 13 ✅ | 0 / 13 | [Graphs pattern](11-graphs/README.md) |
+| 12 | Advanced Graphs | 6 / 6 ✅ | 0 / 6 | [Advanced Graphs pattern](12-advanced-graphs/README.md) |
+| 13 | 1-D Dynamic Programming | 12 / 12 ✅ | 0 / 12 | [1-D Dynamic Programming pattern](13-1-d-dynamic-programming/README.md) |
+| 14 | 2-D Dynamic Programming | 11 / 11 ✅ | 0 / 11 | [2-D Dynamic Programming pattern](14-2-d-dynamic-programming/README.md) |
+| 15 | Greedy | 8 / 8 ✅ | 0 / 8 | [Greedy pattern](15-greedy/README.md) |
+| 16 | Intervals | 6 / 6 ✅ | 0 / 6 | [Intervals pattern](16-intervals/README.md) |
+| 17 | Math & Geometry | 8 / 8 ✅ | 0 / 8 | [Math & Geometry pattern](17-math-geometry/README.md) |
+| 18 | Bit Manipulation | 7 / 7 ✅ | 0 / 7 | [Bit Manipulation pattern](18-bit-manipulation/README.md) |
+| | **Total** | **150 / 150** | **0 / 150** | **18 / 18** |
 <!-- PROGRESS:END -->
 
 ---
