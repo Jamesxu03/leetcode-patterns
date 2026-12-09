@@ -27,8 +27,8 @@ jobs:
         run: python3 tracker/update.py
       - name: Commit changes
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "James"
+          git config user.email "185062628+Jamesxu03@users.noreply.github.com"
           git add -A tracker README.md review.md neetcode150.md
           git diff --cached --quiet || git commit -m "Update tracker"
           git push
