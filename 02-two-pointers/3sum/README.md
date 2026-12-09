@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Two Pointers · Medium · LeetCode #15
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Given a list of integers, find every group of three numbers (taken from three different
 positions) whose sum is exactly 0. Report each distinct group of **values** only once, even if

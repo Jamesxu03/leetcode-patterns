@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Two Pointers · Medium · LeetCode #11
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Picture vertical walls standing at positions 0, 1, 2, … with heights given by the list `height`.
 Pick any two walls; together with the ground they hold water up to the height of the **shorter**

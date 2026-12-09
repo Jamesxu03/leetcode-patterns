@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Two Pointers · Hard · LeetCode #42
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 The list `height` describes a row of 1-wide columns of blocks standing side by side. After a
 heavy rain, water settles in every dip between taller columns and runs off at the two ends. Return

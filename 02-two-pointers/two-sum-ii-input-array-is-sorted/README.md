@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Two Pointers · Medium · LeetCode #167
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Same as Two Sum, but the list `numbers` is already sorted from smallest to largest, positions are
 counted **starting at 1**, and you must use only O(1) extra memory. Exactly one pair of different

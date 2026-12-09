@@ -1,6 +1,6 @@
 """
 Trapping Rain Water | NeetCode 150 | Two Pointers | Hard | LeetCode #42
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: water above a bar = min(tallest bar to its left, tallest bar to its right) - bar.
 Walk two pointers inward, keeping left_max and right_max. Whichever side has the smaller

@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Two Pointers · Easy · LeetCode #125
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Given a string, throw away everything that isn't a letter or a digit and treat upper- and
 lowercase as the same. Does what's left read the same forwards and backwards? Return `True` or

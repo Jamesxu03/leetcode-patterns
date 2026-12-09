@@ -1,6 +1,6 @@
 """
 Container With Most Water | NeetCode 150 | Two Pointers | Medium | LeetCode #11
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: start with the widest container (first and last line). The area is limited by
 the shorter line, so moving the taller one inward can never help: always move the
