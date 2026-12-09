@@ -1,6 +1,6 @@
 """
 Construct Binary Tree From Preorder And Inorder Traversal | NeetCode 150 | Trees | Medium | LeetCode #105
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: preorder lists each root before its subtrees, so reading preorder left to right
 gives the next root to create. Its position in inorder splits the remaining values

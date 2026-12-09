@@ -1,6 +1,6 @@
 """
 Permutation In String | NeetCode 150 | Sliding Window | Medium | LeetCode #567
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: a permutation of s1 is any window of s2 with exactly the same letter counts.
 Slide a fixed-size window (length of s1) over s2 and keep `matches` = how many of the

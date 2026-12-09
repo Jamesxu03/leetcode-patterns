@@ -1,6 +1,6 @@
 """
 Rotate Image | NeetCode 150 | Math & Geometry | Medium | LeetCode #48
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: a 90-degree clockwise turn equals two simple in-place moves: transpose the
 matrix (swap across the main diagonal), then reverse every row.

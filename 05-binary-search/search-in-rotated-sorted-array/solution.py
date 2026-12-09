@@ -1,6 +1,6 @@
 """
 Search In Rotated Sorted Array | NeetCode 150 | Binary Search | Medium | LeetCode #33
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: cut the range at the middle and at least one half is plain sorted. Check
 whether the target falls inside that sorted half's value range: if yes search

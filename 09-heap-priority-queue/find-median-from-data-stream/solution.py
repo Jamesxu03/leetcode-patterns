@@ -1,6 +1,6 @@
 """
 Find Median From Data Stream | NeetCode 150 | Heap / Priority Queue | Hard | LeetCode #295
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: split the numbers into a lower half and an upper half. The lower half is a
 MAX-heap (its top is the biggest small number), the upper half a MIN-heap (its top is

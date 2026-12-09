@@ -1,6 +1,6 @@
 """
 Coin Change II | NeetCode 150 | 2-D Dynamic Programming | Medium | LeetCode #518
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: the 2-D table is (coins allowed so far) x (amount). Adding coin c to the allowed set:
 ways[a] = ways[a] without c (row above) + ways[a - c] with c (same row, to the left).

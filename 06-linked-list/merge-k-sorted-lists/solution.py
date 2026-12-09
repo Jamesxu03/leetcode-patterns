@@ -1,6 +1,6 @@
 """
 Merge K Sorted Lists | NeetCode 150 | Linked List | Hard | LeetCode #23
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: divide and conquer. Merge the lists in pairs (using the two-list merge),
 which halves the number of lists each round. After about log k rounds one list

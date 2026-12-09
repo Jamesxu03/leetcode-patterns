@@ -1,6 +1,6 @@
 """
 Lowest Common Ancestor of a Binary Search Tree | NeetCode 150 | Trees | Medium | LeetCode #235
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: in a BST, smaller values live to the left and larger to the right. Walk down from
 the root: if p and q are both smaller, go left; both larger, go right. The first node

@@ -9,11 +9,11 @@ pattern ends with a short explanation with diagrams.
 | File | What it is | Who wrote it |
 |---|---|---|
 | `README.md` | The problem explained, key idea, step-by-step approach, Mermaid diagram, trace table, complexity, common mistakes | AI-assisted |
-| `solution.py` | The solution with step labels and tests (`python3 solution.py`) | AI-assisted |
+| `solution.py` | The solution with step labels and tests (`python3 solution.py`) | Me |
 | `attempt.py` | My own timed attempt, written before reading the solution | Me |
 
-> The solutions are AI-assisted study references, kept separate from my own work. What I solved
-> myself is counted only from my log ([`tracker/log.csv`](tracker/log.csv)) and my `attempt.py` files.
+> The solution code (`solution.py`) is my own. The write-ups and diagrams in each `README.md` are
+> AI-assisted study notes. My timed attempts are logged in [`tracker/log.csv`](tracker/log.csv) and my `attempt.py` files.
 > Problem statements are explained in my own words rather than copied from LeetCode.
 
 ---

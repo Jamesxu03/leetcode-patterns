@@ -1,6 +1,6 @@
 """
 Design Twitter | NeetCode 150 | Heap / Priority Queue | Medium | LeetCode #355
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: each user keeps their own tweets in posting order, stamped with a global clock.
 A news feed is "merge k sorted lists, newest first, stop after 10": put the newest tweet

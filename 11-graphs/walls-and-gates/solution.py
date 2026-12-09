@@ -1,6 +1,6 @@
 """
 Walls And Gates | NeetCode 150 | Graphs | Medium | LeetCode #286
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: multi-source BFS. Put every gate (0) in the queue at once and expand in
 rings: the first time BFS reaches an empty room is by the shortest route from

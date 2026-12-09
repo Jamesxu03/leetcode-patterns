@@ -1,6 +1,6 @@
 """
 Maximum Product Subarray | NeetCode 150 | 1-D Dynamic Programming | Medium | LeetCode #152
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: a negative number turns the smallest product into the largest, so track both the
 max and the min product of a subarray ending at each position. The new max/min comes

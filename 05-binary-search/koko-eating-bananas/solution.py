@@ -1,6 +1,6 @@
 """
 Koko Eating Bananas | NeetCode 150 | Binary Search | Medium | LeetCode #875
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: binary search on the answer. A faster eating speed never needs more hours,
 so "can she finish in h hours at speed k?" flips from no to yes exactly once as k

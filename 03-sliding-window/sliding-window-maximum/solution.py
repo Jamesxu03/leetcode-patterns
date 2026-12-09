@@ -1,6 +1,6 @@
 """
 Sliding Window Maximum | NeetCode 150 | Sliding Window | Hard | LeetCode #239
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: keep a deque of indices whose values are in decreasing order (a monotonic queue).
 A new number pops every smaller number off the back, since those can never be a maximum

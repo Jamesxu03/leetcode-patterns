@@ -1,6 +1,6 @@
 """
 Alien Dictionary | NeetCode 150 | Advanced Graphs | Hard | LeetCode #269
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: each pair of neighbouring words tells us one rule at their first differing letter
 ("x comes before y"). Those rules form a directed graph over the letters, and a valid

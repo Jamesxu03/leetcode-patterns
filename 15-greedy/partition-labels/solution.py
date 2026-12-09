@@ -1,6 +1,6 @@
 """
 Partition Labels | NeetCode 150 | Greedy | Medium | LeetCode #763
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: record the last index of every letter. Walk the string while stretching the current
 part's end to the last index of each letter we meet. When the position reaches that end,

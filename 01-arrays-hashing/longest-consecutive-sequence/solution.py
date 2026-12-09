@@ -1,6 +1,6 @@
 """
 Longest Consecutive Sequence | NeetCode 150 | Arrays & Hashing | Medium | LeetCode #128
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: put every number in a set. A number x starts a run only if x - 1 is NOT in the
 set; from each such start, count x + 1, x + 2, ... while they're in the set. Every

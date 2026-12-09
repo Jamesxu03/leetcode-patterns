@@ -1,6 +1,6 @@
 """
 Best Time to Buy And Sell Stock With Cooldown | NeetCode 150 | 2-D Dynamic Programming | Medium | LeetCode #309
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: the DP table is day x state, with three states at the end of each day:
 hold (own a share), sold (sold today, so tomorrow is cooldown) and rest (no share, free to buy).

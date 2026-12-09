@@ -1,6 +1,6 @@
 """
 Number of Islands | NeetCode 150 | Graphs | Medium | LeetCode #200
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: scan the grid. Each time we meet land that no earlier island has claimed,
 that is a new island: count it, then BFS from it and turn every connected land

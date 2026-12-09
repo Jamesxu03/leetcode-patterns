@@ -1,6 +1,6 @@
 """
 Two Sum II Input Array Is Sorted | NeetCode 150 | Two Pointers | Medium | LeetCode #167
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: the list is sorted, so start with the smallest and largest numbers. If their sum
 is too big, the largest can't be in the answer, so move r left; if it's too small, move

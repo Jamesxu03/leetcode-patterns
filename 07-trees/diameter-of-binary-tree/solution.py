@@ -1,6 +1,6 @@
 """
 Diameter of Binary Tree | NeetCode 150 | Trees | Easy | LeetCode #543
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: every path has one highest node where it bends. The longest path bending at a
 node is (height of left subtree) + (height of right subtree) edges. One post-order DFS

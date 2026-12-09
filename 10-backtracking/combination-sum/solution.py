@@ -1,6 +1,6 @@
 """
 Combination Sum | NeetCode 150 | Backtracking | Medium | LeetCode #39
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: at index i, either use candidates[i] again (stay at i, so it can repeat)
 or move past it for good (go to i + 1). Moving forward only means every

@@ -1,6 +1,6 @@
 """
 Add Two Numbers | NeetCode 150 | Linked List | Medium | LeetCode #2
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: the digits are stored ones-place first, which is exactly the order of
 grade-school addition. Walk both lists together, add digit + digit + carry, write

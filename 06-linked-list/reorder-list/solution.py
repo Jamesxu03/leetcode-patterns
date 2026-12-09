@@ -1,6 +1,6 @@
 """
 Reorder List | NeetCode 150 | Linked List | Medium | LeetCode #143
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: the target order alternates front, back, front, back... So: find the middle
 with slow/fast pointers, cut the list there, reverse the second half, then weave

@@ -1,6 +1,6 @@
 """
 Reverse Nodes In K Group | NeetCode 150 | Linked List | Hard | LeetCode #25
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: handle the list one block of k nodes at a time. From the node before the
 block (group_prev), find the block's k-th node; if there isn't one, stop. Reverse

@@ -1,6 +1,6 @@
 """
 Binary Search | NeetCode 150 | Binary Search | Easy | LeetCode #704
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: the array is sorted, so comparing the target with the middle element tells
 us which half cannot contain it. Throw that half away and repeat until the target

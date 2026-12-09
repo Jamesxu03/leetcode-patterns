@@ -1,6 +1,6 @@
 """
 Longest Common Subsequence | NeetCode 150 | 2-D Dynamic Programming | Medium | LeetCode #1143
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: dp[i][j] = LCS length of the first i chars of text1 and the first j chars of text2.
 If the last chars match, extend the diagonal (1 + dp[i-1][j-1]); otherwise drop one

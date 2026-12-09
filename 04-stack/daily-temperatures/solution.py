@@ -1,6 +1,6 @@
 """
 Daily Temperatures | NeetCode 150 | Stack | Medium | LeetCode #739
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: keep a stack of days still waiting for a warmer day; their temperatures are
 decreasing from bottom to top. A new, warmer day pops every cooler day off the top

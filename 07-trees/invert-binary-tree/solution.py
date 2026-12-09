@@ -1,6 +1,6 @@
 """
 Invert Binary Tree | NeetCode 150 | Trees | Easy | LeetCode #226
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: a mirrored tree is a tree where every node has its left and right children
 swapped. So swap the two children of the current node, then do the same thing

@@ -1,6 +1,6 @@
 """
 Insert Interval | NeetCode 150 | Intervals | Medium | LeetCode #57
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: the list is already sorted and non-overlapping, so it splits into three runs:
 intervals entirely left of the new one, intervals that overlap it (merge them all into

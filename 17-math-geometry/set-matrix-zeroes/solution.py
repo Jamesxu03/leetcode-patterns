@@ -1,6 +1,6 @@
 """
 Set Matrix Zeroes | NeetCode 150 | Math & Geometry | Medium | LeetCode #73
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: use the first row and first column of the matrix itself as the "this row /
 this column must be zeroed" markers, with one extra flag for row 0 because cell

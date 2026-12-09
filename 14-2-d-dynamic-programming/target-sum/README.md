@@ -2,7 +2,7 @@
 
 **NeetCode 150** · 2-D Dynamic Programming · Medium · LeetCode #494
 
-> AI-assisted solution, kept as a study reference.
+> Solution code ([`solution.py`](solution.py)) is my own; this write-up and its diagrams are AI-assisted.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
 ## The problem (in my words)

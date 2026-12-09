@@ -1,6 +1,6 @@
 """
 Task Scheduler | NeetCode 150 | Heap / Priority Queue | Medium | LeetCode #621
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: simulate the clock greedily. At each time unit run the task type with the most
 copies left (max-heap of counts), then park it in a cooldown queue until it may run

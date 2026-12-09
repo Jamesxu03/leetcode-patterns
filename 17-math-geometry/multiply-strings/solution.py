@@ -1,6 +1,6 @@
 """
 Multiply Strings | NeetCode 150 | Math & Geometry | Medium | LeetCode #43
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: grade-school multiplication. Digit i of num1 times digit j of num2 (counted
 from the right) lands in slot i + j of the result, and anything over 9 carries into

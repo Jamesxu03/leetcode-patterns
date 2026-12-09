@@ -1,6 +1,6 @@
 """
 Max Area of Island | NeetCode 150 | Graphs | Medium | LeetCode #695
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: same flood fill as Number of Islands, but the fill also counts the cells
 it visits. Each island's count is its area; keep the largest. Visited land is

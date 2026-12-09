@@ -1,6 +1,6 @@
 """
 Edit Distance | NeetCode 150 | 2-D Dynamic Programming | Medium | LeetCode #72
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: dp[i][j] = fewest edits to turn the first i chars of word1 into the first j chars of
 word2. If the last chars match, no edit is needed (diagonal). Otherwise pay 1 for the

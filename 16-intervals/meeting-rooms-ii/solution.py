@@ -1,6 +1,6 @@
 """
 Meeting Rooms II | NeetCode 150 | Intervals | Medium | LeetCode #253
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: the rooms needed is the largest number of meetings running at the same moment.
 Sort start times and end times separately and sweep through the starts: before each

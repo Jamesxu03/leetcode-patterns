@@ -1,6 +1,6 @@
 """
 Find Minimum In Rotated Sorted Array | NeetCode 150 | Binary Search | Medium | LeetCode #153
-AI-assisted solution. Rationale and diagrams: README.md in this folder.
+My own solution. Rationale and diagrams: README.md in this folder.
 
 Idea: compare the middle with the right end. If nums[m] > nums[r], the drop (and
 so the minimum) is to the right of m. Otherwise m..r is sorted, so the minimum is
