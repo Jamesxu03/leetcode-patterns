@@ -27,40 +27,21 @@ Rules I keep: a 25-minute timer, no hints before 20 minutes, and I talk through 
 
 ## 2. Roadmap (order of patterns)
 
-Based on the NeetCode roadmap: an arrow means "learn this one first".
+The real [NeetCode roadmap](https://neetcode.io/roadmap), redrawn with my progress on each
+topic. Learn the topic above a line before the one below it. The picture updates itself as I log problems.
 
-```mermaid
-flowchart TD
-    AH["Arrays and Hashing"] --> TP["Two Pointers"]
-    AH --> ST["Stack"]
-    TP --> BS["Binary Search"]
-    TP --> SW["Sliding Window"]
-    TP --> LL["Linked List"]
-    BS --> TR["Trees"]
-    LL --> TR
-    TR --> TRI["Tries"]
-    TR --> HP["Heap / Priority Queue"]
-    TR --> BT["Backtracking"]
-    HP --> INT["Intervals"]
-    HP --> GR["Greedy"]
-    HP --> AG["Advanced Graphs"]
-    BT --> G["Graphs"]
-    BT --> DP1["1-D DP"]
-    G --> AG
-    G --> DP2["2-D DP"]
-    DP1 --> DP2
-    DP1 --> BIT["Bit Manipulation"]
-    BIT --> MG["Math and Geometry"]
-```
+![NeetCode 150 roadmap with my progress](tracker/roadmap.svg)
+
+All 150 problems with LeetCode links, ticked as I go: **[neetcode150.md](neetcode150.md)**
 
 ### Phases (at about 2 hours a day, ~10 problems a week)
 
 | Phase | Categories | Problems | Rough length |
 |---|---|---|---|
-| 1. Foundations | Arrays and Hashing, Two Pointers, Sliding Window, Stack, Binary Search | 34 | 3–4 weeks |
-| 2. Structures | Linked List, Trees, Tries, Heap, Backtracking | 45 | 4–5 weeks |
+| 1. Foundations | Arrays & Hashing, Two Pointers, Sliding Window, Stack, Binary Search | 33 | 3–4 weeks |
+| 2. Structures | Linked List, Trees, Tries, Heap / Priority Queue, Backtracking | 46 | 4–5 weeks |
 | 3. Graphs and DP | Graphs, Advanced Graphs, 1-D DP | 31 | 3 weeks |
-| 4. The rest | 2-D DP, Greedy, Intervals, Math and Geometry, Bit Manipulation | 40 | 4 weeks |
+| 4. The rest | 2-D DP, Greedy, Intervals, Math & Geometry, Bit Manipulation | 40 | 4 weeks |
 
 At the end of every phase: one **timed test** (3 unseen Mediums, 25 min each, explained out
 loud) and one **mock interview** with a classmate on Excalidraw. Results go in
@@ -107,7 +88,7 @@ flowchart LR
 
 | Pattern | Draw this | Tool |
 |---|---|---|
-| Arrays and Hashing | The hash map filling up as you scan the array | Excalidraw |
+| Arrays & Hashing | The hash map filling up as you scan the array | Excalidraw |
 | Two Pointers | The array with `L` and `R` arrows, one row per step | Excalidraw |
 | Sliding Window | A bracket over the array that grows and shrinks; the window state beside it | Excalidraw |
 | Stack | The stack drawn sideways after each push and pop (monotonic stack) | Excalidraw |
@@ -153,14 +134,15 @@ flowchart TD
 ```
 leetcode-patterns/
 ├── README.md                     ← this plan + progress
+├── neetcode150.md                ← all 150 problems, ticked automatically
 ├── review.md                     ← spaced-redo queue (generated)
-├── tracker/                      ← log.csv, scripts, charts
+├── tracker/                      ← log.csv, neetcode150.csv, scripts, charts
 ├── log/
 │   └── timed-tests.md            ← baseline, phase tests, contests, mock interviews
 ├── templates/
 │   ├── solution.py
 │   └── pattern-explanation.md
-└── 01-arrays-and-hashing/
+└── 01-arrays-hashing/
     ├── README.md                 ← the pattern explanation, with diagrams
     ├── diagrams/
     │   └── 0001-two-sum.excalidraw.png
@@ -180,10 +162,13 @@ GitHub Action on every push and once a day. Don't edit between the markers.
 
 ```csv
 date,number,title,slug,difficulty,category,minutes,hint,redos,notes
-2026-12-09,1,Two Sum,two-sum,Easy,Arrays and Hashing,14,no,0,
+2026-12-09,1,,two-sum,,,14,no,0,
 ```
 
-`category` must match a name in the table below. The daily activity before I started logging
+The `slug` is the last part of the LeetCode URL (`leetcode.com/problems/two-sum/` → `two-sum`).
+For NeetCode 150 problems the title, difficulty and category are filled in from
+[`tracker/neetcode150.csv`](tracker/neetcode150.csv), so they can stay empty. Name solution files
+`<number>_<slug_with_underscores>.py` (e.g. `0001_two_sum.py`) and the checklist links them. The daily activity before I started logging
 (from 7 Oct 2026) is imported from my public LeetCode profile by
 [`tracker/fetch_leetcode.py`](tracker/fetch_leetcode.py): real submission counts per day, not estimates.
 
@@ -195,33 +180,38 @@ _Last updated 09 Dec 2026 by `tracker/update.py`._
 | Days active | 0 of 64 |
 | Current streak | 0 days |
 | Longest streak | 0 days |
-| Problems logged here | 0 (Easy 0, Medium 0, Hard 0) |
+| NeetCode 150 solved | 0 / 150 (Easy 0, Medium 0, Hard 0) |
+| Other problems logged | 0 |
+
+![NeetCode 150 roadmap with my progress](tracker/roadmap.svg)
+
+Every problem, ticked as I solve it: **[neetcode150.md](neetcode150.md)**
 
 ![Daily activity](tracker/heatmap.svg)
 
 ![Activity per week](tracker/weekly.svg)
 
-| # | Category | Logged | Explanation |
+| # | Category | Solved | Explanation |
 |---|---|---|---|
-| 01 | Arrays and Hashing | 0 / 9 | — |
+| 01 | Arrays & Hashing | 0 / 9 | — |
 | 02 | Two Pointers | 0 / 5 | — |
 | 03 | Sliding Window | 0 / 6 | — |
-| 04 | Stack | 0 / 7 | — |
+| 04 | Stack | 0 / 6 | — |
 | 05 | Binary Search | 0 / 7 | — |
 | 06 | Linked List | 0 / 11 | — |
 | 07 | Trees | 0 / 15 | — |
 | 08 | Tries | 0 / 3 | — |
 | 09 | Heap / Priority Queue | 0 / 7 | — |
-| 10 | Backtracking | 0 / 9 | — |
+| 10 | Backtracking | 0 / 10 | — |
 | 11 | Graphs | 0 / 13 | — |
 | 12 | Advanced Graphs | 0 / 6 | — |
 | 13 | 1-D Dynamic Programming | 0 / 12 | — |
 | 14 | 2-D Dynamic Programming | 0 / 11 | — |
 | 15 | Greedy | 0 / 8 | — |
 | 16 | Intervals | 0 / 6 | — |
-| 17 | Math and Geometry | 0 / 8 | — |
+| 17 | Math & Geometry | 0 / 8 | — |
 | 18 | Bit Manipulation | 0 / 7 | — |
-| | **Total** | **0** | **0 / 18** |
+| | **Total** | **0 / 150** | **0 / 18** |
 <!-- PROGRESS:END -->
 
 ---

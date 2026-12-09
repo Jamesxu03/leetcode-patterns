@@ -5,10 +5,13 @@ Reads:
   tracker/log.csv      one row per problem I solved (I add these by hand)
   tracker/daily.csv    daily LeetCode submission counts (written by fetch_leetcode.py)
   tracker/profile.json LeetCode solved totals (written by fetch_leetcode.py)
+  tracker/neetcode150.csv  the real NeetCode 150 list (from neetcode.io/practice)
 
 Writes:
   tracker/heatmap.svg  daily activity since START
   tracker/weekly.svg   activity per week since START
+  tracker/roadmap.svg  the NeetCode roadmap, each topic with my progress bar
+  neetcode150.md       checklist of all 150 problems, ticked from log.csv
   README.md            the section between the PROGRESS markers
   review.md            the section between the REVIEW markers
 
@@ -27,14 +30,29 @@ TRACKER = os.path.join(ROOT, "tracker")
 START = dt.date(2026, 10, 7)
 REDO_GAPS = [1, 3, 7, 21]  # days after first solve (spaced redo schedule)
 
-# NeetCode 150 categories in roadmap order, with problem counts.
-CATEGORIES = [
-    ("Arrays and Hashing", 9), ("Two Pointers", 5), ("Sliding Window", 6),
-    ("Stack", 7), ("Binary Search", 7), ("Linked List", 11), ("Trees", 15),
-    ("Tries", 3), ("Heap / Priority Queue", 7), ("Backtracking", 9),
-    ("Graphs", 13), ("Advanced Graphs", 6), ("1-D Dynamic Programming", 12),
-    ("2-D Dynamic Programming", 11), ("Greedy", 8), ("Intervals", 6),
-    ("Math and Geometry", 8), ("Bit Manipulation", 7),
+# The NeetCode roadmap (neetcode.io/roadmap): where each topic sits (column, row)
+# and which topics must come first. Drawn by roadmap_svg().
+ROADMAP = {
+    "Arrays & Hashing": (2.5, 0), "Two Pointers": (2, 1), "Stack": (3.2, 1),
+    "Binary Search": (1, 2), "Sliding Window": (2, 2), "Linked List": (3, 2),
+    "Trees": (2, 3), "Tries": (1, 4), "Backtracking": (3, 4),
+    "Heap / Priority Queue": (1.5, 5), "Graphs": (3, 5), "1-D Dynamic Programming": (4, 5),
+    "Intervals": (0, 6), "Greedy": (1, 6), "Advanced Graphs": (2, 6),
+    "2-D Dynamic Programming": (3.5, 6), "Bit Manipulation": (4.5, 6),
+    "Math & Geometry": (4, 7),
+}
+EDGES = [
+    ("Arrays & Hashing", "Two Pointers"), ("Arrays & Hashing", "Stack"),
+    ("Two Pointers", "Binary Search"), ("Two Pointers", "Sliding Window"),
+    ("Two Pointers", "Linked List"), ("Binary Search", "Trees"),
+    ("Sliding Window", "Trees"), ("Linked List", "Trees"), ("Trees", "Tries"),
+    ("Trees", "Heap / Priority Queue"), ("Trees", "Backtracking"),
+    ("Backtracking", "Graphs"), ("Backtracking", "1-D Dynamic Programming"),
+    ("Heap / Priority Queue", "Intervals"), ("Heap / Priority Queue", "Greedy"),
+    ("Heap / Priority Queue", "Advanced Graphs"), ("Graphs", "Advanced Graphs"),
+    ("Graphs", "2-D Dynamic Programming"), ("1-D Dynamic Programming", "2-D Dynamic Programming"),
+    ("1-D Dynamic Programming", "Bit Manipulation"), ("2-D Dynamic Programming", "Math & Geometry"),
+    ("Bit Manipulation", "Math & Geometry"),
 ]
 GREENS = ["#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"]
 FONT = 'font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif"'
@@ -56,6 +74,50 @@ def read_csv(name):
     with open(path, newline="", encoding="utf-8") as f:
         rows = [{k: (v or "").strip() for k, v in r.items()} for r in csv.DictReader(f)]
     return [r for r in rows if r.get("date") and not r["date"].startswith("#")]
+
+
+def read_neetcode():
+    """The 150 problems, in roadmap order: list of dicts with category/title/slug/difficulty."""
+    with open(os.path.join(TRACKER, "neetcode150.csv"), newline="", encoding="utf-8") as f:
+        return [{k: v.strip() for k, v in r.items()} for r in csv.DictReader(f)]
+
+
+def categories(nc):
+    """[(category, number of problems)] in the order of neetcode150.csv."""
+    counts = Counter(p["category"] for p in nc)
+    return [(c, counts[c]) for c in dict.fromkeys(p["category"] for p in nc)]
+
+
+def fill_from_neetcode(log, nc):
+    """Log rows only need a slug: fill in title, category and difficulty for NeetCode 150 problems."""
+    by_slug = {p["slug"]: p for p in nc}
+    for r in log:
+        p = by_slug.get(r.get("slug", ""))
+        if p:
+            r["category"] = p["category"]
+            r["title"] = r.get("title") or p["title"]
+            r["difficulty"] = r.get("difficulty") or p["difficulty"]
+    return log
+
+
+def first_solved(log):
+    """slug -> date first solved."""
+    out = {}
+    for r in sorted(log, key=lambda r: r["date"]):
+        out.setdefault(r.get("slug", ""), parse_date(r["date"]))
+    return out
+
+
+def solution_file(slug):
+    """Path of my solution file for this slug, if I've written one (…_<slug_with_underscores>.py)."""
+    suffix = "_" + slug.replace("-", "_") + ".py"
+    for folder, _, files in os.walk(ROOT):
+        if "/." in folder or folder.endswith(("tracker", "templates")):
+            continue
+        for name in files:
+            if name.endswith(suffix) or name == suffix[1:]:
+                return os.path.relpath(os.path.join(folder, name), ROOT)
+    return None
 
 
 def read_profile():
@@ -173,13 +235,19 @@ def weekly_svg(weeks):
     return "\n".join(out)
 
 
-def progress_markdown(log, days, profile):
+def solved_by_category(log, nc):
+    slugs = {r.get("slug") for r in log}
+    return Counter(p["category"] for p in nc if p["slug"] in slugs)
+
+
+def progress_markdown(log, days, profile, nc):
     now = today()
     active = sum(1 for v in days.values() if v > 0)
     current, longest = streaks(days)
-    difficulty = Counter(r.get("difficulty", "").capitalize() or "Unknown" for r in log)
-    by_category = Counter(r.get("category", "") for r in log)
-    known = {name for name, _ in CATEGORIES}
+    in_list = {p["slug"] for p in nc}
+    solved = solved_by_category(log, nc)
+    nc_difficulty = Counter(p["difficulty"] for p in nc if p["slug"] in {r.get("slug") for r in log})
+    others = {r.get("slug") or r.get("title") for r in log if r.get("slug") not in in_list}
     lines = [
         f"_Last updated {now:%d %b %Y} by `tracker/update.py`._",
         "",
@@ -188,8 +256,9 @@ def progress_markdown(log, days, profile):
         f"| Days active | {active} of {len(days)} |",
         f"| Current streak | {current} days |",
         f"| Longest streak | {longest} days |",
-        f"| Problems logged here | {len(log)} (Easy {difficulty.get('Easy', 0)}, "
-        f"Medium {difficulty.get('Medium', 0)}, Hard {difficulty.get('Hard', 0)}) |",
+        f"| NeetCode 150 solved | {sum(solved.values())} / {len(nc)} (Easy {nc_difficulty.get('Easy', 0)}, "
+        f"Medium {nc_difficulty.get('Medium', 0)}, Hard {nc_difficulty.get('Hard', 0)}) |",
+        f"| Other problems logged | {len(others)} |",
     ]
     if profile:
         s = profile["solved"]
@@ -198,30 +267,108 @@ def progress_markdown(log, days, profile):
                      f"Hard {s.get('Hard', 0)}) |")
     lines += [
         "",
+        "![NeetCode 150 roadmap with my progress](tracker/roadmap.svg)",
+        "",
+        "Every problem, ticked as I solve it: **[neetcode150.md](neetcode150.md)**",
+        "",
         "![Daily activity](tracker/heatmap.svg)",
         "",
         "![Activity per week](tracker/weekly.svg)",
         "",
-        "| # | Category | Logged | Explanation |",
+        "| # | Category | Solved | Explanation |",
         "|---|---|---|---|",
     ]
     explained = 0
-    for i, (name, target) in enumerate(CATEGORIES, 1):
-        folder = _category_folder(i, name)
+    cats = categories(nc)
+    for i, (name, total) in enumerate(cats, 1):
+        folder = category_folder(i, name)
         has_doc = os.path.exists(os.path.join(ROOT, folder, "README.md"))
         explained += has_doc
         doc = f"[{folder}]({folder}/README.md)" if has_doc else "—"
-        lines.append(f"| {i:02d} | {name} | {by_category.get(name, 0)} / {target} | {doc} |")
-    other = sum(n for c, n in by_category.items() if c not in known)
-    if other:
-        lines.append(f"| | Other / not categorised | {other} | |")
-    lines.append(f"| | **Total** | **{len(log)}** | **{explained} / {len(CATEGORIES)}** |")
+        lines.append(f"| {i:02d} | {name} | {solved.get(name, 0)} / {total} | {doc} |")
+    lines.append(f"| | **Total** | **{sum(solved.values())} / {len(nc)}** | **{explained} / {len(cats)}** |")
     return "\n".join(lines)
 
 
-def _category_folder(i, name):
+def category_folder(i, name):
     slug = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
     return f"{i:02d}-{slug}"
+
+
+def roadmap_svg(log, nc):
+    """The NeetCode roadmap as a picture, with a progress bar on every topic."""
+    node_w, node_h, col_w, row_h, pad = 150, 50, 165, 78, 20
+    solved = solved_by_category(log, nc)
+    totals = dict(categories(nc))
+    cols = max(c for c, _ in ROADMAP.values())
+    rows = max(r for _, r in ROADMAP.values())
+    width = int(pad * 2 + cols * col_w + node_w)
+    height = int(pad * 2 + 30 + rows * row_h + node_h + 22)
+
+    def box(name):
+        c, r = ROADMAP[name]
+        return pad + c * col_w, pad + 30 + r * row_h
+
+    done_all = sum(solved.values())
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
+           f'viewBox="0 0 {width} {height}" {FONT}>',
+           f'<rect width="{width}" height="{height}" rx="10" fill="#ffffff"/>',
+           f'<text x="{pad}" y="{pad + 8}" font-size="15" font-weight="700" fill="#24292f">'
+           f'NeetCode 150 roadmap: {done_all} / {len(nc)} solved</text>']
+    for a, b in EDGES:
+        ax, ay = box(a)
+        bx, by = box(b)
+        x1, y1, x2, y2 = ax + node_w / 2, ay + node_h, bx + node_w / 2, by
+        mid = (y1 + y2) / 2
+        out.append(f'<path d="M{x1:.0f},{y1:.0f} C{x1:.0f},{mid:.0f} {x2:.0f},{mid:.0f} {x2:.0f},{y2:.0f}" '
+                   f'fill="none" stroke="#8c959f" stroke-width="1.6"/>')
+    for name in ROADMAP:
+        x, y = box(name)
+        done, total = solved.get(name, 0), totals.get(name, 0)
+        finished = total and done >= total
+        fill, border = ("#dafbe1", "#2da44e") if finished else ("#f6f8fa", "#6e7781")
+        label = name.replace("Dynamic Programming", "DP").replace("&", "&amp;")
+        out.append(f'<rect x="{x:.0f}" y="{y:.0f}" width="{node_w}" height="{node_h}" rx="8" '
+                   f'fill="{fill}" stroke="{border}" stroke-width="1.5"/>')
+        out.append(f'<text x="{x + node_w / 2:.0f}" y="{y + 20:.0f}" font-size="12" font-weight="600" '
+                   f'text-anchor="middle" fill="#24292f">{label}</text>')
+        bar_x, bar_y, bar_w = x + 12, y + 32, node_w - 58
+        out.append(f'<rect x="{bar_x:.0f}" y="{bar_y:.0f}" width="{bar_w}" height="7" rx="3.5" fill="#d0d7de"/>')
+        if done:
+            out.append(f'<rect x="{bar_x:.0f}" y="{bar_y:.0f}" width="{bar_w * done / total:.1f}" height="7" '
+                       f'rx="3.5" fill="#2da44e"/>')
+        out.append(f'<text x="{x + node_w - 12:.0f}" y="{bar_y + 7:.0f}" font-size="10" text-anchor="end" '
+                   f'fill="#57606a">{done}/{total}</text>')
+    out.append(f'<text x="{pad}" y="{height - 10}" font-size="10" fill="#57606a">'
+               f'Layout and problem list from neetcode.io/roadmap. Learn the topic above a line before the one below it.</text>')
+    out.append("</svg>")
+    return "\n".join(out)
+
+
+def checklist_markdown(log, nc):
+    when = first_solved(log)
+    solved = solved_by_category(log, nc)
+    lines = [
+        "# NeetCode 150 checklist",
+        "",
+        "The full [NeetCode 150](https://neetcode.io/practice) in roadmap order, with LeetCode links.",
+        "This file is rebuilt by `tracker/update.py` from [`tracker/log.csv`](tracker/log.csv); don't edit it.",
+        "A problem is ticked when its slug appears in the log. A solution file named `…_<slug>.py` is linked automatically.",
+        "",
+        f"_Last updated {today():%d %b %Y}: **{sum(solved.values())} / {len(nc)}** solved._",
+        "",
+    ]
+    for i, (cat, total) in enumerate(categories(nc), 1):
+        lines += [f"## {i:02d}. {cat} ({solved.get(cat, 0)} / {total})", "",
+                  "| | Problem | Difficulty | Solved | My solution |", "|---|---|---|---|---|"]
+        for p in (p for p in nc if p["category"] == cat):
+            d = when.get(p["slug"])
+            sol = solution_file(p["slug"])
+            lines.append(f"| {'✅' if d else '⬜'} | [{p['title']}](https://leetcode.com/problems/{p['slug']}/) "
+                         f"| {p['difficulty']} | {d.isoformat() if d else ''} | "
+                         f"{f'[code]({sol})' if sol else ''} |")
+        lines.append("")
+    return "\n".join(lines).rstrip()
 
 
 def review_markdown(log):
@@ -273,13 +420,19 @@ def write(path, text):
 
 
 def main():
-    log, daily, profile = read_csv("log.csv"), read_csv("daily.csv"), read_profile()
+    nc = read_neetcode()
+    log = fill_from_neetcode(read_csv("log.csv"), nc)
+    daily, profile = read_csv("daily.csv"), read_profile()
     days = daily_activity(log, daily)
     write(os.path.join(TRACKER, "heatmap.svg"), heatmap_svg(days))
     write(os.path.join(TRACKER, "weekly.svg"), weekly_svg(weekly_totals(days)))
-    replace_between(os.path.join(ROOT, "README.md"), "PROGRESS", progress_markdown(log, days, profile))
+    write(os.path.join(TRACKER, "roadmap.svg"), roadmap_svg(log, nc))
+    write(os.path.join(ROOT, "neetcode150.md"), checklist_markdown(log, nc))
+    replace_between(os.path.join(ROOT, "README.md"), "PROGRESS", progress_markdown(log, days, profile, nc))
     replace_between(os.path.join(ROOT, "review.md"), "REVIEW", review_markdown(log))
-    print(f"Tracker updated: {len(log)} problems logged, {sum(1 for v in days.values() if v)} active days.")
+    solved = sum(solved_by_category(log, nc).values())
+    print(f"Tracker updated: {solved}/{len(nc)} NeetCode 150 solved, {len(log)} log rows, "
+          f"{sum(1 for v in days.values() if v)} active days.")
 
 
 if __name__ == "__main__":

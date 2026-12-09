@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="932" height="688" viewBox="0 0 932 688" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="932" height="688" rx="10" fill="#ffffff"/>
+<text x="20" y="28" font-size="15" font-weight="700" fill="#24292f">NeetCode 150 roadmap: 0 / 150 solved</text>
+<path d="M508,100 C508,114 425,114 425,128" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<path d="M508,100 C508,114 623,114 623,128" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<path d="M425,178 C425,192 260,192 260,206" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<path d="M425,178 C425,192 425,192 425,206" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<path d="M425,178 C425,192 590,192 590,206" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<path d="M260,256 C260,270 425,270 425,284" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<path d="M425,256 C425,270 425,270 425,284" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<path d="M590,256 C590,270 425,270 425,284" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<path d="M425,334 C425,348 260,348 260,362" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<path d="M425,334 C425,387 342,387 342,440" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<path d="M425,334 C425,348 590,348 590,362" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<path d="M590,412 C590,426 590,426 590,440" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<path d="M590,412 C590,426 755,426 755,440" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<path d="M342,490 C342,504 95,504 95,518" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<path d="M342,490 C342,504 260,504 260,518" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<path d="M342,490 C342,504 425,504 425,518" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<path d="M590,490 C590,504 425,504 425,518" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<path d="M590,490 C590,504 672,504 672,518" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<path d="M755,490 C755,504 672,504 672,518" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<path d="M755,490 C755,504 838,504 838,518" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<path d="M672,568 C672,582 755,582 755,596" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<path d="M838,568 C838,582 755,582 755,596" fill="none" stroke="#8c959f" stroke-width="1.6"/>
+<rect x="432" y="50" width="150" height="50" rx="8" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="508" y="70" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">Arrays &amp; Hashing</text>
+<rect x="444" y="82" width="92" height="7" rx="3.5" fill="#d0d7de"/>
+<text x="570" y="89" font-size="10" text-anchor="end" fill="#57606a">0/9</text>
+<rect x="350" y="128" width="150" height="50" rx="8" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="425" y="148" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">Two Pointers</text>
+<rect x="362" y="160" width="92" height="7" rx="3.5" fill="#d0d7de"/>
+<text x="488" y="167" font-size="10" text-anchor="end" fill="#57606a">0/5</text>
+<rect x="548" y="128" width="150" height="50" rx="8" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="623" y="148" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">Stack</text>
+<rect x="560" y="160" width="92" height="7" rx="3.5" fill="#d0d7de"/>
+<text x="686" y="167" font-size="10" text-anchor="end" fill="#57606a">0/6</text>
+<rect x="185" y="206" width="150" height="50" rx="8" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="260" y="226" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">Binary Search</text>
+<rect x="197" y="238" width="92" height="7" rx="3.5" fill="#d0d7de"/>
+<text x="323" y="245" font-size="10" text-anchor="end" fill="#57606a">0/7</text>
+<rect x="350" y="206" width="150" height="50" rx="8" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="425" y="226" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">Sliding Window</text>
+<rect x="362" y="238" width="92" height="7" rx="3.5" fill="#d0d7de"/>
+<text x="488" y="245" font-size="10" text-anchor="end" fill="#57606a">0/6</text>
+<rect x="515" y="206" width="150" height="50" rx="8" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="590" y="226" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">Linked List</text>
+<rect x="527" y="238" width="92" height="7" rx="3.5" fill="#d0d7de"/>
+<text x="653" y="245" font-size="10" text-anchor="end" fill="#57606a">0/11</text>
+<rect x="350" y="284" width="150" height="50" rx="8" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="425" y="304" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">Trees</text>
+<rect x="362" y="316" width="92" height="7" rx="3.5" fill="#d0d7de"/>
+<text x="488" y="323" font-size="10" text-anchor="end" fill="#57606a">0/15</text>
+<rect x="185" y="362" width="150" height="50" rx="8" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="260" y="382" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">Tries</text>
+<rect x="197" y="394" width="92" height="7" rx="3.5" fill="#d0d7de"/>
+<text x="323" y="401" font-size="10" text-anchor="end" fill="#57606a">0/3</text>
+<rect x="515" y="362" width="150" height="50" rx="8" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="590" y="382" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">Backtracking</text>
+<rect x="527" y="394" width="92" height="7" rx="3.5" fill="#d0d7de"/>
+<text x="653" y="401" font-size="10" text-anchor="end" fill="#57606a">0/10</text>
+<rect x="268" y="440" width="150" height="50" rx="8" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="342" y="460" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">Heap / Priority Queue</text>
+<rect x="280" y="472" width="92" height="7" rx="3.5" fill="#d0d7de"/>
+<text x="406" y="479" font-size="10" text-anchor="end" fill="#57606a">0/7</text>
+<rect x="515" y="440" width="150" height="50" rx="8" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="590" y="460" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">Graphs</text>
+<rect x="527" y="472" width="92" height="7" rx="3.5" fill="#d0d7de"/>
+<text x="653" y="479" font-size="10" text-anchor="end" fill="#57606a">0/13</text>
+<rect x="680" y="440" width="150" height="50" rx="8" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="755" y="460" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">1-D DP</text>
+<rect x="692" y="472" width="92" height="7" rx="3.5" fill="#d0d7de"/>
+<text x="818" y="479" font-size="10" text-anchor="end" fill="#57606a">0/12</text>
+<rect x="20" y="518" width="150" height="50" rx="8" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="95" y="538" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">Intervals</text>
+<rect x="32" y="550" width="92" height="7" rx="3.5" fill="#d0d7de"/>
+<text x="158" y="557" font-size="10" text-anchor="end" fill="#57606a">0/6</text>
+<rect x="185" y="518" width="150" height="50" rx="8" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="260" y="538" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">Greedy</text>
+<rect x="197" y="550" width="92" height="7" rx="3.5" fill="#d0d7de"/>
+<text x="323" y="557" font-size="10" text-anchor="end" fill="#57606a">0/8</text>
+<rect x="350" y="518" width="150" height="50" rx="8" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="425" y="538" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">Advanced Graphs</text>
+<rect x="362" y="550" width="92" height="7" rx="3.5" fill="#d0d7de"/>
+<text x="488" y="557" font-size="10" text-anchor="end" fill="#57606a">0/6</text>
+<rect x="598" y="518" width="150" height="50" rx="8" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="672" y="538" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">2-D DP</text>
+<rect x="610" y="550" width="92" height="7" rx="3.5" fill="#d0d7de"/>
+<text x="736" y="557" font-size="10" text-anchor="end" fill="#57606a">0/11</text>
+<rect x="762" y="518" width="150" height="50" rx="8" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="838" y="538" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">Bit Manipulation</text>
+<rect x="774" y="550" width="92" height="7" rx="3.5" fill="#d0d7de"/>
+<text x="900" y="557" font-size="10" text-anchor="end" fill="#57606a">0/7</text>
+<rect x="680" y="596" width="150" height="50" rx="8" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="755" y="616" font-size="12" font-weight="600" text-anchor="middle" fill="#24292f">Math &amp; Geometry</text>
+<rect x="692" y="628" width="92" height="7" rx="3.5" fill="#d0d7de"/>
+<text x="818" y="635" font-size="10" text-anchor="end" fill="#57606a">0/8</text>
+<text x="20" y="678" font-size="10" fill="#57606a">Layout and problem list from neetcode.io/roadmap. Learn the topic above a line before the one below it.</text>
+</svg>
