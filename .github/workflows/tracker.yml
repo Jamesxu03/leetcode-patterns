@@ -19,10 +19,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Import LeetCode activity
-        if: vars.LEETCODE_USERNAME != ''
-        run: python3 tracker/fetch_leetcode.py "${{ vars.LEETCODE_USERNAME }}"
-        continue-on-error: true   # LeetCode sometimes blocks automated requests; keep the old data
       - name: Rebuild charts, progress and review queue
         run: python3 tracker/update.py
       - name: Commit changes

@@ -178,9 +178,7 @@ date,number,title,slug,difficulty,category,minutes,hint,redos,notes
 The `slug` is the last part of the LeetCode URL (`leetcode.com/problems/two-sum/` → `two-sum`).
 For NeetCode 150 problems the title, difficulty and category are filled in from
 [`tracker/neetcode150.csv`](tracker/neetcode150.csv), so they can stay empty. Save my own code as
-`attempt.py` in the problem's folder (e.g. `01-arrays-hashing/two-sum/attempt.py`) and the checklist links it. The daily activity before I started logging
-(from 7 Oct 2026) is imported from my public LeetCode profile by
-[`tracker/fetch_leetcode.py`](tracker/fetch_leetcode.py): real submission counts per day, not estimates.
+`attempt.py` in the problem's folder (e.g. `01-arrays-hashing/two-sum/attempt.py`) and the checklist links it.
 
 <!-- PROGRESS:START -->
 _Last updated 09 Dec 2026 by `tracker/update.py`._

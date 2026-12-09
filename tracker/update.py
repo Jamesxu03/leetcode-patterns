@@ -3,8 +3,8 @@
 
 Reads:
   tracker/log.csv      one row per problem I solved (I add these by hand)
-  tracker/daily.csv    daily LeetCode submission counts (written by fetch_leetcode.py)
-  tracker/profile.json LeetCode solved totals (written by fetch_leetcode.py)
+  tracker/daily.csv    daily LeetCode submission counts (optional)
+  tracker/profile.json LeetCode solved totals (optional)
   tracker/neetcode150.csv  the real NeetCode 150 list (from neetcode.io/practice)
 
 Writes:
