@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Graphs · Medium · LeetCode #261
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You have `n` nodes labelled `0` to `n - 1` and a list of undirected edges between them. Decide
 whether these edges form a single tree: every node is connected to every other one, and there

@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Graphs · Medium · LeetCode #286
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 A grid describes a building: `-1` is a wall, `0` is a gate, and `INF = 2147483647` is an empty
 room. Moving up, down, left or right (never through walls), overwrite every empty room **in

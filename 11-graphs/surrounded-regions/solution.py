@@ -1,6 +1,6 @@
 """
 Surrounded Regions | NeetCode 150 | Graphs | Medium | LeetCode #130
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: flip the question. An "O" region survives only if it touches the border,
 so flood-fill from every border "O" and mark those cells safe ("T"). Then every

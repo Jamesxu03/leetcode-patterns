@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Graphs · Medium · LeetCode #210
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Same set-up as Course Schedule: `numCourses` courses and pairs `[a, b]` meaning "take `b` before
 `a`". This time return an actual order in which you could take all the courses. Any valid order

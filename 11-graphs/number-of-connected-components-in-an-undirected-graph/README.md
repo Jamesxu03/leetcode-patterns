@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Graphs · Medium · LeetCode #323
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 There are `n` nodes labelled `0` to `n - 1` and a list of undirected edges. Group the nodes into
 pieces where every node in a piece can reach every other node in it through edges. Return how

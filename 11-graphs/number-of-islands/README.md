@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Graphs · Medium · LeetCode #200
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 A grid of `"1"` (land) and `"0"` (water) is a map. Land cells that touch up, down, left or right
 belong to the same island (diagonal contact doesn't count); everything outside the grid is water.

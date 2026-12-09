@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Graphs · Medium · LeetCode #684
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Someone took a tree with nodes `1` to `n` and added one extra undirected edge, giving `n` edges.
 You get that edge list. Return an edge you can delete so the rest is a tree again; if several

@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Graphs · Medium · LeetCode #695
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 A grid holds `1` for land and `0` for water. Land cells joined edge-to-edge (not diagonally)
 form an island, and its area is how many cells it has. Return the area of the biggest island,

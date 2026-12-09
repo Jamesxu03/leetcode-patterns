@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Graphs · Medium · LeetCode #130
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 A board holds `"X"` and `"O"` cells. A group of `"O"`s connected up/down/left/right is
 **captured** if none of its cells is on the edge of the board, because then it's fully fenced in

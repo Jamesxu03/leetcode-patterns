@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Graphs · Hard · LeetCode #127
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You start with `beginWord` and want to reach `endWord` by changing **one letter at a time**,
 where every word you pass through (after the first) must be in `wordList`. All words have the

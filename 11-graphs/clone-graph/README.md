@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Graphs · Medium · LeetCode #133
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You're handed one node of a connected, undirected graph. Each node has an integer value and a
 list of neighbour nodes. Build a completely separate copy (a deep copy) of the whole graph, with

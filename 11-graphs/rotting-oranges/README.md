@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Graphs · Medium · LeetCode #994
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Each grid cell is empty (`0`), a fresh orange (`1`) or a rotten orange (`2`). Every minute, each
 rotten orange spoils the fresh oranges directly above, below, left and right of it. Return how

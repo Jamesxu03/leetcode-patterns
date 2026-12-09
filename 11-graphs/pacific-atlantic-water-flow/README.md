@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Graphs · Medium · LeetCode #417
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 A grid of heights is an island. The Pacific Ocean lies along the top and left edges, the
 Atlantic along the bottom and right edges. Rain on a cell can run to a neighbouring cell

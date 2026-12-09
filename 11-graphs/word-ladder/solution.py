@@ -1,6 +1,6 @@
 """
 Word Ladder | NeetCode 150 | Graphs | Hard | LeetCode #127
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: words are nodes, and two words are linked if they differ in one letter.
 The shortest ladder is a BFS. To find neighbours fast, group words by

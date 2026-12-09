@@ -1,6 +1,6 @@
 """
 Course Schedule II | NeetCode 150 | Graphs | Medium | LeetCode #210
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: topological sort with Kahn's algorithm. Count how many prerequisites
 each course still has. Courses at 0 can be taken now; taking one lowers the

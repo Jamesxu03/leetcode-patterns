@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Graphs · Medium · LeetCode #207
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 There are `numCourses` courses labelled `0` to `numCourses - 1`. Each pair `[a, b]` in
 `prerequisites` means "you must finish `b` before you can start `a`". Is it possible to finish
