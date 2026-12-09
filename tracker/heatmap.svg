@@ -70,7 +70,7 @@
 <text x="178" y="28" font-size="10" fill="#57606a">Dec</text>
 <rect x="178" y="34" width="13" height="13" rx="2" fill="#ebedf0"><title>2026-12-07: 0</title></rect>
 <rect x="178" y="50" width="13" height="13" rx="2" fill="#ebedf0"><title>2026-12-08: 0</title></rect>
-<rect x="178" y="66" width="13" height="13" rx="2" fill="#ebedf0"><title>2026-12-09: 0</title></rect>
+<rect x="178" y="66" width="13" height="13" rx="2" fill="#216e39"><title>2026-12-09: 3</title></rect>
 <text x="34" y="176" font-size="10" fill="#57606a">Less</text>
 <rect x="64" y="166" width="13" height="13" rx="2" fill="#ebedf0"/>
 <rect x="80" y="166" width="13" height="13" rx="2" fill="#9be9a8"/>

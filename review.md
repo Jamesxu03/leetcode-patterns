@@ -16,5 +16,9 @@ _Nothing here._
 
 ### Next 7 days
 
-_Nothing here._
+| Due | Redo | Problem | Category |
+|---|---|---|---|
+| Thu 10 Dec | +1 | [162. Find Peak Element](https://leetcode.com/problems/find-peak-element/) | Binary Search |
+| Thu 10 Dec | +1 | [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | Stack |
+| Thu 10 Dec | +1 | [1004. Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | Sliding Window |
 <!-- REVIEW:END -->

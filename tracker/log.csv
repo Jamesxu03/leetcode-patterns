@@ -1,1 +1,4 @@
 date,number,title,slug,difficulty,category,minutes,hint,redos,notes
+2026-12-09,162,Find Peak Element,find-peak-element,Medium,Binary Search,4,no,0,timed test
+2026-12-09,735,Asteroid Collision,asteroid-collision,Medium,Stack,4,no,0,timed test
+2026-12-09,1004,Max Consecutive Ones III,max-consecutive-ones-iii,Medium,Sliding Window,4,no,0,timed test
