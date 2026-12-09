@@ -27,7 +27,7 @@ from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TRACKER = os.path.join(ROOT, "tracker")
-START = dt.date(2026, 10, 7)
+START = dt.date(2026, 12, 8)
 REDO_GAPS = [1, 3, 7, 21]  # days after first solve (spaced redo schedule)
 
 # The NeetCode roadmap (neetcode.io/roadmap): where each topic sits (column, row)
@@ -265,7 +265,7 @@ def progress_markdown(log, days, profile, nc):
         "",
         f"| Since {START:%d %b %Y} | |",
         "|---|---|",
-        f"| Solutions written (with rationale and diagrams) | {sum(worked.values())} / {len(nc)} |",
+        f"| Reference solutions (AI-assisted, with rationale and diagrams) | {sum(worked.values())} / {len(nc)} |",
     ]
     if profile:
         s = profile["solved"]
@@ -282,7 +282,7 @@ def progress_markdown(log, days, profile, nc):
         "",
         "![Activity per week](tracker/weekly.svg)",
         "",
-        "| # | Category | Solutions | Explanation |",
+        "| # | Category | Reference solutions | Explanation |",
         "|---|---|---|---|",
     ]
     explained = 0
@@ -306,7 +306,7 @@ def category_folder(i, name):
 
 def roadmap_svg(log, nc):
     """The NeetCode roadmap as a picture. Each topic has two bars:
-    blue = solutions written, green = solved by me (from log.csv)."""
+    blue = reference solutions, green = solved by me (from log.csv)."""
     node_w, node_h, col_w, row_h, pad = 150, 62, 165, 88, 20
     worked = worked_by_category(nc)
     solved = solved_by_category(log, nc)
@@ -333,7 +333,7 @@ def roadmap_svg(log, nc):
            f'<rect width="{width}" height="{height}" rx="10" fill="#ffffff"/>',
            f'<text x="{pad}" y="{pad + 8}" font-size="15" font-weight="700" fill="#24292f">'
            f'NeetCode 150 roadmap: {sum(solved.values())} / {len(nc)} solved by me · '
-           f'{sum(worked.values())} / {len(nc)} solutions written</text>']
+           f'{sum(worked.values())} / {len(nc)} reference solutions</text>']
     for a, b in EDGES:
         ax, ay = box(a)
         bx, by = box(b)
@@ -362,7 +362,7 @@ def roadmap_svg(log, nc):
                        f'fill="#57606a">{count}/{total}{tick}</text>')
     ly = height - 34
     out.append(f'<rect x="{pad}" y="{ly}" width="18" height="7" rx="3.5" fill="{blue}"/>')
-    out.append(f'<text x="{pad + 24}" y="{ly + 7}" font-size="11" fill="#24292f">solutions written</text>')
+    out.append(f'<text x="{pad + 24}" y="{ly + 7}" font-size="11" fill="#24292f">reference solutions</text>')
     out.append(f'<rect x="{pad + 140}" y="{ly}" width="18" height="7" rx="3.5" fill="{green}"/>')
     out.append(f'<text x="{pad + 164}" y="{ly + 7}" font-size="11" fill="#24292f">solved by me (from my log)</text>')
     out.append(f'<text x="{pad}" y="{height - 10}" font-size="10" fill="#57606a">'
@@ -377,7 +377,7 @@ def checklist_markdown(log, nc):
         "# NeetCode 150 checklist",
         "",
         "All 150 problems in roadmap order. Each problem links to its page in this repo: the problem in",
-        "my words, a solution with its rationale, and diagrams. Put my own code in the problem's",
+        "my words, an AI-assisted reference solution with its rationale, and diagrams. Put my own code in the problem's",
         "folder as `attempt.py` and it is linked here.",
         "",
         "This file is rebuilt by `tracker/update.py`; don't edit it.",
