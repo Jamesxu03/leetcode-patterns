@@ -149,6 +149,6 @@ date,number,title,slug,difficulty,category,minutes,hint,redos,notes
 2026-12-07,,Merge Triplets to Form Target Triplet,merge-triplets-to-form-target-triplet,Medium,Greedy,,,0,NeetCode 150 week 9
 2026-12-07,,Partition Labels,partition-labels,Medium,Greedy,,,0,NeetCode 150 week 9
 2026-12-07,,Valid Parenthesis String,valid-parenthesis-string,Medium,Greedy,,,0,NeetCode 150 week 9
-2026-12-09,162,Find Peak Element,find-peak-element,Medium,Binary Search,4,no,0,timed test
-2026-12-09,735,Asteroid Collision,asteroid-collision,Medium,Stack,4,no,0,timed test
-2026-12-09,1004,Max Consecutive Ones III,max-consecutive-ones-iii,Medium,Sliding Window,4,no,0,timed test
+2026-12-09,162,Find Peak Element,find-peak-element,Medium,Binary Search,4,no,0,timed test - about 4-5 min (not precisely timed)
+2026-12-09,735,Asteroid Collision,asteroid-collision,Medium,Stack,4,no,0,timed test - about 4-5 min (not precisely timed)
+2026-12-09,1004,Max Consecutive Ones III,max-consecutive-ones-iii,Medium,Sliding Window,4,no,0,timed test - about 4-5 min (not precisely timed)

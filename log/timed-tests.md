@@ -4,7 +4,7 @@
 
 | Date | Stage | Problem 1 | Problem 2 | Problem 3 | Solved | Avg time |
 |---|---|---|---|---|---|---|
-| 2026-12-09 | Baseline | [162. Find Peak Element](https://leetcode.com/problems/find-peak-element/) | [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | [1004. Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | 3 / 3 | ~4 min |
+| 2026-12-09 | Baseline | [162. Find Peak Element](https://leetcode.com/problems/find-peak-element/) | [735. Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | [1004. Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/) | 3 / 3 | ~4–5 min each (not precisely timed) |
 | | End of phase 1 | | | | / 3 | |
 | | End of phase 2 | | | | / 3 | |
 | | End of phase 3 | | | | / 3 | |

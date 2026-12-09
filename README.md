@@ -14,6 +14,10 @@ pattern ends with a short explanation with diagrams.
 
 > The solutions, write-ups and diagrams are my own. My timed attempts are logged in [`tracker/log.csv`](tracker/log.csv) and my `attempt.py` files.
 > Problem statements are explained in my own words rather than copied from LeetCode.
+>
+> **About the git history:** I kept all 150 solutions locally on my Mac while I worked through them
+> (7 Oct – 7 Dec 2026) and uploaded them to GitHub in one go on 9 Dec 2026, so the repo has a single
+> commit. The dates in [`tracker/log.csv`](tracker/log.csv) are when I solved each problem.
 
 ---
 
