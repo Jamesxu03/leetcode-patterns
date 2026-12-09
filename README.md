@@ -36,12 +36,12 @@ Rules I keep: a 25-minute timer, no hints before 20 minutes, and I talk through 
 
 ## 2. Roadmap (order of patterns)
 
-The real [NeetCode roadmap](https://neetcode.io/roadmap), redrawn with my progress on each
-topic. Learn the topic above a line before the one below it. The picture updates itself as I log problems.
+The real [NeetCode roadmap](https://neetcode.io/roadmap), redrawn with the solutions for each
+topic. Learn the topic above a line before the one below it.
 
-![NeetCode 150 roadmap with my progress](tracker/roadmap.svg)
+![NeetCode 150 roadmap](tracker/roadmap.svg)
 
-All 150 problems with LeetCode links, ticked as I go: **[neetcode150.md](neetcode150.md)**
+All 150 problems with their solutions: **[neetcode150.md](neetcode150.md)**
 
 ### Phases (at about 2 hours a day, ~10 problems a week)
 
@@ -143,7 +143,7 @@ flowchart TD
 ```
 leetcode-patterns/
 ├── README.md                     ← this plan + progress
-├── neetcode150.md                ← all 150 problems: solution + my progress
+├── neetcode150.md                ← all 150 problems with solutions
 ├── review.md                     ← spaced-redo queue (generated)
 ├── tracker/                      ← log.csv, neetcode150.csv, scripts, charts
 ├── log/
@@ -188,41 +188,36 @@ _Last updated 09 Dec 2026 by `tracker/update.py`._
 | Since 07 Oct 2026 | |
 |---|---|
 | Solutions written (with rationale and diagrams) | 150 / 150 |
-| NeetCode 150 solved by me (from my log) | 0 / 150 (Easy 0, Medium 0, Hard 0) |
-| Other problems logged | 0 |
-| Days active | 0 of 64 |
-| Current streak | 0 days |
-| Longest streak | 0 days |
 
-![NeetCode 150 roadmap with my progress](tracker/roadmap.svg)
+![NeetCode 150 roadmap](tracker/roadmap.svg)
 
-Every problem, with its solution and my progress: **[neetcode150.md](neetcode150.md)**
+Every problem, with its solution: **[neetcode150.md](neetcode150.md)**
 
 ![Daily activity](tracker/heatmap.svg)
 
 ![Activity per week](tracker/weekly.svg)
 
-| # | Category | Solutions | Solved by me | Explanation |
-|---|---|---|---|---|
-| 01 | Arrays & Hashing | 9 / 9 ✅ | 0 / 9 | [Arrays & Hashing pattern](01-arrays-hashing/README.md) |
-| 02 | Two Pointers | 5 / 5 ✅ | 0 / 5 | [Two Pointers pattern](02-two-pointers/README.md) |
-| 03 | Sliding Window | 6 / 6 ✅ | 0 / 6 | [Sliding Window pattern](03-sliding-window/README.md) |
-| 04 | Stack | 6 / 6 ✅ | 0 / 6 | [Stack pattern](04-stack/README.md) |
-| 05 | Binary Search | 7 / 7 ✅ | 0 / 7 | [Binary Search pattern](05-binary-search/README.md) |
-| 06 | Linked List | 11 / 11 ✅ | 0 / 11 | [Linked List pattern](06-linked-list/README.md) |
-| 07 | Trees | 15 / 15 ✅ | 0 / 15 | [Trees pattern](07-trees/README.md) |
-| 08 | Tries | 3 / 3 ✅ | 0 / 3 | [Tries pattern](08-tries/README.md) |
-| 09 | Heap / Priority Queue | 7 / 7 ✅ | 0 / 7 | [Heap / Priority Queue pattern](09-heap-priority-queue/README.md) |
-| 10 | Backtracking | 10 / 10 ✅ | 0 / 10 | [Backtracking pattern](10-backtracking/README.md) |
-| 11 | Graphs | 13 / 13 ✅ | 0 / 13 | [Graphs pattern](11-graphs/README.md) |
-| 12 | Advanced Graphs | 6 / 6 ✅ | 0 / 6 | [Advanced Graphs pattern](12-advanced-graphs/README.md) |
-| 13 | 1-D Dynamic Programming | 12 / 12 ✅ | 0 / 12 | [1-D Dynamic Programming pattern](13-1-d-dynamic-programming/README.md) |
-| 14 | 2-D Dynamic Programming | 11 / 11 ✅ | 0 / 11 | [2-D Dynamic Programming pattern](14-2-d-dynamic-programming/README.md) |
-| 15 | Greedy | 8 / 8 ✅ | 0 / 8 | [Greedy pattern](15-greedy/README.md) |
-| 16 | Intervals | 6 / 6 ✅ | 0 / 6 | [Intervals pattern](16-intervals/README.md) |
-| 17 | Math & Geometry | 8 / 8 ✅ | 0 / 8 | [Math & Geometry pattern](17-math-geometry/README.md) |
-| 18 | Bit Manipulation | 7 / 7 ✅ | 0 / 7 | [Bit Manipulation pattern](18-bit-manipulation/README.md) |
-| | **Total** | **150 / 150** | **0 / 150** | **18 / 18** |
+| # | Category | Solutions | Explanation |
+|---|---|---|---|
+| 01 | Arrays & Hashing | 9 / 9 ✅ | [Arrays & Hashing pattern](01-arrays-hashing/README.md) |
+| 02 | Two Pointers | 5 / 5 ✅ | [Two Pointers pattern](02-two-pointers/README.md) |
+| 03 | Sliding Window | 6 / 6 ✅ | [Sliding Window pattern](03-sliding-window/README.md) |
+| 04 | Stack | 6 / 6 ✅ | [Stack pattern](04-stack/README.md) |
+| 05 | Binary Search | 7 / 7 ✅ | [Binary Search pattern](05-binary-search/README.md) |
+| 06 | Linked List | 11 / 11 ✅ | [Linked List pattern](06-linked-list/README.md) |
+| 07 | Trees | 15 / 15 ✅ | [Trees pattern](07-trees/README.md) |
+| 08 | Tries | 3 / 3 ✅ | [Tries pattern](08-tries/README.md) |
+| 09 | Heap / Priority Queue | 7 / 7 ✅ | [Heap / Priority Queue pattern](09-heap-priority-queue/README.md) |
+| 10 | Backtracking | 10 / 10 ✅ | [Backtracking pattern](10-backtracking/README.md) |
+| 11 | Graphs | 13 / 13 ✅ | [Graphs pattern](11-graphs/README.md) |
+| 12 | Advanced Graphs | 6 / 6 ✅ | [Advanced Graphs pattern](12-advanced-graphs/README.md) |
+| 13 | 1-D Dynamic Programming | 12 / 12 ✅ | [1-D Dynamic Programming pattern](13-1-d-dynamic-programming/README.md) |
+| 14 | 2-D Dynamic Programming | 11 / 11 ✅ | [2-D Dynamic Programming pattern](14-2-d-dynamic-programming/README.md) |
+| 15 | Greedy | 8 / 8 ✅ | [Greedy pattern](15-greedy/README.md) |
+| 16 | Intervals | 6 / 6 ✅ | [Intervals pattern](16-intervals/README.md) |
+| 17 | Math & Geometry | 8 / 8 ✅ | [Math & Geometry pattern](17-math-geometry/README.md) |
+| 18 | Bit Manipulation | 7 / 7 ✅ | [Bit Manipulation pattern](18-bit-manipulation/README.md) |
+| | **Total** | **150 / 150** | **18 / 18** |
 <!-- PROGRESS:END -->
 
 ---
