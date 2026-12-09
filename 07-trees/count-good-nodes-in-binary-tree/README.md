@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Trees · Medium · LeetCode #1448
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Call a node "good" if, walking from the root down to it, you never pass a value strictly larger
 than the node's own value. The root is always good. Count the good nodes in the tree.

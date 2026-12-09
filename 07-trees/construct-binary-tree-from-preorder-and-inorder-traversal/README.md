@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Trees · Medium · LeetCode #105
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Someone walked a binary tree twice and wrote down the values: once in **preorder** (node, left,
 right) and once in **inorder** (left, node, right). All values are distinct. Rebuild the original

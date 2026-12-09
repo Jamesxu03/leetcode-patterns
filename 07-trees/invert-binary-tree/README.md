@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Trees · Easy · LeetCode #226
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Given the root of a binary tree, turn it into its mirror image: what was on the left of every node
 should end up on the right, and the other way round. Return the root of the mirrored tree.

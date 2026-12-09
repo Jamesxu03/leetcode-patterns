@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Trees · Medium · LeetCode #102
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Read a binary tree row by row, top to bottom, and left to right inside each row. Return one list
 per row, holding the values of that row.

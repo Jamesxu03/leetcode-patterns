@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Trees · Medium · LeetCode #230
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Given a binary search tree and a number `k` (counting from 1), return the k-th smallest value
 stored in the tree. `k` is always between 1 and the number of nodes.

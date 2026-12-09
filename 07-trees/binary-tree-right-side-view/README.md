@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Trees · Medium · LeetCode #199
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Imagine standing to the right of a binary tree and looking at it. In every row you only see the
 node furthest to the right; the others are hidden behind it. List the values you see, from the top

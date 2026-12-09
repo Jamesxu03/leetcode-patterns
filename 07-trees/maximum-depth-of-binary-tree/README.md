@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Trees · Easy · LeetCode #104
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Given the root of a binary tree, count how many nodes sit on the longest path going from the root
 straight down to some leaf. An empty tree has depth 0, a single node has depth 1.

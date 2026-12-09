@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Trees · Easy · LeetCode #543
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Given a binary tree, find the longest path between any two nodes, measured in **edges**. The path
 can start and end anywhere; it does not have to pass through the root.

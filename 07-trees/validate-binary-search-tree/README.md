@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Trees · Medium · LeetCode #98
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Check whether a binary tree follows the search tree rule: for every node, **all** values in its
 left subtree are strictly smaller than it, and **all** values in its right subtree are strictly

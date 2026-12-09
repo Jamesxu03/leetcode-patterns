@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Trees · Easy · LeetCode #110
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 A binary tree counts as height-balanced when, at **every** node, the heights of the left and right
 subtrees differ by at most 1. Given a root, say whether the tree is balanced.

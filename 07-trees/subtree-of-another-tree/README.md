@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Trees · Easy · LeetCode #572
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get a big tree `root` and a smaller tree `subRoot`. Decide whether some node of the big tree,
 together with **everything** below it, is an exact copy of `subRoot`. A matching top part is not

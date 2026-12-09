@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Trees · Easy · LeetCode #100
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get the roots of two binary trees. Decide whether they are identical: the same shape, with the
 same value in every matching position.

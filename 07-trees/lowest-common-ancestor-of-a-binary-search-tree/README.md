@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Trees · Medium · LeetCode #235
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get a **binary search tree** and two nodes `p` and `q` that are in it. Find the deepest node
 that has both of them somewhere below it (a node counts as being below itself). Return that node.

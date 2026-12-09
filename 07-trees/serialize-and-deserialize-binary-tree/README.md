@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Trees · Hard · LeetCode #297
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Design a `Codec` class with two methods: `serialize` turns any binary tree into a string, and
 `deserialize` turns that string back into a tree with exactly the same shape and values. The string

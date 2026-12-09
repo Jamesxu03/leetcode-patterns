@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Trees · Hard · LeetCode #124
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 A path is a chain of nodes connected by edges where no node is used twice; it can start and end
 anywhere and doesn't have to touch the root, but it must contain at least one node. Node values can

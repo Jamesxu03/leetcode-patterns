@@ -1,6 +1,6 @@
 """
 Maximum Depth of Binary Tree | NeetCode 150 | Trees | Easy | LeetCode #104
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: the depth of a tree is 1 (for the root) plus the depth of its deeper subtree.
 An empty tree has depth 0. Recursive DFS computes this bottom-up.
