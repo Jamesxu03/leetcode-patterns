@@ -1,3 +1,5 @@
+# Rebuilds the tracker charts, README progress table and review queue
+# whenever tracker/log.csv or a solution changes, and once a night.
 name: Update tracker
 
 on:
