@@ -2,10 +2,10 @@
 
 **NeetCode 150** · 1-D Dynamic Programming · Medium · LeetCode #198
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Houses stand in a row and `nums[i]` is the money in house `i`. You can take money from any houses
 you like, except that you may never take from two houses that are **next to each other**. What is

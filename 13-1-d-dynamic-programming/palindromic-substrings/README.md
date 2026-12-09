@@ -2,10 +2,10 @@
 
 **NeetCode 150** · 1-D Dynamic Programming · Medium · LeetCode #647
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Count how many contiguous pieces of the string `s` are palindromes. Pieces at different positions
 count separately even if they contain the same letters.

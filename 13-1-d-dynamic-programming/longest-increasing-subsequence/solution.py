@@ -1,6 +1,6 @@
 """
 Longest Increasing Subsequence | NeetCode 150 | 1-D Dynamic Programming | Medium | LeetCode #300
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: dp[i] = length of the longest strictly increasing subsequence that ENDS at nums[i].
 It is 1 + the best dp[j] over earlier j with nums[j] < nums[i]. The answer is max(dp).

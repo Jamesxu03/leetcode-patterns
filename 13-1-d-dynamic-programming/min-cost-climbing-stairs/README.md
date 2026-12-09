@@ -2,10 +2,10 @@
 
 **NeetCode 150** · 1-D Dynamic Programming · Easy · LeetCode #746
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Step `i` of a staircase has a fee `cost[i]`. When you leave a step you pay its fee and then go up
 1 or 2 steps. You may start on step 0 or step 1 for free. The "top" is one past the last step

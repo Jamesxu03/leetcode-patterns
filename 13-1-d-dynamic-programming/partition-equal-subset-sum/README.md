@@ -2,10 +2,10 @@
 
 **NeetCode 150** · 1-D Dynamic Programming · Medium · LeetCode #416
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Given a list of positive integers, can you split them into two groups (every number goes into
 exactly one group) so that both groups have the same sum?

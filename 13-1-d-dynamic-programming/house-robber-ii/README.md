@@ -2,10 +2,10 @@
 
 **NeetCode 150** · 1-D Dynamic Programming · Medium · LeetCode #213
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Same as House Robber (no two neighbouring houses), but now the houses are arranged in a **circle**:
 the first and the last house are also neighbours. Return the most money you can take.

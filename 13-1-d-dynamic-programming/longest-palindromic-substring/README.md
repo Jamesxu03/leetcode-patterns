@@ -2,10 +2,10 @@
 
 **NeetCode 150** · 1-D Dynamic Programming · Medium · LeetCode #5
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Given a string `s`, return the longest contiguous piece of it that reads the same forwards and
 backwards. If several are equally long, any of them is accepted (this solution returns the first).

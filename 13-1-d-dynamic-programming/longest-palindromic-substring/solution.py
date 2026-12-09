@@ -1,6 +1,6 @@
 """
 Longest Palindromic Substring | NeetCode 150 | 1-D Dynamic Programming | Medium | LeetCode #5
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: every palindrome grows outward from a centre, which is either one letter (odd
 length) or the gap between two letters (even length). Try all 2n - 1 centres and expand

@@ -1,6 +1,6 @@
 """
 Partition Equal Subset Sum | NeetCode 150 | 1-D Dynamic Programming | Medium | LeetCode #416
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: two equal halves means some subset sums to total / 2. Keep a boolean array
 reachable[s] = "some subset of the numbers seen so far adds up to s" and add the numbers

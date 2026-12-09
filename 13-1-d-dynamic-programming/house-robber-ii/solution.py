@@ -1,6 +1,6 @@
 """
 House Robber II | NeetCode 150 | 1-D Dynamic Programming | Medium | LeetCode #213
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: the houses form a circle, so the first and last houses can't both be robbed.
 Either the first is left out or the last is left out, and each case is plain

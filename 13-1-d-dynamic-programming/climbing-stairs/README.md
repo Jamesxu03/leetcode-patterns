@@ -2,10 +2,10 @@
 
 **NeetCode 150** · 1-D Dynamic Programming · Easy · LeetCode #70
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 A staircase has `n` steps. Each move you go up either 1 step or 2 steps. Count how many different
 sequences of moves take you from the ground (step 0) to exactly step `n`.

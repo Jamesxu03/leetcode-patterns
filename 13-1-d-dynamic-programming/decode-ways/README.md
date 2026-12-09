@@ -2,10 +2,10 @@
 
 **NeetCode 150** · 1-D Dynamic Programming · Medium · LeetCode #91
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Letters were turned into numbers (A = 1, B = 2, ..., Z = 26) and glued together into one digit
 string `s`, with no separators. Count how many different letter sequences could have produced `s`.
