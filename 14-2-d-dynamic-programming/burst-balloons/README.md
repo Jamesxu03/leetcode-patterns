@@ -2,10 +2,10 @@
 
 **NeetCode 150** · 2-D Dynamic Programming · Hard · LeetCode #312
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 A row of balloons each carries a number. You pop them one at a time in any order you like. Popping
 a balloon earns (its number) × (number of its current left neighbour) × (number of its current right

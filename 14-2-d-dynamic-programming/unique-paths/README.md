@@ -2,10 +2,10 @@
 
 **NeetCode 150** · 2-D Dynamic Programming · Medium · LeetCode #62
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 A robot stands in the top-left cell of a grid with `m` rows and `n` columns and wants to get to
 the bottom-right cell. Each move is one cell **right** or one cell **down**, never left or up.

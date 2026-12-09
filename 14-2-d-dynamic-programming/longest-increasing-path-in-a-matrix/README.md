@@ -2,10 +2,10 @@
 
 **NeetCode 150** · 2-D Dynamic Programming · Hard · LeetCode #329
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get a grid of integers. A path moves one cell at a time up, down, left or right (no diagonals,
 no wrapping), and every step must go to a **strictly larger** value. Return the number of cells in

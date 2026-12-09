@@ -2,10 +2,10 @@
 
 **NeetCode 150** · 2-D Dynamic Programming · Medium · LeetCode #309
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You see a stock's price for each day. You may trade as many times as you like, but you can own at
 most one share at a time, and the day **right after a sale** you're not allowed to buy. What is

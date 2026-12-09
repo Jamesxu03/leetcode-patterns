@@ -2,10 +2,10 @@
 
 **NeetCode 150** · 2-D Dynamic Programming · Medium · LeetCode #518
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You have unlimited coins of a few denominations and a target `amount`. Count the different
 **combinations** of coins that add up to exactly that amount. Order doesn't matter: `1 + 2` and

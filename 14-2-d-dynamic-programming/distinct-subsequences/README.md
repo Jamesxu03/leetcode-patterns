@@ -2,10 +2,10 @@
 
 **NeetCode 150** · 2-D Dynamic Programming · Hard · LeetCode #115
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Given strings `s` and `t`, count how many different ways you can delete characters from `s`
 (keeping the rest in order) so that what remains is exactly `t`. Two ways are different if they

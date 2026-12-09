@@ -2,10 +2,10 @@
 
 **NeetCode 150** · 2-D Dynamic Programming · Medium · LeetCode #1143
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Given two strings, find the length of the longest sequence of characters that appears in **both**
 of them in the same order. The characters don't have to be next to each other: you may skip

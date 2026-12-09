@@ -2,10 +2,10 @@
 
 **NeetCode 150** · 2-D Dynamic Programming · Medium · LeetCode #97
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You have two strings `s1` and `s2` and a third string `s3`. Decide whether `s3` can be made by
 weaving `s1` and `s2` together: every character of both is used exactly once, and each string's

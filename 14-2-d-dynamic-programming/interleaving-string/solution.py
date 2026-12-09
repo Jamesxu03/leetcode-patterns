@@ -1,6 +1,6 @@
 """
 Interleaving String | NeetCode 150 | 2-D Dynamic Programming | Medium | LeetCode #97
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: dp[i][j] = can the first i + j chars of s3 be built from the first i chars of s1
 and the first j chars of s2? The last char used came either from s1 (look up) or from

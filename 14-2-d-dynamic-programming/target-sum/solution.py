@@ -1,6 +1,6 @@
 """
 Target Sum | NeetCode 150 | 2-D Dynamic Programming | Medium | LeetCode #494
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: the state is (how many numbers used, running sum). Keep a map running sum -> number
 of sign choices that reach it. Each new number x moves every sum s to s + x and s - x,

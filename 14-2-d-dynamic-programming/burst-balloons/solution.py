@@ -1,6 +1,6 @@
 """
 Burst Balloons | NeetCode 150 | 2-D Dynamic Programming | Hard | LeetCode #312
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: pick the balloon k that is burst LAST inside a range l..r. When it pops, its
 neighbours are the fixed walls just outside the range, so it earns

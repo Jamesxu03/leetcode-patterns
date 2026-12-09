@@ -1,6 +1,6 @@
 """
 Unique Paths | NeetCode 150 | 2-D Dynamic Programming | Medium | LeetCode #62
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: the number of paths from a cell to the finish = paths from the cell below +
 paths from the cell to the right. Fill the grid from the bottom-right corner,

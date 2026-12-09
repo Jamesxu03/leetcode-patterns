@@ -1,6 +1,6 @@
 # 2-D Dynamic Programming
 
-> My solution.
+> AI-assisted pattern explanation, used as study notes.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../tracker/log.csv).
 
 ## When to use it
