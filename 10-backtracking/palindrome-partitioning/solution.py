@@ -1,6 +1,6 @@
 """
 Palindrome Partitioning | NeetCode 150 | Backtracking | Medium | LeetCode #131
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: from position i, choose where the next piece ends (j = i, i + 1, ...).
 Only continue if s[i..j] reads the same both ways; then cut it off and

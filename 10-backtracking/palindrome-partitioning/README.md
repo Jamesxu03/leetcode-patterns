@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Backtracking · Medium · LeetCode #131
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Cut a string into consecutive pieces so that **every piece is a palindrome** (reads the same
 forwards and backwards). Return every possible way of cutting it like that.

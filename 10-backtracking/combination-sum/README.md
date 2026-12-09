@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Backtracking · Medium · LeetCode #39
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You have a set of distinct positive numbers and a goal number. Find every multiset of those
 numbers that adds up exactly to the goal. Any number may be used as many times as you like.

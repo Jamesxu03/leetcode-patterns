@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Backtracking · Hard · LeetCode #51
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Place `n` chess queens on an `n × n` board so that no two of them share a row, a column or a
 diagonal (so none can capture another). Return every such arrangement, each drawn as `n`

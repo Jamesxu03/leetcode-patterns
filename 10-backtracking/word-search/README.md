@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Backtracking · Medium · LeetCode #79
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get a grid of letters and a word. Decide whether you can spell the word by starting on some
 cell and repeatedly stepping up, down, left or right to a neighbouring cell, picking up one

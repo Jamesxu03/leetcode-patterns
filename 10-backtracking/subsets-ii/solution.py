@@ -1,6 +1,6 @@
 """
 Subsets II | NeetCode 150 | Backtracking | Medium | LeetCode #90
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: same include/skip tree as Subsets, but sort first. When we decide to skip
 a value, skip every copy of it too; otherwise "skip the first 5, take the

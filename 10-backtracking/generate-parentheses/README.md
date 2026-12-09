@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Backtracking · Medium · LeetCode #22
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Given a number `n`, produce every string made of `n` opening and `n` closing round brackets
 that is properly balanced: reading left to right, you never close more than you've opened, and

@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Backtracking · Medium · LeetCode #17
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 On an old phone keypad, each digit from 2 to 9 stands for a few letters (2 = abc, 3 = def, …,
 7 = pqrs, 9 = wxyz). Given a string of such digits, list every text you could get by picking one

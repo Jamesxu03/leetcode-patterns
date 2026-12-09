@@ -1,6 +1,6 @@
 """
 Combination Sum II | NeetCode 150 | Backtracking | Medium | LeetCode #40
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: sort first. Each recursion level picks the next number from position
 `start` onward; if a value equals the one just tried at the same level, skip it

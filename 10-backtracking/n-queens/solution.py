@@ -1,6 +1,6 @@
 """
 N Queens | NeetCode 150 | Backtracking | Hard | LeetCode #51
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: place exactly one queen per row, top to bottom. Keep three sets of what is
 already attacked: columns, "/" diagonals (row + col is constant) and "\" diagonals

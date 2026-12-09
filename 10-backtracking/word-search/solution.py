@@ -1,6 +1,6 @@
 """
 Word Search | NeetCode 150 | Backtracking | Medium | LeetCode #79
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: try every cell as the start. From a cell that matches word[i], step to the
 4 neighbours looking for word[i + 1]. Mark the cell while it is on the current
