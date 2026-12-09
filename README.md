@@ -1,23 +1,21 @@
 # LeetCode Patterns — learning plan and solutions
 
 I'm working through the **NeetCode 150** in **Python**, one pattern at a time. For every
-problem I draw it, solve it, step through my code, and write it up in my own words. Each
-pattern ends with a short explanation with diagrams.
+problem I draw it, attempt it myself on a timer, then study a worked reference solution and
+step through it. Each pattern has a short explanation with diagrams.
 
 **What's in each problem folder** (e.g. [`01-arrays-hashing/two-sum/`](01-arrays-hashing/two-sum/)):
 
 | File | What it is | Who wrote it |
 |---|---|---|
-| `README.md` | The problem explained, key idea, step-by-step approach, Mermaid diagram, trace table, complexity, common mistakes | Me |
-| `solution.py` | The solution with step labels and tests (`python3 solution.py`) | Me |
+| `README.md` | The problem explained, key idea, step-by-step approach, Mermaid diagram, trace table, complexity, common mistakes | AI-assisted (study notes) |
+| `solution.py` | A reference solution with step labels and tests (`python3 solution.py`) | AI-assisted (worked example) |
 | `attempt.py` | My own timed attempt, written before reading the solution | Me |
 
-> The solutions, write-ups and diagrams are my own. My timed attempts are logged in [`tracker/log.csv`](tracker/log.csv) and my `attempt.py` files.
-> Problem statements are explained in my own words rather than copied from LeetCode.
->
-> **About the git history:** I kept all 150 solutions locally on my Mac while I worked through them
-> (7 Oct – 7 Dec 2026) and uploaded them to GitHub in one go on 9 Dec 2026, so the repo has a single
-> commit. The dates in [`tracker/log.csv`](tracker/log.csv) are when I solved each problem.
+> The reference solutions, write-ups and diagrams in each problem folder are AI-assisted study material.
+> My own work is my `attempt.py` files, my timed tests in [`log/timed-tests.md`](log/timed-tests.md) and the
+> problems I log in [`tracker/log.csv`](tracker/log.csv).
+> Problem statements are paraphrased rather than copied from LeetCode.
 
 ---
 
@@ -186,9 +184,9 @@ For NeetCode 150 problems the title, difficulty and category are filled in from
 <!-- PROGRESS:START -->
 _Last updated 09 Dec 2026 by `tracker/update.py`._
 
-| Since 07 Oct 2026 | |
+| Since 08 Dec 2026 | |
 |---|---|
-| Solutions written (with rationale and diagrams) | 150 / 150 |
+| Reference solutions (AI-assisted, with rationale and diagrams) | 150 / 150 |
 
 ![NeetCode 150 roadmap](tracker/roadmap.svg)
 
@@ -198,7 +196,7 @@ Every problem, with its solution: **[neetcode150.md](neetcode150.md)**
 
 ![Activity per week](tracker/weekly.svg)
 
-| # | Category | Solutions | Explanation |
+| # | Category | Reference solutions | Explanation |
 |---|---|---|---|
 | 01 | Arrays & Hashing | 9 / 9 ✅ | [Arrays & Hashing pattern](01-arrays-hashing/README.md) |
 | 02 | Two Pointers | 5 / 5 ✅ | [Two Pointers pattern](02-two-pointers/README.md) |

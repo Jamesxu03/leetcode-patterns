@@ -1,7 +1,7 @@
 # NeetCode 150 checklist
 
 All 150 problems in roadmap order. Each problem links to its page in this repo: the problem in
-my words, a solution with its rationale, and diagrams. Put my own code in the problem's
+my words, an AI-assisted reference solution with its rationale, and diagrams. Put my own code in the problem's
 folder as `attempt.py` and it is linked here.
 
 This file is rebuilt by `tracker/update.py`; don't edit it.
