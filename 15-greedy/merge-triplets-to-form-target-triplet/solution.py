@@ -1,6 +1,6 @@
 """
 Merge Triplets to Form Target Triplet | NeetCode 150 | Greedy | Medium | LeetCode #1899
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: merging takes the max per position, so a triplet with any value above the target
 would poison that position forever: skip it. Every other triplet is safe to merge.

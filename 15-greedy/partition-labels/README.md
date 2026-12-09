@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Greedy · Medium · LeetCode #763
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Cut a lowercase string into as many consecutive pieces as possible so that every letter lives in
 **only one** piece (all copies of `a` in the same piece, all copies of `b` in the same piece, and so

@@ -1,6 +1,6 @@
 """
 Gas Station | NeetCode 150 | Greedy | Medium | LeetCode #134
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: if total gas < total cost, no start works. Otherwise drive from station 0 keeping a
 running tank. Whenever the tank goes negative at station i, no station from the current

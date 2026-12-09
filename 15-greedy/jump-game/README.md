@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Greedy · Medium · LeetCode #55
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You start on the first square of a row. Each square holds a number: the **longest** jump you may
 make from it (any shorter jump, forwards, is fine too). Decide whether you can land on the last

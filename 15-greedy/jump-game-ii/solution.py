@@ -1,6 +1,6 @@
 """
 Jump Game II | NeetCode 150 | Greedy | Medium | LeetCode #45
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: treat it like BFS over levels without a queue. The window [l, r] is every index
 reachable with the current number of jumps. The next window runs from r + 1 to the

@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Greedy · Medium · LeetCode #45
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Same row of squares as Jump Game: each number is the longest forward jump allowed from that square.
 This time the last square is **guaranteed** to be reachable. Return the **fewest** jumps needed to

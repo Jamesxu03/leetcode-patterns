@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Greedy · Medium · LeetCode #134
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Petrol stations sit on a circular road. At station `i` you can pick up `gas[i]` units, and driving
 on to station `i + 1` (wrapping round at the end) burns `cost[i]`. You start with an empty tank at

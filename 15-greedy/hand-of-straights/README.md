@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Greedy · Medium · LeetCode #846
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You hold some cards, each showing an integer (duplicates possible). Decide whether you can split
 **all** of them into groups of exactly `groupSize` cards where each group is a run of consecutive

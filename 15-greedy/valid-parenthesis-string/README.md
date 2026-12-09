@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Greedy · Medium · LeetCode #678
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 A string contains only `(`, `)` and `*`. Each `*` is a wildcard you may turn into `(`, `)` or
 nothing. Decide whether some choice of wildcards makes the brackets balanced: every `)` closes an
