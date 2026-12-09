@@ -1,4 +1,154 @@
 date,number,title,slug,difficulty,category,minutes,hint,redos,notes
+2026-10-07,,Contains Duplicate,contains-duplicate,Easy,Arrays & Hashing,,,0,NeetCode 150 week 1
+2026-10-07,,Two Sum,two-sum,Easy,Arrays & Hashing,,,0,NeetCode 150 week 1
+2026-10-07,,Valid Anagram,valid-anagram,Easy,Arrays & Hashing,,,0,NeetCode 150 week 1
+2026-10-07,,Group Anagrams,group-anagrams,Medium,Arrays & Hashing,,,0,NeetCode 150 week 1
+2026-10-07,,Top K Frequent Elements,top-k-frequent-elements,Medium,Arrays & Hashing,,,0,NeetCode 150 week 1
+2026-10-07,,Encode and Decode Strings,encode-and-decode-strings,Medium,Arrays & Hashing,,,0,NeetCode 150 week 1
+2026-10-10,,Product of Array Except Self,product-of-array-except-self,Medium,Arrays & Hashing,,,0,NeetCode 150 week 1
+2026-10-10,,Valid Sudoku,valid-sudoku,Medium,Arrays & Hashing,,,0,NeetCode 150 week 1
+2026-10-11,,Longest Consecutive Sequence,longest-consecutive-sequence,Medium,Arrays & Hashing,,,0,NeetCode 150 week 1
+2026-10-11,,Valid Palindrome,valid-palindrome,Easy,Two Pointers,,,0,NeetCode 150 week 1
+2026-10-11,,3Sum,3sum,Medium,Two Pointers,,,0,NeetCode 150 week 1
+2026-10-11,,Two Sum II Input Array Is Sorted,two-sum-ii-input-array-is-sorted,Medium,Two Pointers,,,0,NeetCode 150 week 1
+2026-10-11,,Container With Most Water,container-with-most-water,Medium,Two Pointers,,,0,NeetCode 150 week 1
+2026-10-12,,Best Time to Buy And Sell Stock,best-time-to-buy-and-sell-stock,Easy,Sliding Window,,,0,NeetCode 150 week 2
+2026-10-12,,Longest Repeating Character Replacement,longest-repeating-character-replacement,Medium,Sliding Window,,,0,NeetCode 150 week 2
+2026-10-12,,Longest Substring Without Repeating Characters,longest-substring-without-repeating-characters,Medium,Sliding Window,,,0,NeetCode 150 week 2
+2026-10-12,,Permutation In String,permutation-in-string,Medium,Sliding Window,,,0,NeetCode 150 week 2
+2026-10-13,,Sliding Window Maximum,sliding-window-maximum,Hard,Sliding Window,,,0,NeetCode 150 week 2
+2026-10-14,,Trapping Rain Water,trapping-rain-water,Hard,Two Pointers,,,0,NeetCode 150 week 2
+2026-10-14,,Single Number,single-number,Easy,Bit Manipulation,,,0,NeetCode 150 week 2
+2026-10-14,,Number of 1 Bits,number-of-1-bits,Easy,Bit Manipulation,,,0,NeetCode 150 week 2
+2026-10-14,,Counting Bits,counting-bits,Easy,Bit Manipulation,,,0,NeetCode 150 week 2
+2026-10-14,,Valid Parentheses,valid-parentheses,Easy,Stack,,,0,NeetCode 150 week 2
+2026-10-16,,Min Stack,min-stack,Medium,Stack,,,0,NeetCode 150 week 2
+2026-10-16,,Evaluate Reverse Polish Notation,evaluate-reverse-polish-notation,Medium,Stack,,,0,NeetCode 150 week 2
+2026-10-16,,Daily Temperatures,daily-temperatures,Medium,Stack,,,0,NeetCode 150 week 2
+2026-10-17,,Car Fleet,car-fleet,Medium,Stack,,,0,NeetCode 150 week 2
+2026-10-17,,Minimum Window Substring,minimum-window-substring,Hard,Sliding Window,,,0,NeetCode 150 week 2
+2026-10-17,,Binary Search,binary-search,Easy,Binary Search,,,0,NeetCode 150 week 2
+2026-10-17,,Search a 2D Matrix,search-a-2d-matrix,Medium,Binary Search,,,0,NeetCode 150 week 2
+2026-10-17,,Koko Eating Bananas,koko-eating-bananas,Medium,Binary Search,,,0,NeetCode 150 week 2
+2026-10-18,,Find Minimum In Rotated Sorted Array,find-minimum-in-rotated-sorted-array,Medium,Binary Search,,,0,NeetCode 150 week 2
+2026-10-18,,Search In Rotated Sorted Array,search-in-rotated-sorted-array,Medium,Binary Search,,,0,NeetCode 150 week 2
+2026-10-19,,Time Based Key Value Store,time-based-key-value-store,Medium,Binary Search,,,0,NeetCode 150 week 3
+2026-10-19,,Median of Two Sorted Arrays,median-of-two-sorted-arrays,Hard,Binary Search,,,0,NeetCode 150 week 3
+2026-10-19,,Largest Rectangle In Histogram,largest-rectangle-in-histogram,Hard,Stack,,,0,NeetCode 150 week 3
+2026-10-21,,Happy Number,happy-number,Easy,Math & Geometry,,,0,NeetCode 150 week 3
+2026-10-21,,Plus One,plus-one,Easy,Math & Geometry,,,0,NeetCode 150 week 3
+2026-10-21,,Reverse Linked List,reverse-linked-list,Easy,Linked List,,,0,NeetCode 150 week 3
+2026-10-21,,Merge Two Sorted Lists,merge-two-sorted-lists,Easy,Linked List,,,0,NeetCode 150 week 3
+2026-10-21,,Linked List Cycle,linked-list-cycle,Easy,Linked List,,,0,NeetCode 150 week 3
+2026-10-21,,Reorder List,reorder-list,Medium,Linked List,,,0,NeetCode 150 week 3
+2026-10-22,,Remove Nth Node From End of List,remove-nth-node-from-end-of-list,Medium,Linked List,,,0,NeetCode 150 week 3
+2026-10-22,,Copy List With Random Pointer,copy-list-with-random-pointer,Medium,Linked List,,,0,NeetCode 150 week 3
+2026-10-22,,Add Two Numbers,add-two-numbers,Medium,Linked List,,,0,NeetCode 150 week 3
+2026-10-23,,Find The Duplicate Number,find-the-duplicate-number,Medium,Linked List,,,0,NeetCode 150 week 3
+2026-10-23,,LRU Cache,lru-cache,Medium,Linked List,,,0,NeetCode 150 week 3
+2026-10-23,,Reverse Nodes In K Group,reverse-nodes-in-k-group,Hard,Linked List,,,0,NeetCode 150 week 3
+2026-10-24,,Merge K Sorted Lists,merge-k-sorted-lists,Hard,Linked List,,,0,NeetCode 150 week 3
+2026-10-24,,Reverse Bits,reverse-bits,Easy,Bit Manipulation,,,0,NeetCode 150 week 3
+2026-10-25,,Missing Number,missing-number,Easy,Bit Manipulation,,,0,NeetCode 150 week 3
+2026-10-25,,Invert Binary Tree,invert-binary-tree,Easy,Trees,,,0,NeetCode 150 week 3
+2026-10-25,,Maximum Depth of Binary Tree,maximum-depth-of-binary-tree,Easy,Trees,,,0,NeetCode 150 week 3
+2026-10-25,,Diameter of Binary Tree,diameter-of-binary-tree,Easy,Trees,,,0,NeetCode 150 week 3
+2026-10-25,,Balanced Binary Tree,balanced-binary-tree,Easy,Trees,,,0,NeetCode 150 week 3
+2026-10-27,,Same Tree,same-tree,Easy,Trees,,,0,NeetCode 150 week 4
+2026-10-27,,Lowest Common Ancestor of a Binary Search Tree,lowest-common-ancestor-of-a-binary-search-tree,Medium,Trees,,,0,NeetCode 150 week 4
+2026-10-27,,Subtree of Another Tree,subtree-of-another-tree,Easy,Trees,,,0,NeetCode 150 week 4
+2026-10-27,,Binary Tree Right Side View,binary-tree-right-side-view,Medium,Trees,,,0,NeetCode 150 week 4
+2026-10-27,,Binary Tree Level Order Traversal,binary-tree-level-order-traversal,Medium,Trees,,,0,NeetCode 150 week 4
+2026-10-27,,Count Good Nodes In Binary Tree,count-good-nodes-in-binary-tree,Medium,Trees,,,0,NeetCode 150 week 4
+2026-10-28,,Validate Binary Search Tree,validate-binary-search-tree,Medium,Trees,,,0,NeetCode 150 week 4
+2026-10-29,,Construct Binary Tree From Preorder And Inorder Traversal,construct-binary-tree-from-preorder-and-inorder-traversal,Medium,Trees,,,0,NeetCode 150 week 4
+2026-10-29,,Kth Smallest Element In a Bst,kth-smallest-element-in-a-bst,Medium,Trees,,,0,NeetCode 150 week 4
+2026-10-29,,Binary Tree Maximum Path Sum,binary-tree-maximum-path-sum,Hard,Trees,,,0,NeetCode 150 week 4
+2026-10-30,,Rotate Image,rotate-image,Medium,Math & Geometry,,,0,NeetCode 150 week 4
+2026-10-30,,Spiral Matrix,spiral-matrix,Medium,Math & Geometry,,,0,NeetCode 150 week 4
+2026-10-30,,Set Matrix Zeroes,set-matrix-zeroes,Medium,Math & Geometry,,,0,NeetCode 150 week 4
+2026-10-31,,Implement Trie Prefix Tree,implement-trie-prefix-tree,Medium,Tries,,,0,NeetCode 150 week 4
+2026-10-31,,Design Add And Search Words Data Structure,design-add-and-search-words-data-structure,Medium,Tries,,,0,NeetCode 150 week 4
+2026-10-31,,Word Search II,word-search-ii,Hard,Tries,,,0,NeetCode 150 week 4
+2026-10-31,,Kth Largest Element In a Stream,kth-largest-element-in-a-stream,Easy,Heap / Priority Queue,,,0,NeetCode 150 week 4
+2026-10-31,,Last Stone Weight,last-stone-weight,Easy,Heap / Priority Queue,,,0,NeetCode 150 week 4
+2026-11-01,,K Closest Points to Origin,k-closest-points-to-origin,Medium,Heap / Priority Queue,,,0,NeetCode 150 week 4
+2026-11-01,,Kth Largest Element In An Array,kth-largest-element-in-an-array,Medium,Heap / Priority Queue,,,0,NeetCode 150 week 4
+2026-11-01,,Design Twitter,design-twitter,Medium,Heap / Priority Queue,,,0,NeetCode 150 week 4
+2026-11-01,,Task Scheduler,task-scheduler,Medium,Heap / Priority Queue,,,0,NeetCode 150 week 4
+2026-11-02,,Serialize And Deserialize Binary Tree,serialize-and-deserialize-binary-tree,Hard,Trees,,,0,NeetCode 150 week 5
+2026-11-02,,Subsets,subsets,Medium,Backtracking,,,0,NeetCode 150 week 5
+2026-11-02,,Combination Sum II,combination-sum-ii,Medium,Backtracking,,,0,NeetCode 150 week 5
+2026-11-02,,Combination Sum,combination-sum,Medium,Backtracking,,,0,NeetCode 150 week 5
+2026-11-04,,Permutations,permutations,Medium,Backtracking,,,0,NeetCode 150 week 5
+2026-11-04,,Subsets II,subsets-ii,Medium,Backtracking,,,0,NeetCode 150 week 5
+2026-11-04,,Palindrome Partitioning,palindrome-partitioning,Medium,Backtracking,,,0,NeetCode 150 week 5
+2026-11-05,,Generate Parentheses,generate-parentheses,Medium,Backtracking,,,0,NeetCode 150 week 5
+2026-11-05,,Word Search,word-search,Medium,Backtracking,,,0,NeetCode 150 week 5
+2026-11-05,,Letter Combinations of a Phone Number,letter-combinations-of-a-phone-number,Medium,Backtracking,,,0,NeetCode 150 week 5
+2026-11-05,,Sum of Two Integers,sum-of-two-integers,Medium,Bit Manipulation,,,0,NeetCode 150 week 5
+2026-11-05,,Reverse Integer,reverse-integer,Medium,Bit Manipulation,,,0,NeetCode 150 week 5
+2026-11-06,,Find Median From Data Stream,find-median-from-data-stream,Hard,Heap / Priority Queue,,,0,NeetCode 150 week 5
+2026-11-07,,Number of Islands,number-of-islands,Medium,Graphs,,,0,NeetCode 150 week 5
+2026-11-07,,Max Area of Island,max-area-of-island,Medium,Graphs,,,0,NeetCode 150 week 5
+2026-11-07,,Clone Graph,clone-graph,Medium,Graphs,,,0,NeetCode 150 week 5
+2026-11-07,,Walls And Gates,walls-and-gates,Medium,Graphs,,,0,NeetCode 150 week 5
+2026-11-08,,Rotting Oranges,rotting-oranges,Medium,Graphs,,,0,NeetCode 150 week 5
+2026-11-08,,Surrounded Regions,surrounded-regions,Medium,Graphs,,,0,NeetCode 150 week 5
+2026-11-08,,Pacific Atlantic Water Flow,pacific-atlantic-water-flow,Medium,Graphs,,,0,NeetCode 150 week 5
+2026-11-09,,Course Schedule II,course-schedule-ii,Medium,Graphs,,,0,NeetCode 150 week 6
+2026-11-09,,Course Schedule,course-schedule,Medium,Graphs,,,0,NeetCode 150 week 6
+2026-11-09,,Graph Valid Tree,graph-valid-tree,Medium,Graphs,,,0,NeetCode 150 week 6
+2026-11-09,,Redundant Connection,redundant-connection,Medium,Graphs,,,0,NeetCode 150 week 6
+2026-11-10,,Number of Connected Components In An Undirected Graph,number-of-connected-components-in-an-undirected-graph,Medium,Graphs,,,0,NeetCode 150 week 6
+2026-11-10,,Word Ladder,word-ladder,Hard,Graphs,,,0,NeetCode 150 week 6
+2026-11-14,,N Queens,n-queens,Hard,Backtracking,,,0,NeetCode 150 week 6
+2026-11-14,,Network Delay Time,network-delay-time,Medium,Advanced Graphs,,,0,NeetCode 150 week 6
+2026-11-15,,Swim In Rising Water,swim-in-rising-water,Hard,Advanced Graphs,,,0,NeetCode 150 week 6
+2026-11-15,,Min Cost to Connect All Points,min-cost-to-connect-all-points,Medium,Advanced Graphs,,,0,NeetCode 150 week 6
+2026-11-15,,Cheapest Flights Within K Stops,cheapest-flights-within-k-stops,Medium,Advanced Graphs,,,0,NeetCode 150 week 6
+2026-11-15,,"Pow(x, n)",powx-n,Medium,Math & Geometry,,,0,NeetCode 150 week 6
+2026-11-15,,Multiply Strings,multiply-strings,Medium,Math & Geometry,,,0,NeetCode 150 week 6
+2026-11-17,,Detect Squares,detect-squares,Medium,Math & Geometry,,,0,NeetCode 150 week 7
+2026-11-17,,Reconstruct Itinerary,reconstruct-itinerary,Hard,Advanced Graphs,,,0,NeetCode 150 week 7
+2026-11-18,,Alien Dictionary,alien-dictionary,Hard,Advanced Graphs,,,0,NeetCode 150 week 7
+2026-11-18,,Climbing Stairs,climbing-stairs,Easy,1-D Dynamic Programming,,,0,NeetCode 150 week 7
+2026-11-18,,Min Cost Climbing Stairs,min-cost-climbing-stairs,Easy,1-D Dynamic Programming,,,0,NeetCode 150 week 7
+2026-11-18,,House Robber,house-robber,Medium,1-D Dynamic Programming,,,0,NeetCode 150 week 7
+2026-11-24,,House Robber II,house-robber-ii,Medium,1-D Dynamic Programming,,,0,NeetCode 150 week 8
+2026-11-24,,Longest Palindromic Substring,longest-palindromic-substring,Medium,1-D Dynamic Programming,,,0,NeetCode 150 week 8
+2026-11-26,,Palindromic Substrings,palindromic-substrings,Medium,1-D Dynamic Programming,,,0,NeetCode 150 week 8
+2026-11-26,,Decode Ways,decode-ways,Medium,1-D Dynamic Programming,,,0,NeetCode 150 week 8
+2026-11-26,,Maximum Product Subarray,maximum-product-subarray,Medium,1-D Dynamic Programming,,,0,NeetCode 150 week 8
+2026-11-26,,Coin Change,coin-change,Medium,1-D Dynamic Programming,,,0,NeetCode 150 week 8
+2026-11-26,,Partition Equal Subset Sum,partition-equal-subset-sum,Medium,1-D Dynamic Programming,,,0,NeetCode 150 week 8
+2026-11-27,,Word Break,word-break,Medium,1-D Dynamic Programming,,,0,NeetCode 150 week 8
+2026-11-28,,Longest Increasing Subsequence,longest-increasing-subsequence,Medium,1-D Dynamic Programming,,,0,NeetCode 150 week 8
+2026-11-28,,Merge Intervals,merge-intervals,Medium,Intervals,,,0,NeetCode 150 week 8
+2026-11-28,,Meeting Rooms,meeting-rooms,Easy,Intervals,,,0,NeetCode 150 week 8
+2026-11-28,,Insert Interval,insert-interval,Medium,Intervals,,,0,NeetCode 150 week 8
+2026-11-29,,Non Overlapping Intervals,non-overlapping-intervals,Medium,Intervals,,,0,NeetCode 150 week 8
+2026-11-29,,Meeting Rooms II,meeting-rooms-ii,Medium,Intervals,,,0,NeetCode 150 week 8
+2026-11-29,,Unique Paths,unique-paths,Medium,2-D Dynamic Programming,,,0,NeetCode 150 week 8
+2026-11-29,,Longest Common Subsequence,longest-common-subsequence,Medium,2-D Dynamic Programming,,,0,NeetCode 150 week 8
+2026-11-30,,Best Time to Buy And Sell Stock With Cooldown,best-time-to-buy-and-sell-stock-with-cooldown,Medium,2-D Dynamic Programming,,,0,NeetCode 150 week 9
+2026-11-30,,Coin Change II,coin-change-ii,Medium,2-D Dynamic Programming,,,0,NeetCode 150 week 9
+2026-11-30,,Target Sum,target-sum,Medium,2-D Dynamic Programming,,,0,NeetCode 150 week 9
+2026-11-30,,Interleaving String,interleaving-string,Medium,2-D Dynamic Programming,,,0,NeetCode 150 week 9
+2026-12-01,,Longest Increasing Path In a Matrix,longest-increasing-path-in-a-matrix,Hard,2-D Dynamic Programming,,,0,NeetCode 150 week 9
+2026-12-01,,Distinct Subsequences,distinct-subsequences,Hard,2-D Dynamic Programming,,,0,NeetCode 150 week 9
+2026-12-04,,Edit Distance,edit-distance,Medium,2-D Dynamic Programming,,,0,NeetCode 150 week 9
+2026-12-04,,Burst Balloons,burst-balloons,Hard,2-D Dynamic Programming,,,0,NeetCode 150 week 9
+2026-12-05,,Regular Expression Matching,regular-expression-matching,Hard,2-D Dynamic Programming,,,0,NeetCode 150 week 9
+2026-12-05,,Minimum Interval to Include Each Query,minimum-interval-to-include-each-query,Hard,Intervals,,,0,NeetCode 150 week 9
+2026-12-05,,Maximum Subarray,maximum-subarray,Medium,Greedy,,,0,NeetCode 150 week 9
+2026-12-06,,Jump Game,jump-game,Medium,Greedy,,,0,NeetCode 150 week 9
+2026-12-06,,Jump Game II,jump-game-ii,Medium,Greedy,,,0,NeetCode 150 week 9
+2026-12-06,,Gas Station,gas-station,Medium,Greedy,,,0,NeetCode 150 week 9
+2026-12-07,,Hand of Straights,hand-of-straights,Medium,Greedy,,,0,NeetCode 150 week 9
+2026-12-07,,Merge Triplets to Form Target Triplet,merge-triplets-to-form-target-triplet,Medium,Greedy,,,0,NeetCode 150 week 9
+2026-12-07,,Partition Labels,partition-labels,Medium,Greedy,,,0,NeetCode 150 week 9
+2026-12-07,,Valid Parenthesis String,valid-parenthesis-string,Medium,Greedy,,,0,NeetCode 150 week 9
 2026-12-09,162,Find Peak Element,find-peak-element,Medium,Binary Search,4,no,0,timed test
 2026-12-09,735,Asteroid Collision,asteroid-collision,Medium,Stack,4,no,0,timed test
 2026-12-09,1004,Max Consecutive Ones III,max-consecutive-ones-iii,Medium,Sliding Window,4,no,0,timed test

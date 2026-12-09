@@ -305,9 +305,11 @@ def category_folder(i, name):
 
 
 def roadmap_svg(log, nc):
-    """The NeetCode roadmap as a picture. Each topic has one bar: solutions written."""
+    """The NeetCode roadmap as a picture. Each topic has two bars:
+    blue = solutions written, green = solved by me (from log.csv)."""
     node_w, node_h, col_w, row_h, pad = 150, 62, 165, 88, 20
     worked = worked_by_category(nc)
+    solved = solved_by_category(log, nc)
     totals = dict(categories(nc))
     cols = max(c for c, _ in ROADMAP.values())
     rows = max(r for _, r in ROADMAP.values())
@@ -330,7 +332,8 @@ def roadmap_svg(log, nc):
            f'viewBox="0 0 {width} {height}" {FONT}>',
            f'<rect width="{width}" height="{height}" rx="10" fill="#ffffff"/>',
            f'<text x="{pad}" y="{pad + 8}" font-size="15" font-weight="700" fill="#24292f">'
-           f'NeetCode 150 roadmap: {sum(worked.values())} / {len(nc)} solutions</text>']
+           f'NeetCode 150 roadmap: {sum(solved.values())} / {len(nc)} solved by me · '
+           f'{sum(worked.values())} / {len(nc)} solutions written</text>']
     for a, b in EDGES:
         ax, ay = box(a)
         bx, by = box(b)
@@ -340,8 +343,8 @@ def roadmap_svg(log, nc):
                    f'fill="none" stroke="#8c959f" stroke-width="1.6"/>')
     for name in ROADMAP:
         x, y = box(name)
-        notes, total = worked.get(name, 0), totals.get(name, 0)
-        if total and notes >= total:
+        done, notes, total = solved.get(name, 0), worked.get(name, 0), totals.get(name, 0)
+        if total and done >= total:
             fill, border = "#dafbe1", green
         else:
             fill, border = "#f6f8fa", "#6e7781"
@@ -350,15 +353,18 @@ def roadmap_svg(log, nc):
                    f'fill="{fill}" stroke="{border}" stroke-width="1.5"/>')
         out.append(f'<text x="{x + node_w / 2:.0f}" y="{y + 19:.0f}" font-size="12" font-weight="600" '
                    f'text-anchor="middle" fill="#24292f">{label}</text>')
-        bar_w = node_w - 58
-        by = y + 37
-        out += bar(x + 12, by, bar_w, notes, total, green)
-        tick = " ✓" if total and notes >= total else ""
-        out.append(f'<text x="{x + node_w - 12:.0f}" y="{by + 7:.0f}" font-size="10" text-anchor="end" '
-                   f'fill="#57606a">{notes}/{total}{tick}</text>')
+        bar_w = node_w - 66
+        for row, (count, colour) in enumerate(((notes, blue), (done, green))):
+            by = y + 30 + row * 14
+            out += bar(x + 12, by, bar_w, count, total, colour)
+            tick = " ✓" if total and count >= total else ""
+            out.append(f'<text x="{x + node_w - 12:.0f}" y="{by + 7:.0f}" font-size="10" text-anchor="end" '
+                       f'fill="#57606a">{count}/{total}{tick}</text>')
     ly = height - 34
-    out.append(f'<rect x="{pad}" y="{ly}" width="18" height="7" rx="3.5" fill="{green}"/>')
+    out.append(f'<rect x="{pad}" y="{ly}" width="18" height="7" rx="3.5" fill="{blue}"/>')
     out.append(f'<text x="{pad + 24}" y="{ly + 7}" font-size="11" fill="#24292f">solutions written</text>')
+    out.append(f'<rect x="{pad + 140}" y="{ly}" width="18" height="7" rx="3.5" fill="{green}"/>')
+    out.append(f'<text x="{pad + 164}" y="{ly + 7}" font-size="11" fill="#24292f">solved by me (from my log)</text>')
     out.append(f'<text x="{pad}" y="{height - 10}" font-size="10" fill="#57606a">'
                f'Layout and problem list from neetcode.io/roadmap. Learn the topic above a line before the one below it.</text>')
     out.append("</svg>")
