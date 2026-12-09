@@ -1,5 +1,7 @@
 # Timed tests, contests and mock interviews
 
+My own results: a timed test at the end of each phase, weekly contests, and mock interviews.
+
 ## Timed tests (3 unseen Mediums, 25 min each, explained out loud)
 
 | Date | Stage | Problem 1 | Problem 2 | Problem 3 | Solved | Avg time |
