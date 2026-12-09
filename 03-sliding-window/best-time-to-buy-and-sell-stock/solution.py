@@ -1,6 +1,6 @@
 """
 Best Time to Buy And Sell Stock | NeetCode 150 | Sliding Window | Easy | LeetCode #121
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: l is the buy day, r is the sell day. While prices go up from l, measure the profit.
 As soon as r finds a price lower than the buy price, that day is a better buy, so jump

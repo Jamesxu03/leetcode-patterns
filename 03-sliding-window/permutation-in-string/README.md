@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Sliding Window · Medium · LeetCode #567
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Two lowercase strings, `s1` and `s2`. Is there a block of consecutive characters in `s2` that
 uses exactly the letters of `s1`, in any order? Return `True` if some rearrangement of `s1`

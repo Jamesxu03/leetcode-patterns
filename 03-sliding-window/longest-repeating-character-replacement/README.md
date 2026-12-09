@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Sliding Window · Medium · LeetCode #424
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You have a string of uppercase letters and a budget `k`. You may overwrite up to `k` characters,
 each with any uppercase letter you like. Afterwards, what's the longest stretch of consecutive

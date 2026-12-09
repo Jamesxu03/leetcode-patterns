@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Sliding Window · Hard · LeetCode #239
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 A window of fixed width `k` starts over the first `k` numbers of `nums` and moves right one step
 at a time until it reaches the end. For every position of the window, report the largest number

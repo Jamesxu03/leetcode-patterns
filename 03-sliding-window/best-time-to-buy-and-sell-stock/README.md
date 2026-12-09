@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Sliding Window · Easy · LeetCode #121
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 `prices[i]` is a stock's price on day `i`. You may buy once and then sell once on a **later**
 day. Return the most money you can make; if every possible trade loses money, don't trade and

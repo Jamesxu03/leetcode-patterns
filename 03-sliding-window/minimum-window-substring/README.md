@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Sliding Window · Hard · LeetCode #76
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get a string `s` and a string `t` (letters, case matters). Find the **shortest** block of
 consecutive characters in `s` that contains every character of `t`, counting repeats (if `t` has
