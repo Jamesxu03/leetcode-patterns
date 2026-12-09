@@ -1,6 +1,6 @@
 # Graphs
 
-> AI-assisted reference solution, used as a worked example for study.
+> AI-assisted solution, kept as a study reference.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../tracker/log.csv).
 
 ## When to use it
@@ -84,7 +84,7 @@ def union(a, b):
     return True
 ```
 
-## Worked example
+## Example walkthrough
 
 [Number of Islands](number-of-islands/README.md) on
 

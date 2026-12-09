@@ -1,6 +1,6 @@
 """
 Kth Smallest Element In a Bst | NeetCode 150 | Trees | Medium | LeetCode #230
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: an inorder traversal (left, node, right) of a BST visits values in increasing
 order. Do it iteratively with a stack and stop as soon as the k-th node is popped.

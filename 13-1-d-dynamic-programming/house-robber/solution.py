@@ -1,6 +1,6 @@
 """
 House Robber | NeetCode 150 | 1-D Dynamic Programming | Medium | LeetCode #198
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: at each house you either skip it (keep the best so far) or rob it (add its money
 to the best from two houses back). best(i) = max(best(i - 1), best(i - 2) + nums[i]).

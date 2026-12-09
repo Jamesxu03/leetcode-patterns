@@ -1,6 +1,6 @@
 """
 Binary Tree Level Order Traversal | NeetCode 150 | Trees | Medium | LeetCode #102
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: BFS with a queue. At the start of each round the queue holds exactly one level,
 so pop len(queue) nodes, record their values as one list, and push their children,

@@ -25,7 +25,7 @@ flowchart TD
 # Step 3: ...
 ```
 
-## Worked example
+## Example walkthrough
 One problem, step by step, with the diagram for each step.
 
 ## Common mistakes

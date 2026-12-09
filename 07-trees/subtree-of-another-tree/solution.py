@@ -1,6 +1,6 @@
 """
 Subtree of Another Tree | NeetCode 150 | Trees | Easy | LeetCode #572
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: visit every node of the big tree; at each one, ask "is the tree hanging from here
 identical to subRoot?" using the Same Tree check. Stop at the first yes.

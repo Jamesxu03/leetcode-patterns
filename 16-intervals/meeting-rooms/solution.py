@@ -1,6 +1,6 @@
 """
 Meeting Rooms | NeetCode 150 | Intervals | Easy | LeetCode #252
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: one person can attend everything only if no two meetings overlap. After sorting
 by start time, any overlap must show up between two neighbouring meetings, so one pass

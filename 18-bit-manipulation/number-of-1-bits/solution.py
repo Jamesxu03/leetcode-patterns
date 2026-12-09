@@ -1,6 +1,6 @@
 """
 Number of 1 Bits | NeetCode 150 | Bit Manipulation | Easy | LeetCode #191
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: n & (n - 1) clears the lowest 1 bit of n. Keep doing it until n is 0 and count
 how many times it took: the loop runs once per 1 bit, not once per bit position.

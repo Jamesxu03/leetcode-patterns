@@ -1,6 +1,6 @@
 # Arrays & Hashing
 
-> AI-assisted reference solution, used as a worked example for study.
+> AI-assisted solution, kept as a study reference.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../tracker/log.csv).
 
 ## When to use it
@@ -55,7 +55,7 @@ def one_pass_with_map(items: List[int]):
     return list(seen.values())
 ```
 
-## Worked example
+## Example walkthrough
 [Group Anagrams](group-anagrams/README.md) is the clearest "choose the right key" problem.
 For `["pots", "stop", "cat", "tops", "act", "dog"]`:
 

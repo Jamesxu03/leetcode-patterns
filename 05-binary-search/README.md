@@ -1,6 +1,6 @@
 # Binary Search
 
-> AI-assisted reference solution, used as a worked example for study.
+> AI-assisted solution, kept as a study reference.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../tracker/log.csv).
 
 ## When to use it
@@ -60,7 +60,7 @@ def first_true(lo, hi, ok):
 For a plain "find this value" search, return as soon as `nums[m] == target` and use
 `nums[m] < target` to choose the side ([Binary Search](binary-search/README.md)).
 
-## Worked example
+## Example walkthrough
 
 [Koko Eating Bananas](koko-eating-bananas/README.md) is the template with
 `ok(k) = sum(ceil(p / k) for p in piles) <= h`, searched over speeds `1 .. max(piles)`.

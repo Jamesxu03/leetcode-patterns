@@ -1,6 +1,6 @@
 # Greedy
 
-> AI-assisted reference solution, used as a worked example for study.
+> AI-assisted solution, kept as a study reference.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../tracker/log.csv).
 
 ## When to use it
@@ -52,7 +52,7 @@ def greedy(items):
     return best
 ```
 
-## Worked example
+## Example walkthrough
 [Maximum Subarray](maximum-subarray/README.md) with `nums = [-3, 4, -1, 2, -5, 3]`. The local rule:
 "a running sum below 0 can never help what comes next, so drop it".
 

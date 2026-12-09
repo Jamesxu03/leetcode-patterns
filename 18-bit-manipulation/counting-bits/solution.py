@@ -1,6 +1,6 @@
 """
 Counting Bits | NeetCode 150 | Bit Manipulation | Easy | LeetCode #338
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: dynamic programming on the binary form. i >> 1 is i with its last bit chopped
 off, and it is smaller than i, so its count is already known. Add back the chopped

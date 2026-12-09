@@ -1,6 +1,6 @@
 """
 Subsets | NeetCode 150 | Backtracking | Medium | LeetCode #78
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: walk the list once, and at every index make a yes/no choice: put nums[i]
 in the current subset, or leave it out. Each path of n choices is one subset,

@@ -1,6 +1,6 @@
 """
 Reverse Bits | NeetCode 150 | Bit Manipulation | Easy | LeetCode #190
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: treat n as exactly 32 bits. 32 times: shift the answer left to make room, copy
 n's lowest bit into it, then shift n right. The bit that left n first ends up highest.

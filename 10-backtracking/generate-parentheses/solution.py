@@ -1,6 +1,6 @@
 """
 Generate Parentheses | NeetCode 150 | Backtracking | Medium | LeetCode #22
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: build the string one character at a time and only ever make a legal move:
 add "(" while fewer than n have been opened, add ")" only while it has an

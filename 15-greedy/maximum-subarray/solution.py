@@ -1,6 +1,6 @@
 """
 Maximum Subarray | NeetCode 150 | Greedy | Medium | LeetCode #53
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea (Kadane): walk left to right with the best sum of a subarray ending here.
 If that running sum has gone negative it can only hurt whatever comes next,

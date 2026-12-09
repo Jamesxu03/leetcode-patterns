@@ -1,6 +1,6 @@
 # Heap / Priority Queue
 
-> AI-assisted reference solution, used as a worked example for study.
+> AI-assisted solution, kept as a study reference.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../tracker/log.csv).
 
 ## When to use it
@@ -60,7 +60,7 @@ heapq.heapify(max_heap)
 biggest = -max_heap[0]          # 9
 ```
 
-## Worked example
+## Example walkthrough
 
 [Kth Largest Element In An Array](kth-largest-element-in-an-array/README.md) with
 `nums = [7, 2, 9, 4, 9, 1]` and `k = 3`:

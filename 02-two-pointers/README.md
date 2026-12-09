@@ -1,6 +1,6 @@
 # Two Pointers
 
-> AI-assisted reference solution, used as a worked example for study.
+> AI-assisted solution, kept as a study reference.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../tracker/log.csv).
 
 ## When to use it
@@ -55,7 +55,7 @@ def two_pointers(nums: List[int], target: int) -> List[int]:
     return []
 ```
 
-## Worked example
+## Example walkthrough
 [Two Sum II](two-sum-ii-input-array-is-sorted/README.md) with `numbers = [1, 4, 6, 9, 12]`,
 `target = 15`:
 

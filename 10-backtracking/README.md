@@ -1,6 +1,6 @@
 # Backtracking
 
-> AI-assisted reference solution, used as a worked example for study.
+> AI-assisted solution, kept as a study reference.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../tracker/log.csv).
 
 ## When to use it
@@ -70,7 +70,7 @@ Three knobs cover most problems in this list:
 | Next call | `dfs(i + 1)` | `dfs(i)` | `dfs()` with a `used` array |
 | Duplicates in input | sort + skip `nums[i] == nums[i-1]` when `i > start` | same | sort + skip if the equal previous one is unused |
 
-## Worked example
+## Example walkthrough
 
 [Subsets](subsets/README.md) with `nums = [2, 9]`: each element is either taken or skipped.
 

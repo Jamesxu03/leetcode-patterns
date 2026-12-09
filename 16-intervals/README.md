@@ -1,6 +1,6 @@
 # Intervals
 
-> AI-assisted reference solution, used as a worked example for study.
+> AI-assisted solution, kept as a study reference.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../tracker/log.csv).
 
 ## When to use it
@@ -55,7 +55,7 @@ def sweep(intervals):
     return result
 ```
 
-## Worked example
+## Example walkthrough
 [Merge Intervals](merge-intervals/README.md) is the template exactly. Its README draws the sorted
 intervals as bars on a number line and traces how `[1,4]` and `[3,5]` join into `[1,5]` while
 `[6,8]` and `[10,12]` start new groups. The other problems change only step 2: Non Overlapping

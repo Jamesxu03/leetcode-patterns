@@ -1,6 +1,6 @@
 # 2-D Dynamic Programming
 
-> AI-assisted reference solution, used as a worked example for study.
+> AI-assisted solution, kept as a study reference.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../tracker/log.csv).
 
 ## When to use it
@@ -60,7 +60,7 @@ def solve(a: str, b: str) -> int:
     return dp[m][n]
 ```
 
-## Worked example
+## Example walkthrough
 [Longest Common Subsequence](longest-common-subsequence/README.md) with `text1 = "acbd"` and
 `text2 = "abcd"`. `dp[i][j]` = LCS length of the first `i` chars of `text1` and the first `j` chars
 of `text2`.

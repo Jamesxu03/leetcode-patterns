@@ -1,6 +1,6 @@
 # Tries
 
-> AI-assisted reference solution, used as a worked example for study.
+> AI-assisted solution, kept as a study reference.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../tracker/log.csv).
 
 ## When to use it
@@ -73,7 +73,7 @@ class Trie:
         return self.walk(prefix) is not None
 ```
 
-## Worked example
+## Example walkthrough
 
 [Implement Trie Prefix Tree](implement-trie-prefix-tree/README.md), after inserting `car`, `cart`, `cat`:
 

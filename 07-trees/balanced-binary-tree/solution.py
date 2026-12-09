@@ -1,6 +1,6 @@
 """
 Balanced Binary Tree | NeetCode 150 | Trees | Easy | LeetCode #110
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: compute heights bottom-up, and check the balance rule at the same time. A helper
 returns the height of a balanced subtree, or -1 as soon as any subtree is unbalanced,

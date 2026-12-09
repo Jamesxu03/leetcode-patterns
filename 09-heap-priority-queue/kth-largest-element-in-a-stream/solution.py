@@ -1,6 +1,6 @@
 """
 Kth Largest Element In a Stream | NeetCode 150 | Heap / Priority Queue | Easy | LeetCode #703
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: keep only the k largest values seen so far, in a MIN-heap of size k. The smallest
 of those k values (the heap's top) is exactly the k-th largest overall. Each new value

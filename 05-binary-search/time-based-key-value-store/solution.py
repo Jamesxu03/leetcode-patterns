@@ -1,6 +1,6 @@
 """
 Time Based Key Value Store | NeetCode 150 | Binary Search | Medium | LeetCode #981
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: for each key keep a list of (timestamp, value) pairs. Timestamps arrive in
 increasing order, so the list is already sorted, and get() is a binary search

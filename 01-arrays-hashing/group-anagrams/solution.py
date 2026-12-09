@@ -1,6 +1,6 @@
 """
 Group Anagrams | NeetCode 150 | Arrays & Hashing | Medium | LeetCode #49
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: all anagrams share the same letter counts. Turn each word into a 26-slot count
 tuple and use that tuple as a dictionary key; words with the same key go in one group.

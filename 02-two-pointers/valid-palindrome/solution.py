@@ -1,6 +1,6 @@
 """
 Valid Palindrome | NeetCode 150 | Two Pointers | Easy | LeetCode #125
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: put one pointer at each end. Skip anything that isn't a letter or digit, compare
 the two characters ignoring case, and walk the pointers toward the middle. No cleaned-up

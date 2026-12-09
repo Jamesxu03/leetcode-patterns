@@ -1,6 +1,6 @@
 # Linked List
 
-> AI-assisted reference solution, used as a worked example for study.
+> AI-assisted solution, kept as a study reference.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../tracker/log.csv).
 
 ## When to use it
@@ -74,7 +74,7 @@ def with_dummy(head):
     return dummy.next
 ```
 
-## Worked example
+## Example walkthrough
 
 [Reorder List](reorder-list/README.md) combines all three building blocks. For `10 → 20 → 30 → 40 → 50`:
 

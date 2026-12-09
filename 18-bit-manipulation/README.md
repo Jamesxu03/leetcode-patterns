@@ -1,6 +1,6 @@
 # Bit Manipulation
 
-> AI-assisted reference solution, used as a worked example for study.
+> AI-assisted solution, kept as a study reference.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../tracker/log.csv).
 
 ## When to use it
@@ -62,7 +62,7 @@ def to_signed(x: int) -> int:
 # bits[i] = bits[i >> 1] + (i & 1) -> reuse a smaller answer (Counting Bits)
 ```
 
-## Worked example
+## Example walkthrough
 [Single Number](single-number/README.md) on `[6, 3, 9, 3, 6]`, XOR-ing left to right:
 
 | Step | x (binary) | res (binary) after `res ^= x` |

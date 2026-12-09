@@ -1,6 +1,6 @@
 """
 Count Good Nodes In Binary Tree | NeetCode 150 | Trees | Medium | LeetCode #1448
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: a node is good when nothing on the path from the root down to it is bigger
 than it. DFS from the root, carrying the largest value seen on the current path;

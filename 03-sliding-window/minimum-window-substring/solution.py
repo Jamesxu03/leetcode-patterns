@@ -1,6 +1,6 @@
 """
 Minimum Window Substring | NeetCode 150 | Sliding Window | Hard | LeetCode #76
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: grow a window with r until it contains every character of t (with multiplicity).
 Then shrink it from the left as long as it still does, recording the smallest valid

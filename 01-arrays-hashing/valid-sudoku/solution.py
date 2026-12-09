@@ -1,6 +1,6 @@
 """
 Valid Sudoku | NeetCode 150 | Arrays & Hashing | Medium | LeetCode #36
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: keep one set per row, one per column and one per 3x3 box. Visit every filled
 cell once; if its digit is already in its row, column or box set, the board is invalid.

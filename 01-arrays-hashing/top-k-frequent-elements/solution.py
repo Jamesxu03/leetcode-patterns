@@ -1,6 +1,6 @@
 """
 Top K Frequent Elements | NeetCode 150 | Arrays & Hashing | Medium | LeetCode #347
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: count each value, then drop each value into a bucket indexed by its count
 (bucket sort). A count can be at most n, so there are n + 1 buckets. Walk the buckets

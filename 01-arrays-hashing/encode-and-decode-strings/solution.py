@@ -1,6 +1,6 @@
 """
 Encode and Decode Strings | NeetCode 150 | Arrays & Hashing | Medium | LeetCode #271
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: write each string as "<length>#<string>". When decoding, read digits up to the
 '#', which tells us exactly how many characters to take next, so the strings themselves

@@ -1,6 +1,6 @@
 """
 Reconstruct Itinerary | NeetCode 150 | Advanced Graphs | Hard | LeetCode #332
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: we need a path that uses every ticket exactly once (an Eulerian path) starting at
 JFK. Hierholzer's algorithm: walk greedily to the alphabetically smallest airport, and

@@ -1,6 +1,6 @@
 """
 Redundant Connection | NeetCode 150 | Graphs | Medium | LeetCode #684
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: add the edges one by one with union-find. The first edge whose two ends
 already share a root closes a cycle, so it is the extra edge. Because the graph

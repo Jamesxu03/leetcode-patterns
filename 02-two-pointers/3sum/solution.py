@@ -1,6 +1,6 @@
 """
 3Sum | NeetCode 150 | Two Pointers | Medium | LeetCode #15
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: sort the list. Fix the first number a = nums[i], then find pairs to the right of i
 that sum to -a with the Two Sum II two-pointer sweep. Skip repeated values for a and for

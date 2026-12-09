@@ -1,6 +1,6 @@
 # 1-D Dynamic Programming
 
-> AI-assisted reference solution, used as a worked example for study.
+> AI-assisted solution, kept as a study reference.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../tracker/log.csv).
 
 ## When to use it
@@ -47,7 +47,7 @@ def solve(items):
     return dp[n]
 ```
 
-## Worked example
+## Example walkthrough
 [House Robber](house-robber/README.md) is the cleanest case. State: `best(i)` = most money from the
 first `i + 1` houses. Last decision: rob house `i` (then add it to `best(i - 2)`) or skip it (keep
 `best(i - 1)`). Its README fills the dp array for `[2, 9, 8, 3, 6]` row by row and draws which two

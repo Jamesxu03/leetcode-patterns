@@ -1,6 +1,6 @@
 # Stack
 
-> AI-assisted reference solution, used as a worked example for study.
+> AI-assisted solution, kept as a study reference.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../tracker/log.csv).
 
 ## When to use it
@@ -59,7 +59,7 @@ def next_greater_distance(nums):
 Swap `<` for `>` to find the next *smaller* element, and store `(index, value)` tuples when you need
 more than the index (see Largest Rectangle).
 
-## Worked example
+## Example walkthrough
 
 [Daily Temperatures](daily-temperatures/README.md) is the template above, almost line for line.
 With `temperatures = [70, 68, 72, 71, 75]`:

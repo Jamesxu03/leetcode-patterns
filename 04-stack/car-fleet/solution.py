@@ -1,6 +1,6 @@
 """
 Car Fleet | NeetCode 150 | Stack | Medium | LeetCode #853
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: sort cars from closest-to-target to farthest and compute each car's arrival
 time if it drove alone. A car that would arrive no later than the fleet ahead of

@@ -1,6 +1,6 @@
 """
 Valid Parenthesis String | NeetCode 150 | Greedy | Medium | LeetCode #678
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: instead of trying every meaning of '*', track the RANGE of possible counts of
 unmatched '('. '(' raises both ends, ')' lowers both, '*' lowers the low end and raises

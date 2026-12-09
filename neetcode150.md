@@ -1,19 +1,19 @@
 # NeetCode 150 checklist
 
 All 150 problems in roadmap order. Each problem links to its page in this repo: the problem in
-my words, a worked solution with its rationale, and diagrams. The **Solved by me** column comes
+my words, a solution with its rationale, and diagrams. The **Solved by me** column comes
 from my own log in [`tracker/log.csv`](tracker/log.csv); put my own code in the problem's
 folder as `attempt.py` and it is linked here.
 
 This file is rebuilt by `tracker/update.py`; don't edit it.
 
-_Last updated 09 Dec 2026: **150 / 150** worked examples, **0 / 150** solved by me._
+_Last updated 09 Dec 2026: **150 / 150** solutions, **0 / 150** solved by me._
 
 ## 01. Arrays & Hashing
 
-Worked examples 9 / 9 · solved by me 0 / 9 · [pattern explanation](01-arrays-hashing/README.md)
+Solutions 9 / 9 · solved by me 0 / 9 · [pattern explanation](01-arrays-hashing/README.md)
 
-| Problem | Difficulty | Worked example | Solved by me | My attempt |
+| Problem | Difficulty | Solution | Solved by me | My attempt |
 |---|---|---|---|---|
 | [Contains Duplicate](01-arrays-hashing/contains-duplicate/README.md) | Easy | ✅ [solution](01-arrays-hashing/contains-duplicate/solution.py) | ⬜ |  |
 | [Valid Anagram](01-arrays-hashing/valid-anagram/README.md) | Easy | ✅ [solution](01-arrays-hashing/valid-anagram/solution.py) | ⬜ |  |
@@ -27,9 +27,9 @@ Worked examples 9 / 9 · solved by me 0 / 9 · [pattern explanation](01-arrays-h
 
 ## 02. Two Pointers
 
-Worked examples 5 / 5 · solved by me 0 / 5 · [pattern explanation](02-two-pointers/README.md)
+Solutions 5 / 5 · solved by me 0 / 5 · [pattern explanation](02-two-pointers/README.md)
 
-| Problem | Difficulty | Worked example | Solved by me | My attempt |
+| Problem | Difficulty | Solution | Solved by me | My attempt |
 |---|---|---|---|---|
 | [Valid Palindrome](02-two-pointers/valid-palindrome/README.md) | Easy | ✅ [solution](02-two-pointers/valid-palindrome/solution.py) | ⬜ |  |
 | [Two Sum II Input Array Is Sorted](02-two-pointers/two-sum-ii-input-array-is-sorted/README.md) | Medium | ✅ [solution](02-two-pointers/two-sum-ii-input-array-is-sorted/solution.py) | ⬜ |  |
@@ -39,9 +39,9 @@ Worked examples 5 / 5 · solved by me 0 / 5 · [pattern explanation](02-two-poin
 
 ## 03. Sliding Window
 
-Worked examples 6 / 6 · solved by me 0 / 6 · [pattern explanation](03-sliding-window/README.md)
+Solutions 6 / 6 · solved by me 0 / 6 · [pattern explanation](03-sliding-window/README.md)
 
-| Problem | Difficulty | Worked example | Solved by me | My attempt |
+| Problem | Difficulty | Solution | Solved by me | My attempt |
 |---|---|---|---|---|
 | [Best Time to Buy And Sell Stock](03-sliding-window/best-time-to-buy-and-sell-stock/README.md) | Easy | ✅ [solution](03-sliding-window/best-time-to-buy-and-sell-stock/solution.py) | ⬜ |  |
 | [Longest Substring Without Repeating Characters](03-sliding-window/longest-substring-without-repeating-characters/README.md) | Medium | ✅ [solution](03-sliding-window/longest-substring-without-repeating-characters/solution.py) | ⬜ |  |
@@ -52,9 +52,9 @@ Worked examples 6 / 6 · solved by me 0 / 6 · [pattern explanation](03-sliding-
 
 ## 04. Stack
 
-Worked examples 6 / 6 · solved by me 0 / 6 · [pattern explanation](04-stack/README.md)
+Solutions 6 / 6 · solved by me 0 / 6 · [pattern explanation](04-stack/README.md)
 
-| Problem | Difficulty | Worked example | Solved by me | My attempt |
+| Problem | Difficulty | Solution | Solved by me | My attempt |
 |---|---|---|---|---|
 | [Valid Parentheses](04-stack/valid-parentheses/README.md) | Easy | ✅ [solution](04-stack/valid-parentheses/solution.py) | ⬜ |  |
 | [Min Stack](04-stack/min-stack/README.md) | Medium | ✅ [solution](04-stack/min-stack/solution.py) | ⬜ |  |
@@ -65,9 +65,9 @@ Worked examples 6 / 6 · solved by me 0 / 6 · [pattern explanation](04-stack/RE
 
 ## 05. Binary Search
 
-Worked examples 7 / 7 · solved by me 0 / 7 · [pattern explanation](05-binary-search/README.md)
+Solutions 7 / 7 · solved by me 0 / 7 · [pattern explanation](05-binary-search/README.md)
 
-| Problem | Difficulty | Worked example | Solved by me | My attempt |
+| Problem | Difficulty | Solution | Solved by me | My attempt |
 |---|---|---|---|---|
 | [Binary Search](05-binary-search/binary-search/README.md) | Easy | ✅ [solution](05-binary-search/binary-search/solution.py) | ⬜ |  |
 | [Search a 2D Matrix](05-binary-search/search-a-2d-matrix/README.md) | Medium | ✅ [solution](05-binary-search/search-a-2d-matrix/solution.py) | ⬜ |  |
@@ -79,9 +79,9 @@ Worked examples 7 / 7 · solved by me 0 / 7 · [pattern explanation](05-binary-s
 
 ## 06. Linked List
 
-Worked examples 11 / 11 · solved by me 0 / 11 · [pattern explanation](06-linked-list/README.md)
+Solutions 11 / 11 · solved by me 0 / 11 · [pattern explanation](06-linked-list/README.md)
 
-| Problem | Difficulty | Worked example | Solved by me | My attempt |
+| Problem | Difficulty | Solution | Solved by me | My attempt |
 |---|---|---|---|---|
 | [Reverse Linked List](06-linked-list/reverse-linked-list/README.md) | Easy | ✅ [solution](06-linked-list/reverse-linked-list/solution.py) | ⬜ |  |
 | [Merge Two Sorted Lists](06-linked-list/merge-two-sorted-lists/README.md) | Easy | ✅ [solution](06-linked-list/merge-two-sorted-lists/solution.py) | ⬜ |  |
@@ -97,9 +97,9 @@ Worked examples 11 / 11 · solved by me 0 / 11 · [pattern explanation](06-linke
 
 ## 07. Trees
 
-Worked examples 15 / 15 · solved by me 0 / 15 · [pattern explanation](07-trees/README.md)
+Solutions 15 / 15 · solved by me 0 / 15 · [pattern explanation](07-trees/README.md)
 
-| Problem | Difficulty | Worked example | Solved by me | My attempt |
+| Problem | Difficulty | Solution | Solved by me | My attempt |
 |---|---|---|---|---|
 | [Invert Binary Tree](07-trees/invert-binary-tree/README.md) | Easy | ✅ [solution](07-trees/invert-binary-tree/solution.py) | ⬜ |  |
 | [Maximum Depth of Binary Tree](07-trees/maximum-depth-of-binary-tree/README.md) | Easy | ✅ [solution](07-trees/maximum-depth-of-binary-tree/solution.py) | ⬜ |  |
@@ -119,9 +119,9 @@ Worked examples 15 / 15 · solved by me 0 / 15 · [pattern explanation](07-trees
 
 ## 08. Tries
 
-Worked examples 3 / 3 · solved by me 0 / 3 · [pattern explanation](08-tries/README.md)
+Solutions 3 / 3 · solved by me 0 / 3 · [pattern explanation](08-tries/README.md)
 
-| Problem | Difficulty | Worked example | Solved by me | My attempt |
+| Problem | Difficulty | Solution | Solved by me | My attempt |
 |---|---|---|---|---|
 | [Implement Trie Prefix Tree](08-tries/implement-trie-prefix-tree/README.md) | Medium | ✅ [solution](08-tries/implement-trie-prefix-tree/solution.py) | ⬜ |  |
 | [Design Add And Search Words Data Structure](08-tries/design-add-and-search-words-data-structure/README.md) | Medium | ✅ [solution](08-tries/design-add-and-search-words-data-structure/solution.py) | ⬜ |  |
@@ -129,9 +129,9 @@ Worked examples 3 / 3 · solved by me 0 / 3 · [pattern explanation](08-tries/RE
 
 ## 09. Heap / Priority Queue
 
-Worked examples 7 / 7 · solved by me 0 / 7 · [pattern explanation](09-heap-priority-queue/README.md)
+Solutions 7 / 7 · solved by me 0 / 7 · [pattern explanation](09-heap-priority-queue/README.md)
 
-| Problem | Difficulty | Worked example | Solved by me | My attempt |
+| Problem | Difficulty | Solution | Solved by me | My attempt |
 |---|---|---|---|---|
 | [Kth Largest Element In a Stream](09-heap-priority-queue/kth-largest-element-in-a-stream/README.md) | Easy | ✅ [solution](09-heap-priority-queue/kth-largest-element-in-a-stream/solution.py) | ⬜ |  |
 | [Last Stone Weight](09-heap-priority-queue/last-stone-weight/README.md) | Easy | ✅ [solution](09-heap-priority-queue/last-stone-weight/solution.py) | ⬜ |  |
@@ -143,9 +143,9 @@ Worked examples 7 / 7 · solved by me 0 / 7 · [pattern explanation](09-heap-pri
 
 ## 10. Backtracking
 
-Worked examples 10 / 10 · solved by me 0 / 10 · [pattern explanation](10-backtracking/README.md)
+Solutions 10 / 10 · solved by me 0 / 10 · [pattern explanation](10-backtracking/README.md)
 
-| Problem | Difficulty | Worked example | Solved by me | My attempt |
+| Problem | Difficulty | Solution | Solved by me | My attempt |
 |---|---|---|---|---|
 | [Subsets](10-backtracking/subsets/README.md) | Medium | ✅ [solution](10-backtracking/subsets/solution.py) | ⬜ |  |
 | [Combination Sum](10-backtracking/combination-sum/README.md) | Medium | ✅ [solution](10-backtracking/combination-sum/solution.py) | ⬜ |  |
@@ -160,9 +160,9 @@ Worked examples 10 / 10 · solved by me 0 / 10 · [pattern explanation](10-backt
 
 ## 11. Graphs
 
-Worked examples 13 / 13 · solved by me 0 / 13 · [pattern explanation](11-graphs/README.md)
+Solutions 13 / 13 · solved by me 0 / 13 · [pattern explanation](11-graphs/README.md)
 
-| Problem | Difficulty | Worked example | Solved by me | My attempt |
+| Problem | Difficulty | Solution | Solved by me | My attempt |
 |---|---|---|---|---|
 | [Number of Islands](11-graphs/number-of-islands/README.md) | Medium | ✅ [solution](11-graphs/number-of-islands/solution.py) | ⬜ |  |
 | [Max Area of Island](11-graphs/max-area-of-island/README.md) | Medium | ✅ [solution](11-graphs/max-area-of-island/solution.py) | ⬜ |  |
@@ -180,9 +180,9 @@ Worked examples 13 / 13 · solved by me 0 / 13 · [pattern explanation](11-graph
 
 ## 12. Advanced Graphs
 
-Worked examples 6 / 6 · solved by me 0 / 6 · [pattern explanation](12-advanced-graphs/README.md)
+Solutions 6 / 6 · solved by me 0 / 6 · [pattern explanation](12-advanced-graphs/README.md)
 
-| Problem | Difficulty | Worked example | Solved by me | My attempt |
+| Problem | Difficulty | Solution | Solved by me | My attempt |
 |---|---|---|---|---|
 | [Network Delay Time](12-advanced-graphs/network-delay-time/README.md) | Medium | ✅ [solution](12-advanced-graphs/network-delay-time/solution.py) | ⬜ |  |
 | [Reconstruct Itinerary](12-advanced-graphs/reconstruct-itinerary/README.md) | Hard | ✅ [solution](12-advanced-graphs/reconstruct-itinerary/solution.py) | ⬜ |  |
@@ -193,9 +193,9 @@ Worked examples 6 / 6 · solved by me 0 / 6 · [pattern explanation](12-advanced
 
 ## 13. 1-D Dynamic Programming
 
-Worked examples 12 / 12 · solved by me 0 / 12 · [pattern explanation](13-1-d-dynamic-programming/README.md)
+Solutions 12 / 12 · solved by me 0 / 12 · [pattern explanation](13-1-d-dynamic-programming/README.md)
 
-| Problem | Difficulty | Worked example | Solved by me | My attempt |
+| Problem | Difficulty | Solution | Solved by me | My attempt |
 |---|---|---|---|---|
 | [Climbing Stairs](13-1-d-dynamic-programming/climbing-stairs/README.md) | Easy | ✅ [solution](13-1-d-dynamic-programming/climbing-stairs/solution.py) | ⬜ |  |
 | [Min Cost Climbing Stairs](13-1-d-dynamic-programming/min-cost-climbing-stairs/README.md) | Easy | ✅ [solution](13-1-d-dynamic-programming/min-cost-climbing-stairs/solution.py) | ⬜ |  |
@@ -212,9 +212,9 @@ Worked examples 12 / 12 · solved by me 0 / 12 · [pattern explanation](13-1-d-d
 
 ## 14. 2-D Dynamic Programming
 
-Worked examples 11 / 11 · solved by me 0 / 11 · [pattern explanation](14-2-d-dynamic-programming/README.md)
+Solutions 11 / 11 · solved by me 0 / 11 · [pattern explanation](14-2-d-dynamic-programming/README.md)
 
-| Problem | Difficulty | Worked example | Solved by me | My attempt |
+| Problem | Difficulty | Solution | Solved by me | My attempt |
 |---|---|---|---|---|
 | [Unique Paths](14-2-d-dynamic-programming/unique-paths/README.md) | Medium | ✅ [solution](14-2-d-dynamic-programming/unique-paths/solution.py) | ⬜ |  |
 | [Longest Common Subsequence](14-2-d-dynamic-programming/longest-common-subsequence/README.md) | Medium | ✅ [solution](14-2-d-dynamic-programming/longest-common-subsequence/solution.py) | ⬜ |  |
@@ -230,9 +230,9 @@ Worked examples 11 / 11 · solved by me 0 / 11 · [pattern explanation](14-2-d-d
 
 ## 15. Greedy
 
-Worked examples 8 / 8 · solved by me 0 / 8 · [pattern explanation](15-greedy/README.md)
+Solutions 8 / 8 · solved by me 0 / 8 · [pattern explanation](15-greedy/README.md)
 
-| Problem | Difficulty | Worked example | Solved by me | My attempt |
+| Problem | Difficulty | Solution | Solved by me | My attempt |
 |---|---|---|---|---|
 | [Maximum Subarray](15-greedy/maximum-subarray/README.md) | Medium | ✅ [solution](15-greedy/maximum-subarray/solution.py) | ⬜ |  |
 | [Jump Game](15-greedy/jump-game/README.md) | Medium | ✅ [solution](15-greedy/jump-game/solution.py) | ⬜ |  |
@@ -245,9 +245,9 @@ Worked examples 8 / 8 · solved by me 0 / 8 · [pattern explanation](15-greedy/R
 
 ## 16. Intervals
 
-Worked examples 6 / 6 · solved by me 0 / 6 · [pattern explanation](16-intervals/README.md)
+Solutions 6 / 6 · solved by me 0 / 6 · [pattern explanation](16-intervals/README.md)
 
-| Problem | Difficulty | Worked example | Solved by me | My attempt |
+| Problem | Difficulty | Solution | Solved by me | My attempt |
 |---|---|---|---|---|
 | [Insert Interval](16-intervals/insert-interval/README.md) | Medium | ✅ [solution](16-intervals/insert-interval/solution.py) | ⬜ |  |
 | [Merge Intervals](16-intervals/merge-intervals/README.md) | Medium | ✅ [solution](16-intervals/merge-intervals/solution.py) | ⬜ |  |
@@ -258,9 +258,9 @@ Worked examples 6 / 6 · solved by me 0 / 6 · [pattern explanation](16-interval
 
 ## 17. Math & Geometry
 
-Worked examples 8 / 8 · solved by me 0 / 8 · [pattern explanation](17-math-geometry/README.md)
+Solutions 8 / 8 · solved by me 0 / 8 · [pattern explanation](17-math-geometry/README.md)
 
-| Problem | Difficulty | Worked example | Solved by me | My attempt |
+| Problem | Difficulty | Solution | Solved by me | My attempt |
 |---|---|---|---|---|
 | [Rotate Image](17-math-geometry/rotate-image/README.md) | Medium | ✅ [solution](17-math-geometry/rotate-image/solution.py) | ⬜ |  |
 | [Spiral Matrix](17-math-geometry/spiral-matrix/README.md) | Medium | ✅ [solution](17-math-geometry/spiral-matrix/solution.py) | ⬜ |  |
@@ -273,9 +273,9 @@ Worked examples 8 / 8 · solved by me 0 / 8 · [pattern explanation](17-math-geo
 
 ## 18. Bit Manipulation
 
-Worked examples 7 / 7 · solved by me 0 / 7 · [pattern explanation](18-bit-manipulation/README.md)
+Solutions 7 / 7 · solved by me 0 / 7 · [pattern explanation](18-bit-manipulation/README.md)
 
-| Problem | Difficulty | Worked example | Solved by me | My attempt |
+| Problem | Difficulty | Solution | Solved by me | My attempt |
 |---|---|---|---|---|
 | [Single Number](18-bit-manipulation/single-number/README.md) | Easy | ✅ [solution](18-bit-manipulation/single-number/solution.py) | ⬜ |  |
 | [Number of 1 Bits](18-bit-manipulation/number-of-1-bits/README.md) | Easy | ✅ [solution](18-bit-manipulation/number-of-1-bits/solution.py) | ⬜ |  |

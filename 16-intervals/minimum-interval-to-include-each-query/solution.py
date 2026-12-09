@@ -1,6 +1,6 @@
 """
 Minimum Interval to Include Each Query | NeetCode 150 | Intervals | Hard | LeetCode #1851
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: answer the queries in increasing order. Sort intervals by left end; as the query
 grows, push every interval that has started into a min-heap keyed by size, and lazily pop

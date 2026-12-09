@@ -1,6 +1,6 @@
 """
 Coin Change | NeetCode 150 | 1-D Dynamic Programming | Medium | LeetCode #322
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: dp[a] = fewest coins that add up to a. The last coin used is some c, so
 dp[a] = 1 + min(dp[a - c]) over coins c <= a. Fill dp from 0 up to amount.

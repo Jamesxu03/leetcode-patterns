@@ -1,6 +1,6 @@
 # Advanced Graphs
 
-> AI-assisted reference solution, used as a worked example for study.
+> AI-assisted solution, kept as a study reference.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../tracker/log.csv).
 
 ## When to use it
@@ -57,7 +57,7 @@ def dijkstra(edges, start):
     return settled
 ```
 
-## Worked example
+## Example walkthrough
 [Network Delay Time](network-delay-time/README.md) is the template almost unchanged: run Dijkstra
 from `k`, then the answer is the largest settled time (or `-1` if a node is missing). Its README
 traces the heap step by step on a 4-node graph, including the "already settled, skip" case that

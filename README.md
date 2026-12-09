@@ -8,11 +8,11 @@ pattern ends with a short explanation with diagrams.
 
 | File | What it is | Who wrote it |
 |---|---|---|
-| `README.md` | The problem explained, key idea, step-by-step approach, Mermaid diagram, trace table, complexity, common mistakes | AI-assisted worked example |
-| `solution.py` | The reference solution with step labels and tests (`python3 solution.py`) | AI-assisted worked example |
-| `attempt.py` | My own timed attempt, written before reading the worked example | Me |
+| `README.md` | The problem explained, key idea, step-by-step approach, Mermaid diagram, trace table, complexity, common mistakes | AI-assisted |
+| `solution.py` | The solution with step labels and tests (`python3 solution.py`) | AI-assisted |
+| `attempt.py` | My own timed attempt, written before reading the solution | Me |
 
-> The worked examples are study references, kept separate from my own work. What I solved
+> The solutions are AI-assisted study references, kept separate from my own work. What I solved
 > myself is counted only from my log ([`tracker/log.csv`](tracker/log.csv)) and my `attempt.py` files.
 > Problem statements are explained in my own words rather than copied from LeetCode.
 
@@ -143,7 +143,7 @@ flowchart TD
 ```
 leetcode-patterns/
 ├── README.md                     ← this plan + progress
-├── neetcode150.md                ← all 150 problems: worked example + my progress
+├── neetcode150.md                ← all 150 problems: solution + my progress
 ├── review.md                     ← spaced-redo queue (generated)
 ├── tracker/                      ← log.csv, neetcode150.csv, scripts, charts
 ├── log/
@@ -154,8 +154,8 @@ leetcode-patterns/
 └── 01-arrays-hashing/
     ├── README.md                 ← the pattern explanation, with diagrams
     └── two-sum/
-        ├── README.md             ← problem, rationale, diagrams (worked example)
-        ├── solution.py           ← reference solution + tests (worked example)
+        ├── README.md             ← problem, rationale, diagrams
+        ├── solution.py           ← solution + tests
         └── attempt.py            ← my own attempt
 ```
 
@@ -187,7 +187,7 @@ _Last updated 09 Dec 2026 by `tracker/update.py`._
 
 | Since 07 Oct 2026 | |
 |---|---|
-| Worked examples written (solution, rationale, diagram) | 150 / 150 |
+| Solutions written (with rationale and diagrams) | 150 / 150 |
 | NeetCode 150 solved by me (from my log) | 0 / 150 (Easy 0, Medium 0, Hard 0) |
 | Other problems logged | 0 |
 | Days active | 0 of 64 |
@@ -196,13 +196,13 @@ _Last updated 09 Dec 2026 by `tracker/update.py`._
 
 ![NeetCode 150 roadmap with my progress](tracker/roadmap.svg)
 
-Every problem, with its worked example and my progress: **[neetcode150.md](neetcode150.md)**
+Every problem, with its solution and my progress: **[neetcode150.md](neetcode150.md)**
 
 ![Daily activity](tracker/heatmap.svg)
 
 ![Activity per week](tracker/weekly.svg)
 
-| # | Category | Worked examples | Solved by me | Explanation |
+| # | Category | Solutions | Solved by me | Explanation |
 |---|---|---|---|---|
 | 01 | Arrays & Hashing | 9 / 9 ✅ | 0 / 9 | [Arrays & Hashing pattern](01-arrays-hashing/README.md) |
 | 02 | Two Pointers | 5 / 5 ✅ | 0 / 5 | [Two Pointers pattern](02-two-pointers/README.md) |

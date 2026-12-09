@@ -1,6 +1,6 @@
 """
 Word Search II | NeetCode 150 | Tries | Hard | LeetCode #212
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: put all the words in a trie, then run ONE backtracking DFS per board cell that
 walks the board and the trie together. A path stops as soon as its letters are not a

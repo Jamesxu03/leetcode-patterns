@@ -267,7 +267,7 @@ def progress_markdown(log, days, profile, nc):
         "",
         f"| Since {START:%d %b %Y} | |",
         "|---|---|",
-        f"| Worked examples written (solution, rationale, diagram) | {sum(worked.values())} / {len(nc)} |",
+        f"| Solutions written (with rationale and diagrams) | {sum(worked.values())} / {len(nc)} |",
         f"| NeetCode 150 solved by me (from my log) | {sum(solved.values())} / {len(nc)} "
         f"(Easy {nc_difficulty.get('Easy', 0)}, Medium {nc_difficulty.get('Medium', 0)}, "
         f"Hard {nc_difficulty.get('Hard', 0)}) |",
@@ -285,13 +285,13 @@ def progress_markdown(log, days, profile, nc):
         "",
         "![NeetCode 150 roadmap with my progress](tracker/roadmap.svg)",
         "",
-        "Every problem, with its worked example and my progress: **[neetcode150.md](neetcode150.md)**",
+        "Every problem, with its solution and my progress: **[neetcode150.md](neetcode150.md)**",
         "",
         "![Daily activity](tracker/heatmap.svg)",
         "",
         "![Activity per week](tracker/weekly.svg)",
         "",
-        "| # | Category | Worked examples | Solved by me | Explanation |",
+        "| # | Category | Solutions | Solved by me | Explanation |",
         "|---|---|---|---|---|",
     ]
     explained = 0
@@ -316,7 +316,7 @@ def category_folder(i, name):
 
 def roadmap_svg(log, nc):
     """The NeetCode roadmap as a picture. Each topic has two bars:
-    blue = worked examples written, green = solved by me."""
+    blue = solutions written, green = solved by me."""
     node_w, node_h, col_w, row_h, pad = 150, 62, 165, 88, 20
     solved = solved_by_category(log, nc)
     worked = worked_by_category(nc)
@@ -342,7 +342,7 @@ def roadmap_svg(log, nc):
            f'viewBox="0 0 {width} {height}" {FONT}>',
            f'<rect width="{width}" height="{height}" rx="10" fill="#ffffff"/>',
            f'<text x="{pad}" y="{pad + 8}" font-size="15" font-weight="700" fill="#24292f">'
-           f'NeetCode 150 roadmap: {sum(worked.values())} worked examples, '
+           f'NeetCode 150 roadmap: {sum(worked.values())} solutions, '
            f'{sum(solved.values())} solved by me</text>']
     for a, b in EDGES:
         ax, ay = box(a)
@@ -373,7 +373,7 @@ def roadmap_svg(log, nc):
                        f'fill="#57606a">{count}/{total}</text>')
     ly = height - 34
     out.append(f'<rect x="{pad}" y="{ly}" width="18" height="7" rx="3.5" fill="{blue}"/>')
-    out.append(f'<text x="{pad + 24}" y="{ly + 7}" font-size="11" fill="#24292f">worked example written</text>')
+    out.append(f'<text x="{pad + 24}" y="{ly + 7}" font-size="11" fill="#24292f">solution written</text>')
     out.append(f'<rect x="{pad + 170}" y="{ly}" width="18" height="7" rx="3.5" fill="{green}"/>')
     out.append(f'<text x="{pad + 194}" y="{ly + 7}" font-size="11" fill="#24292f">solved by me (from my log)</text>')
     out.append(f'<text x="{pad}" y="{height - 10}" font-size="10" fill="#57606a">'
@@ -390,13 +390,13 @@ def checklist_markdown(log, nc):
         "# NeetCode 150 checklist",
         "",
         "All 150 problems in roadmap order. Each problem links to its page in this repo: the problem in",
-        "my words, a worked solution with its rationale, and diagrams. The **Solved by me** column comes",
+        "my words, a solution with its rationale, and diagrams. The **Solved by me** column comes",
         "from my own log in [`tracker/log.csv`](tracker/log.csv); put my own code in the problem's",
         "folder as `attempt.py` and it is linked here.",
         "",
         "This file is rebuilt by `tracker/update.py`; don't edit it.",
         "",
-        f"_Last updated {today():%d %b %Y}: **{sum(worked.values())} / {len(nc)}** worked examples, "
+        f"_Last updated {today():%d %b %Y}: **{sum(worked.values())} / {len(nc)}** solutions, "
         f"**{sum(solved.values())} / {len(nc)}** solved by me._",
         "",
     ]
@@ -406,9 +406,9 @@ def checklist_markdown(log, nc):
         pattern = (f" · [pattern explanation]({folder}/README.md)"
                    if os.path.exists(os.path.join(ROOT, folder, "README.md")) else "")
         lines += [f"## {i:02d}. {cat}", "",
-                  f"Worked examples {worked.get(cat, 0)} / {total} · solved by me {solved.get(cat, 0)} / {total}{pattern}",
+                  f"Solutions {worked.get(cat, 0)} / {total} · solved by me {solved.get(cat, 0)} / {total}{pattern}",
                   "",
-                  "| Problem | Difficulty | Worked example | Solved by me | My attempt |",
+                  "| Problem | Difficulty | Solution | Solved by me | My attempt |",
                   "|---|---|---|---|---|"]
         for p in (p for p in nc if p["category"] == cat):
             d = when.get(p["slug"])

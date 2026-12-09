@@ -1,6 +1,6 @@
 """
 Permutations | NeetCode 150 | Backtracking | Medium | LeetCode #46
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: fill the answer one slot at a time. For each slot, try every number that
 is not already used on the current path, mark it used, fill the next slot, then

@@ -1,6 +1,6 @@
 """
 Longest Substring Without Repeating Characters | NeetCode 150 | Sliding Window | Medium | LeetCode #3
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: keep a window s[l..r] with no repeated characters, tracked in a set. Grow it by
 moving r; if s[r] is already inside, shrink from the left until it isn't. The answer is

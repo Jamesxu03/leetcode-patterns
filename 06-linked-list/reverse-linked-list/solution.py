@@ -1,6 +1,6 @@
 """
 Reverse Linked List | NeetCode 150 | Linked List | Easy | LeetCode #206
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: walk the list once with two pointers, prev and curr, and flip each node's
 next pointer to point backwards. Save curr.next first, or the rest of the list

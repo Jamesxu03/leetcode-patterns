@@ -1,6 +1,6 @@
 # Math & Geometry
 
-> AI-assisted reference solution, used as a worked example for study.
+> AI-assisted solution, kept as a study reference.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../tracker/log.csv).
 
 ## When to use it
@@ -71,7 +71,7 @@ def add_digits(a, b):
     return out[::-1]
 ```
 
-## Worked example
+## Example walkthrough
 [Spiral Matrix](spiral-matrix/README.md) on a 4 x 3 grid:
 
 ```

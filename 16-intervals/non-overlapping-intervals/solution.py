@@ -1,6 +1,6 @@
 """
 Non Overlapping Intervals | NeetCode 150 | Intervals | Medium | LeetCode #435
-AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
+AI-assisted solution. Rationale and diagrams: README.md in this folder.
 
 Idea: sort by start and walk through. When two intervals overlap, one must go; remove
 the one that ends LATER, because the one that ends earlier leaves more room for the rest.

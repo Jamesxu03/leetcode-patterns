@@ -1,6 +1,6 @@
 # Sliding Window
 
-> AI-assisted reference solution, used as a worked example for study.
+> AI-assisted solution, kept as a study reference.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../tracker/log.csv).
 
 ## When to use it
@@ -56,7 +56,7 @@ def longest_valid_window(s: str) -> int:
 For "shortest window" problems flip steps 3 and 4: *while* the window is valid, record it and
 then shrink (see Minimum Window Substring).
 
-## Worked example
+## Example walkthrough
 [Longest Substring Without Repeating Characters](longest-substring-without-repeating-characters/README.md)
 with `s = "abacdb"`:
 
