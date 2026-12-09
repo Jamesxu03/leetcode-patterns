@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Linked List · Medium · LeetCode #143
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Rearrange a singly linked list in place so it goes: first node, last node, second node, second-to-last
 node, third node, and so on, alternating from the front and the back until they meet in the middle.

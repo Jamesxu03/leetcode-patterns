@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Linked List · Hard · LeetCode #23
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You're given an array of `k` linked lists, each sorted ascending (some may be empty, and the array
 itself may be empty). Combine all of them into a single sorted linked list and return its head.

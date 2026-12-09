@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Linked List · Easy · LeetCode #141
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Given the head of a singly linked list, decide whether following `next` pointers ever brings you
 back to a node you've already visited (a loop), instead of eventually reaching `None`. Ideally use

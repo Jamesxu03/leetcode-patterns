@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Linked List · Medium · LeetCode #287
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 An array has `n + 1` slots, and every value is a whole number from 1 to `n`. So at least one value
 must repeat; in fact exactly one value repeats (possibly many times). Return that value without

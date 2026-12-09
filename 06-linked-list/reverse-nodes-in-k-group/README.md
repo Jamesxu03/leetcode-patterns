@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Linked List · Hard · LeetCode #25
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Cut a linked list into consecutive blocks of `k` nodes, starting from the head, and reverse the order
 of the nodes inside each full block. A final block with fewer than `k` nodes stays as it is. Re-link

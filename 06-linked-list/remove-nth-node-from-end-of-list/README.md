@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Linked List · Medium · LeetCode #19
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Given a singly linked list and a number `n` (between 1 and the list's length), delete the node that
 is `n` places from the end (`n = 1` is the last node) and return the head of the resulting list.

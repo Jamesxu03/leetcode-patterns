@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Linked List · Easy · LeetCode #206
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You get the first node of a singly linked list (possibly empty). Rearrange the `next` pointers so the
 list runs in the opposite direction, and return the node that is now first (the old last node).

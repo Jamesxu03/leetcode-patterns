@@ -1,6 +1,6 @@
 """
 Remove Nth Node From End of List | NeetCode 150 | Linked List | Medium | LeetCode #19
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: two pointers with a fixed gap. Start left at a dummy node before head and
 move right n nodes ahead. Then move both until right falls off the end: left now

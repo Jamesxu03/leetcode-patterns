@@ -1,6 +1,6 @@
 """
 Linked List Cycle | NeetCode 150 | Linked List | Easy | LeetCode #141
-My solution. Rationale and diagrams: README.md in this folder.
+AI-assisted reference solution. Rationale and diagrams: README.md in this folder.
 
 Idea: Floyd's tortoise and hare. A slow pointer moves 1 step, a fast pointer 2.
 Without a cycle the fast pointer reaches the end. With a cycle both end up going

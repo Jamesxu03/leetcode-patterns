@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Linked List · Medium · LeetCode #146
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Build a fixed-size key-value cache. `get(key)` returns the stored value, or `-1` if the key isn't
 there. `put(key, value)` inserts or updates a key. Both a successful `get` and any `put` count as

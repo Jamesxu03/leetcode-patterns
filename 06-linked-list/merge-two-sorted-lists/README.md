@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Linked List · Easy · LeetCode #21
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 You have two singly linked lists, each already sorted from small to large (either may be empty).
 Combine them into one sorted linked list by re-linking the existing nodes, and return its first node.

@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Linked List · Medium · LeetCode #138
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Each node of this linked list has a value, a `next` pointer, and an extra `random` pointer that can
 point to any node in the list or to `None`. Build a completely separate copy: brand-new nodes with

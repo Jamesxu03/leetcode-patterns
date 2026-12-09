@@ -2,10 +2,10 @@
 
 **NeetCode 150** · Linked List · Medium · LeetCode #2
 
-> My solution.
+> AI-assisted reference solution, used as a worked example for study.
 > My own timed attempts are logged separately in [`tracker/log.csv`](../../tracker/log.csv).
 
-## The problem (in my words)
+## The problem (paraphrased)
 
 Two non-negative whole numbers are each stored as a linked list of single digits, **ones digit
 first** (so `3 → 2 → 1` means 123). Neither has extra leading zeros, except the number 0 itself.
