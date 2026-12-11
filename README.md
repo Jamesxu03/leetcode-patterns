@@ -182,7 +182,7 @@ For NeetCode 150 problems the title, difficulty and category are filled in from
 `attempt.py` in the problem's folder (e.g. `01-arrays-hashing/two-sum/attempt.py`) and the checklist links it.
 
 <!-- PROGRESS:START -->
-_Last updated 10 Dec 2026 by `tracker/update.py`._
+_Last updated 11 Dec 2026 by `tracker/update.py`._
 
 | Since 08 Dec 2026 | |
 |---|---|
