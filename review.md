@@ -8,7 +8,7 @@ After 4 clean redos the problem drops off the list.
 This list is rebuilt by `tracker/update.py`; don't edit between the markers.
 
 <!-- REVIEW:START -->
-_Last updated 11 Dec 2026. 0 problems have finished all four redos._
+_Last updated 12 Dec 2026. 0 problems have finished all four redos._
 
 ### Due now
 
